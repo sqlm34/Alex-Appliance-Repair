@@ -45,12 +45,12 @@
   <url>
     <loc>https://alex-repair.com/blog.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-float-gasket-mccordsville/dishwasher.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-kfgd500ess01-igniters-carmel/double-oven-range.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wrs325sdhz01-ice-maker-fishers/refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wm3400cw-gasket-carmel/washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/bosch-circulation-pump-westfield/dishwasher.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve45b6300p-belt-fishers/dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -606,6 +606,7 @@
   <url>
     <loc>https://alex-repair.com/recent-work.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-float-gasket-mccordsville/dishwasher.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-kfgd500ess01-igniters-carmel/double-oven-range.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wrs325sdhz01-ice-maker-fishers/refrigerator.webp</image:loc></image:image>
@@ -1697,6 +1698,22 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-float-gasket-mccordsville/housing-under-tub.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-dishwasher-fill-funnel.jpeg</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/bosch-dishwasher-pump-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/noblesville-whirlpool-wed75hefw0-dryer-heating-element.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer-heater-and-drum-rollers.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer-idler-assembly.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer-door-hinge-and-catch.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/dryer-disassembly.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/heating-element-installed.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/rear-drum-rollers.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/idler-pulley-installed.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/dryer-door-disassembled.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/model-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-gas-valve-coil-repair-open-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-01.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
   </url>
 </urlset>
