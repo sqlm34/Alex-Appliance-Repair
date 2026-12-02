@@ -29,6 +29,7 @@ export const whirlpoolNoblesvilleStory = {
   ['idler-pulley-installed',900,675,'Belt idler pulley and its mounting arm next to the motor'],
   ['dryer-door-disassembled',675,900,'Dryer door removed and opened up during the door swing reversal'],
   ['model-label',284,122,'Original Whirlpool appliance label showing model WED75HEFW0'],
+  ['heating-element-removed',675,900,'Heating element removed from the Whirlpool dryer, with its exposed coil and terminals'],
  ]),
 };
 export function whirlpoolNoblesvilleArticle(c,image,esc) {
@@ -39,13 +40,21 @@ export function whirlpoolNoblesvilleArticle(c,image,esc) {
  return `<article class="case-body editorial-story">
  <section class="repair-story-section lg-fan-row">${figure(0)}<div class="lg-fan-copy">
  <h2>Why this Whirlpool dryer wasn’t heating properly</h2>
- <p>The customer in <strong>Noblesville, Indiana</strong>, called because their Whirlpool electric dryer wasn’t getting hot enough. We opened the cabinet to access the heating assembly and diagnosed a burned-out heating element.</p>
- <p>We confirmed the exact dryer model, <strong>Whirlpool WED75HEFW0</strong>, from the appliance label. The three factory diagrams in the visit overview are for that model.</p></div></section>
+ <p>The customer in <strong>Noblesville, Indiana</strong>, called because their Whirlpool electric dryer wasn’t getting hot enough. Inspection identified a burned-out heating element.</p>
+ <p>We diagnosed the heating fault separately from the drum support and belt work that was completed during the same visit.</p></div></section>
+ <section class="repair-story-section lg-fan-row lg-fan-row--right">${figure(6)}<div class="lg-fan-copy">
+ <h2>Model Confirmed: Whirlpool WED75HEFW0</h2>
+ <p>The original appliance label identifies this dryer as <strong>Whirlpool WED75HEFW0</strong>. The photograph shows the model field only; the serial number is left out. All three factory diagrams above match this model.</p>
+ </div></section>
+ <section class="repair-story-section lg-fan-row">${figure(1)}<div class="lg-fan-copy">
+ <h2>Opening the Dryer for Diagnosis</h2>
+ <p>We opened the dryer to access the heating assembly. This view shows the appliance with the top removed during access, before the heating element was taken out of its housing.</p>
+ </div></section>
  <section class="repair-story-section">
  <h2>Replacing the burned-out heating element</h2>
  <p>We replaced the failed element in its housing. The heating element was the diagnosed cause of the weak heat in this dryer. The roller, idler and door work were separate from the heating fault.</p>
- <div class="case-photo-grid lg-fan-pair">${figure(1,true)}${figure(2,true)}</div>
- <p>In the first diagram, the black callouts identify the heating element and the front and rear drum support roller locations. The original drawings are in the <a href="${source}">Whirlpool repair parts list</a>.</p>
+ <div class="case-photo-grid lg-fan-pair">${figure(2,true)}${figure(7,true)}</div>
+ <p>The service photos show the heating element in the open housing and then removed, with the coil and terminals exposed. In the first diagram, the black callouts identify the heating element and the front and rear drum support roller locations. The original drawings are in the <a href="${source}">Whirlpool repair parts list</a>.</p>
  </section>
  <section class="repair-story-section">
  <h2>Four drum rollers and the belt idler assembly</h2>
@@ -57,9 +66,9 @@ export function whirlpoolNoblesvilleArticle(c,image,esc) {
  <h2>Door swing reversed: hinge on the left</h2>
  <p>We moved the hinge from the right side to the left and relocated the door catch to the right, as viewed from the front. The existing door now swings in the opposite direction. The third diagram highlights the hinge and catch hardware that was moved.</p>
  </div></section>
- <section class="repair-story-section lg-fan-row">${figure(6)}<div class="lg-fan-copy">
+ <section class="repair-story-section">
  <h2>Need dryer repair in Noblesville?</h2>
  <p>If the drum turns but the dryer doesn’t heat well, the symptom alone doesn’t tell you which part failed. When booking, share the full model number and describe what the dryer is doing so we can start with the right checks.</p>
  <p>See our <a href="/noblesville/dryer-repair-services.html">dryer repair services in Noblesville</a> or <a href="https://aleksappliancerepair.com/booking">schedule a service visit</a>.</p>
- </div></section></article>`;
+ </section></article>`;
 }
