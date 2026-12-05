@@ -6,8 +6,8 @@ export const maytagLaundryFishersStory = {
  title: 'Maytag washer and dryer repair',
  headline: 'Maytag Washer and Dryer Repair in Fishers, IN',
  cardTitle: 'Two Maytag Laundry Repairs in Fishers',
- seoTitle: 'Maytag Washer & Dryer Repair in Fishers, IN',
- description: 'A Maytag dryer wouldn’t tumble and a Maytag washer stalled mid-cycle in Fishers, IN. See the drive belt, drum roller and drain pump repairs.',
+ seoTitle: 'Maytag Washer & Dryer Repair in Fishers, IN | Alex Repair',
+ description: 'Fishers, IN repair case: a Maytag dryer stopped tumbling and a washer stalled mid-cycle. See the belt, roller and drain pump repairs with photos.',
  summary: 'Two Maytag appliances needed service at the same Fishers home. The dryer drum wouldn’t turn and the washer was stuck in its wash cycle. We replaced the dryer’s belt and two drum support rollers, replaced the washer’s drain pump, and tested both machines.',
  city: 'fishers', appliance: 'dryer', applianceLabel: 'washer & dryer', applianceTypes: ['dryer', 'washer'],
  published: '2026-12-04', modified: '2026-12-04',
@@ -21,8 +21,9 @@ export const maytagLaundryFishersStory = {
   ['Result', 'Both appliances tested and working'],
  ].map(([label, value])=>({label,value})),
  overviewImages: photos([
-  ['dryer-rollers-belt-diagram',1300,1040,'Maytag MEDX6STBW0 dryer reference diagram with the drive belt and both rear drum rollers circled and linked to actual repair photos'],
-  ['washer-drain-pump-diagram',1300,1040,'Maytag MVWX655DW1 washer reference diagram with the drain pump circled and linked to a photo of the removed pump'],
+  ['dryer-drive-belt-catalog',1100,1419,'Maytag MEDX6STBW0 cabinet parts diagram with drive belt position 37 circled and linked to a repair photo'],
+  ['dryer-support-rollers-catalog',1100,1419,'Maytag MEDX6STBW0 bulkhead parts diagram with both drum support rollers at position 27 circled and linked to repair photos'],
+  ['washer-drain-pump-catalog',1100,1419,'Maytag MVWX655DW1 gearcase, motor and pump parts diagram with drain pump position 1 circled and linked to a repair photo'],
  ]),
  photos: photos([
   ['maytag-electric-dryer',735,980,'Maytag MEDX6STBW0 electric dryer at the Fishers service visit'],
@@ -33,6 +34,8 @@ export const maytagLaundryFishersStory = {
   ['dryer-drive-belt',1050,788,'Torn black drive belt beside the orange replacement belt on the exposed dryer drum'],
   ['removed-washer-drain-pump',1050,788,'Drain pump removed from the Maytag washer'],
   ['washer-drain-pump-mount',735,980,'Washer drain pump mounting area and the hose that connects it to the tub'],
+  ['dryer-model-label',205,72,'Original dryer model label showing Maytag MEDX6STBW0'],
+  ['washer-model-label',500,140,'Original washer model label showing Maytag MVWX655DW1'],
  ]),
 };
 
@@ -45,8 +48,10 @@ export function maytagLaundryFishersArticle(c, image, esc) {
  <section class="repair-story-section">
  <h2>Two Maytag appliances, two different symptoms</h2>
  <p>The homeowner in <strong>Fishers, Indiana</strong>, reported that the drum in their <strong>Maytag MEDX6STBW0 electric dryer</strong> would not turn. Their <strong>Maytag MVWX655DW1 top-load washer</strong> had stopped advancing through the wash cycle. We verified both models from the appliance labels. The two machines needed different repairs: one involved the dryer’s drum drive and supports, the other the washer’s drain system.</p>
+ <h3>Model labels from the service visit</h3>
+ <div class="case-photo-grid lg-fan-pair">${figure(8,true)}${figure(9,true)}</div>
+ <p>We matched the model labels to the <a href="https://www.searspartsdirect.com/model/53jcq4oq68-003048/maytag-medx6stbw0-dryer-parts">MEDX6STBW0 dryer parts catalog</a> and the <a href="https://www.searspartsdirect.com/model/2glz7ab3jt-003048/maytag-mvwx655dw1-washer-parts">MVWX655DW1 washer parts catalog</a>. The overview carousel uses those three catalog drawings. Black circles and lines connect the belt, the two rollers and the drain pump to photos from this repair.</p>
  <div class="case-photo-grid lg-fan-pair">${figure(0,true)}${figure(1,true)}</div>
- <p>The two diagrams in the visit overview are simplified component references. The black circles connect each replaced component to a photograph from this visit.</p>
  </section>
  <section class="repair-story-section lg-fan-row lg-fan-row--right">${figure(2)}<div class="lg-fan-copy">
  <h2>Dryer: a torn belt and two rollers that would not turn</h2>
