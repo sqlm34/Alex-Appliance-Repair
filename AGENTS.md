@@ -2,6 +2,7 @@
 
 When creating or editing repair articles:
 
+- Use the actual manufacturer or parts-catalog diagram for the exact appliance model and suffix. Never draw, redraw, or substitute a simplified diagram. If the exact diagram is unavailable, flag the gap rather than inventing a diagram. Use black circles and leader lines for only the parts replaced, with repair-photo insets if available. Near the beginning, include a crop of the original model label for each appliance; show the model only and exclude serial numbers, barcodes and other identifiers. Use the existing carousel for multiple diagrams.
 - Never include replacement-part numbers in blog articles or repair stories, including headings, body text, FAQs, captions, alt text, SEO metadata and structured data. Use component names only. Appliance model numbers are allowed and should be verified from the model label. Diagram position/callout numbers are not replacement-part numbers. Check this rule before publishing.
 - Reuse the existing editorial layout and shared CSS. Keep image/text spacing consistent throughout the article, including paired photo blocks followed by paragraphs.
 - For the `lg-fan-noblesville.css` layout, preserve 32px desktop image/text column gaps, 28px desktop photo-block/text gaps, 24px mobile gaps, and 12px image/caption gaps. Undivided section spacing is 48px desktop and 36px mobile.
