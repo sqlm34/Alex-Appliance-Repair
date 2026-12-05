@@ -26,7 +26,8 @@
 
     cards.forEach(function (card) {
       const cityMatch = state.city === 'all' || card.dataset.city === state.city;
-      const applianceMatch = state.appliance === 'all' || card.dataset.appliance === state.appliance;
+      const applianceTypes = (card.dataset.applianceTypes || card.dataset.appliance).split(' ');
+      const applianceMatch = state.appliance === 'all' || applianceTypes.includes(state.appliance);
       const show = cityMatch && applianceMatch;
 
       card.hidden = !show;
