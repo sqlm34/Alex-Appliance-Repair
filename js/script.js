@@ -214,7 +214,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	ensureFloatingReviewsBadge();
 
-	const bookingNoticeText = '$89. Waived if repair is needed.';
+	const bookingNoticeText = 'The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair.';
 	const bookingLinks = document.querySelectorAll('a[href*="aleksappliancerepair.com/booking"]');
 	bookingLinks.forEach((link) => {
 		if (link.closest('.header, .header-mobile-wrap, .mobile-menu-nav, .offer-wrap, .pricing-table, .local-seo-page')) {

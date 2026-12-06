@@ -49,7 +49,7 @@ SEARCH | McCordsville IN | Appliance Repair,Sitelink,Book Online,https://alex-re
 SEARCH | McCordsville IN | Appliance Repair,Call,+1 (463) 248-8429,,Use call reporting,Count calls over 60 seconds
 Account-level,Callout,Same-Day Service,,,
 Account-level,Callout,Service Call $89,,,
-Account-level,Callout,Waived With Repair,,,
+Account-level,Callout,Approve Quote During Visit,,,
 Account-level,Callout,Careful Repair Work,,,
 Account-level,Callout,Local Indiana Team,,,
 Account-level,Callout,Upfront Pricing,,,

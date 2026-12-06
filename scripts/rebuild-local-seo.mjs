@@ -605,7 +605,7 @@ function serviceSchema(citySlug, serviceSlug, faqs) {
           "@type": "Offer",
           availability: "https://schema.org/InStock",
           priceCurrency: "USD",
-          description: "The service call is $89 and is waived when the quoted repair is completed."
+          description: "The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair."
         }
       },
       {
@@ -851,7 +851,7 @@ function renderServiceMain(citySlug, serviceSlug) {
     <p class="local-hero-lead">${escapeHtml(introVariants[cityIndex])}</p>
     <ul class="local-proof-list">
       <li>$89 service call</li>
-      <li>Fee waived with completed repair</li>
+      <li>Waived only for quote approval before the diagnostic visit ends. Later approval: no refund or repair credit. Repair may take place later.</li>
       <li>Careful workmanship</li>
     </ul>
     <div class="local-actions">
@@ -898,7 +898,7 @@ function rebuildServicePages() {
       const relativePath = `${citySlug}/${serviceSlug}-repair-services.html`;
       let html = read(relativePath);
       const title = `${service.label} ${city.name} IN | ${service.titleSuffix}`;
-      const description = `Local ${service.label.toLowerCase()} in ${city.name}, IN for ${service.metaIssues}. $89 service call, waived with completed repair.`;
+      const description = `Local ${service.label.toLowerCase()} in ${city.name}, IN for ${service.metaIssues}. $89 service call, Waived only for quote approval before the diagnostic visit ends. Later approval: no refund or repair credit. Repair may take place later.`;
       const faqs = service.faq.map(([question, answer], index) => [
         index === 0 ? `${question.replace(/\?$/, "")} in ${city.name}?` : question,
         answer
@@ -958,7 +958,7 @@ function cityMainFaq(citySlug) {
   return [
     [`Which appliances do you repair in ${city.name}?`, "We repair refrigerators, freezers, washers, dryers, dishwashers, stoves, ovens, cooktops and built-in microwave/wall-oven combination units only."],
     [`Which parts of ${city.name} do you serve?`, `Service is available across ${city.zipCodes.join(", ")} and local areas including ${city.areas.join(", ")}. The exact address is confirmed during booking.`],
-    [`How much is the service call in ${city.name}?`, "The service call is $89 and is waived when the quoted repair is completed."],
+    [`How much is the service call in ${city.name}?`, "The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair."],
     ["Is same-day service guaranteed?", "No. Same-day or next-day appointments may be available, but the confirmed window depends on the active route, job duration and parts."],
     ["What should I provide when booking?", "The appliance type, brand, model number, address and a short description of the symptom help us prepare for the visit."],
     ["How do you approach repair quality?", "We approach each repair with care, explain the work performed and check the appliance after service."]
@@ -1024,7 +1024,7 @@ function renderCityMain(citySlug) {
     <p class="local-hero-lead">${escapeHtml(city.mainIntro)}</p>
     <ul class="local-proof-list">
       <li>$89 service call</li>
-      <li>Fee waived with completed repair</li>
+      <li>Waived only for quote approval before the diagnostic visit ends. Later approval: no refund or repair credit. Repair may take place later.</li>
       <li>Careful workmanship</li>
     </ul>
     <div class="local-actions">
@@ -1100,7 +1100,7 @@ function rebuildMainCityPages() {
     const title = citySlug === "fishers"
       ? "Appliance Repair Fishers, IN | Alex Appliance Repair"
       : `Appliance Repair ${city.name} IN | Local Service`;
-    const description = `Local appliance repair in ${city.name}, IN for refrigerators, washers, dryers, dishwashers, ovens and more. $89 service call, waived with completed repair.`;
+    const description = `Local appliance repair in ${city.name}, IN for refrigerators, washers, dryers, dishwashers, ovens and more. $89 service call, Waived only for quote approval before the diagnostic visit ends. Later approval: no refund or repair credit. Repair may take place later.`;
     html = updateHead(html, {
       title,
       description,
@@ -1247,7 +1247,7 @@ ${renderBrandRepairProof(brand)}
       <h2>Before approving a ${escapeHtml(shortName)} repair</h2>
       <p>Share the appliance type, model number and installation details so we can confirm support for the equipment. Parts availability and access can affect the repair options. If manufacturer warranty coverage may apply, check its service requirements before authorizing independent work.</p>
       <p>For ${escapeHtml(shortName)}, the model and serial number identify the correct service documentation and part family. Diagnosis may include error-code review, operating checks, electrical measurements and inspection of the utility connections that apply to the appliance.</p>
-      <p>The service call is $89 and is waived when the quoted repair is completed. We approach each repair with care, explain the work performed and check the appliance after service.</p>
+      <p>The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair. We approach each repair with care, explain the work performed and check the appliance after service.</p>
     </div>
     <aside class="local-coverage-aside">
       <h3>Service categories</h3>
@@ -1358,7 +1358,7 @@ function coreServiceSchema(serviceSlug) {
           "@type": "Offer",
           priceCurrency: "USD",
           availability: "https://schema.org/InStock",
-          description: "The service call is $89 and is waived when the quoted repair is completed."
+          description: "The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair."
         }
       },
       {
@@ -1402,7 +1402,7 @@ function renderCoreServiceMain(serviceSlug, detailedGuide) {
     <p class="local-eyebrow">Kitchen and laundry appliance service</p>
     <h1>${escapeHtml(service.label)} in the Indianapolis Area</h1>
     <p class="local-hero-lead">${escapeHtml(service.summary)} Appointments are available in Carmel, Fishers, Westfield, Noblesville, McCordsville and Zionsville.</p>
-    <ul class="local-proof-list"><li>$89 service call</li><li>Fee waived with completed repair</li><li>Careful workmanship</li></ul>
+    <ul class="local-proof-list"><li>$89 service call</li><li>Waived only for quote approval before the diagnostic visit ends. Later approval: no refund or repair credit. Repair may take place later.</li><li>Careful workmanship</li></ul>
     <div class="local-actions"><a class="local-button" href="${BOOKING_URL}">Book service online</a><a class="local-button local-button--secondary" href="tel:${PHONE_LINK}">Call ${PHONE_DISPLAY}</a></div>
   </div>
 </section>
@@ -1503,7 +1503,7 @@ function renderServicesMain() {
 <nav class="local-breadcrumbs" aria-label="Breadcrumb"><div class="local-shell"><ol><li><a href="https://alex-repair.com/">Home</a></li><li aria-current="page">Services</li></ol></div></nav>
 <section class="local-hero">
   <div class="local-hero-media"><img src="images/service-maintenance-worker-repairing.webp" alt="Alex Appliance Repair technician servicing a household appliance" width="1536" height="900" fetchpriority="high"></div>
-  <div class="local-shell local-hero-content"><p class="local-eyebrow">Kitchen and laundry appliance service</p><h1>Appliance Repair Services in the Indianapolis Area</h1><p class="local-hero-lead">Model-specific diagnosis and repair for refrigerators, washers, dryers, dishwashers, cooking appliances, built-in microwave/wall-oven combination units and freezers across six Central Indiana service routes.</p><ul class="local-proof-list"><li>$89 service call</li><li>Fee waived with completed repair</li><li>Careful workmanship</li></ul><div class="local-actions"><a class="local-button" href="${BOOKING_URL}">Book service online</a><a class="local-button local-button--secondary" href="tel:${PHONE_LINK}">Call ${PHONE_DISPLAY}</a></div></div>
+  <div class="local-shell local-hero-content"><p class="local-eyebrow">Kitchen and laundry appliance service</p><h1>Appliance Repair Services in the Indianapolis Area</h1><p class="local-hero-lead">Model-specific diagnosis and repair for refrigerators, washers, dryers, dishwashers, cooking appliances, built-in microwave/wall-oven combination units and freezers across six Central Indiana service routes.</p><ul class="local-proof-list"><li>$89 service call</li><li>Waived only for quote approval before the diagnostic visit ends. Later approval: no refund or repair credit. Repair may take place later.</li><li>Careful workmanship</li></ul><div class="local-actions"><a class="local-button" href="${BOOKING_URL}">Book service online</a><a class="local-button local-button--secondary" href="tel:${PHONE_LINK}">Call ${PHONE_DISPLAY}</a></div></div>
 </section>
 <section class="local-section"><div class="local-shell"><header class="local-section-header"><p class="local-eyebrow">Choose an appliance</p><h2>Repair services for the equipment in your home</h2><p>Open the service guide that matches the appliance. Each page explains common symptoms, diagnostic steps and direct links to city-specific coverage.</p></header><div class="local-service-card-grid">${cards}</div></div></section>
 <section class="local-section local-section--blue"><div class="local-shell"><header class="local-section-header"><p class="local-eyebrow">Repair process</p><h2>Clear information at every step</h2></header><ol class="local-process"><li><strong>Book</strong>Share the appliance, model, symptom and address.</li><li><strong>Diagnose</strong>We inspect and test the systems related to the failure.</li><li><strong>Approve</strong>You review the recommendation and estimate.</li><li><strong>Verify</strong>Approved work is completed and tested.</li></ol></div></section>
@@ -1560,7 +1560,7 @@ function renderLocationsMain() {
 <nav class="local-breadcrumbs" aria-label="Breadcrumb"><div class="local-shell"><ol><li><a href="https://alex-repair.com/">Home</a></li><li aria-current="page">Service Areas</li></ol></div></nav>
 <section class="local-hero">
   <div class="local-hero-media"><img src="images/service-call.webp" alt="Alex Appliance Repair service routes near Indianapolis" width="1536" height="900" fetchpriority="high"></div>
-  <div class="local-shell local-hero-content"><p class="local-eyebrow">Based in Indianapolis, serving nearby communities</p><h1>Appliance Repair Service Areas Near Indianapolis</h1><p class="local-hero-lead">Choose your city for local ZIP codes, neighborhood coverage and direct links to refrigerator, washer, dryer, dishwasher and cooking-appliance service.</p><ul class="local-proof-list"><li>Six published local routes</li><li>$89 service call, waived with repair</li><li>Careful workmanship</li></ul><div class="local-actions"><a class="local-button" href="${BOOKING_URL}">Book service online</a><a class="local-button local-button--secondary" href="tel:${PHONE_LINK}">Call ${PHONE_DISPLAY}</a></div></div>
+  <div class="local-shell local-hero-content"><p class="local-eyebrow">Based in Indianapolis, serving nearby communities</p><h1>Appliance Repair Service Areas Near Indianapolis</h1><p class="local-hero-lead">Choose your city for local ZIP codes, neighborhood coverage and direct links to refrigerator, washer, dryer, dishwasher and cooking-appliance service.</p><ul class="local-proof-list"><li>Six published local routes</li><li>$89 service call, Waived only for quote approval before the diagnostic visit ends. Later approval: no refund or repair credit. Repair may take place later.</li><li>Careful workmanship</li></ul><div class="local-actions"><a class="local-button" href="${BOOKING_URL}">Book service online</a><a class="local-button local-button--secondary" href="tel:${PHONE_LINK}">Call ${PHONE_DISPLAY}</a></div></div>
 </section>
 <section class="local-section"><div class="local-shell"><header class="local-section-header"><p class="local-eyebrow">Choose your city</p><h2>Published local appliance repair routes</h2><p>Each city page identifies the areas we serve and connects to appliance-specific local pages. City references describe service coverage and do not represent separate storefronts.</p></header><div class="local-service-card-grid">${cityCards}</div></div></section>
 <section class="local-section local-section--blue"><div class="local-shell"><header class="local-section-header"><p class="local-eyebrow">How scheduling works</p><h2>Appointments are planned around real route capacity</h2></header><ol class="local-process"><li><strong>Address</strong>We confirm that the service address is within the active route.</li><li><strong>Appliance</strong>Brand, model and symptoms help estimate diagnostic time.</li><li><strong>Window</strong>An available arrival window is confirmed before dispatch.</li><li><strong>Updates</strong>We communicate if traffic or an earlier repair changes timing.</li></ol></div></section>
@@ -1578,7 +1578,7 @@ function renderAboutMain() {
   <div class="local-hero-media"><img src="images/about-washer-repair-technician.webp" alt="Alex Appliance Repair technician working on a household appliance" width="1536" height="900" fetchpriority="high"></div>
   <div class="local-shell local-hero-content"><p class="local-eyebrow">Aksenov LLC operates as Alex Appliance Repair</p><h1>Local Appliance Repair With Clear Answers</h1><p class="local-hero-lead">Owner-operated appliance service for Central Indiana homes, focused on careful diagnosis, an explained estimate and a repair that is tested before the visit is complete.</p><div class="local-actions"><a class="local-button" href="${BOOKING_URL}">Book service online</a><a class="local-button local-button--secondary" href="tel:${PHONE_LINK}">Call ${PHONE_DISPLAY}</a></div></div>
 </section>
-<section class="local-section"><div class="local-shell local-media-copy"><div class="local-media-frame"><img src="images/about-img.webp" alt="Professional appliance service by Alex Appliance Repair" width="900" height="720" loading="lazy"></div><div class="local-copy"><p class="local-eyebrow">About the business</p><h2>Practical service built around the actual failure</h2><p>Alex Appliance Repair is the customer-facing trade name operated by Aksenov LLC, a local Indiana appliance repair business. We service household kitchen and laundry appliances at customer locations throughout our published service area.</p><p>The goal is straightforward: collect useful details before the visit, test the appliance instead of guessing, explain what was found and complete approved work with respect for the home.</p><p>The service call is $89 and is waived when the quoted repair is completed. We approach each repair with care, explain the work performed and check the appliance after service.</p></div></div></section>
+<section class="local-section"><div class="local-shell local-media-copy"><div class="local-media-frame"><img src="images/about-img.webp" alt="Professional appliance service by Alex Appliance Repair" width="900" height="720" loading="lazy"></div><div class="local-copy"><p class="local-eyebrow">About the business</p><h2>Practical service built around the actual failure</h2><p>Alex Appliance Repair is the customer-facing trade name operated by Aksenov LLC, a local Indiana appliance repair business. We service household kitchen and laundry appliances at customer locations throughout our published service area.</p><p>The goal is straightforward: collect useful details before the visit, test the appliance instead of guessing, explain what was found and complete approved work with respect for the home.</p><p>The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair. We approach each repair with care, explain the work performed and check the appliance after service.</p></div></div></section>
 <section class="local-section local-section--soft"><div class="local-shell"><header class="local-section-header"><p class="local-eyebrow">What customers can expect</p><h2>Standards that guide each appointment</h2></header><div class="local-grid local-grid--three"><div class="local-feature"><h3>Prepared scheduling</h3><p>Brand, model, symptom and address information help us plan the route and research the appliance.</p></div><div class="local-feature"><h3>Measured diagnosis</h3><p>Operating checks, visual inspection and applicable electrical, temperature, airflow or water tests support the recommendation.</p></div><div class="local-feature"><h3>Clear estimate</h3><p>The failure and repair option are explained before approved work begins.</p></div><div class="local-feature"><h3>Home protection</h3><p>Work areas are protected and appliance access is planned around the installation.</p></div><div class="local-feature"><h3>Final verification</h3><p>The appliance is tested under applicable conditions after the repair.</p></div><div class="local-feature"><h3>Responsible service</h3><p>We approach each repair with care, explain the work performed and check the appliance after service.</p></div></div></div></section>
 <section class="local-section local-section--blue"><div class="local-shell"><header class="local-section-header"><p class="local-eyebrow">Service categories</p><h2>Kitchen and laundry appliance repair</h2></header><ul class="local-link-list local-link-list--on-blue">${serviceLinks}</ul></div></section>
 <section class="local-section"><div class="local-shell local-coverage"><div class="local-copy"><p class="local-eyebrow">Service area</p><h2>Six local Central Indiana routes</h2><p>Appointments are organized by address, appliance type, expected diagnostic time and current technician availability. City references describe service coverage and do not represent separate office locations.</p></div><aside class="local-coverage-aside"><h3>Local pages</h3><ul>${cityLinks}</ul></aside></div></section>

@@ -27,11 +27,11 @@ Important rule: do not list a fake Carmel storefront address. If a platform supp
 
 ## Short Description
 
-Aksenov LLC operates Alex Appliance Repair, a local appliance repair service for Carmel and Hamilton County homeowners. We repair refrigerators, washers, dryers, dishwashers, freezers, cooktops, stoves, ovens, and microwaves. Service call is $89 and waived when repair is completed. Completed repairs include a 12-month warranty.
+Aksenov LLC operates Alex Appliance Repair, a local appliance repair service for Carmel and Hamilton County homeowners. We repair refrigerators, washers, dryers, dishwashers, freezers, cooktops, stoves, ovens, and microwaves. The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair. Completed repairs include a 12-month warranty.
 
 ## Medium Description
 
-Aksenov LLC, operating as Alex Appliance Repair, provides appliance repair in Carmel, Hamilton County, and nearby Indiana communities. Our technicians service refrigerators, washers, dryers, dishwashers, freezers, cooktops, stoves, ovens, and microwaves from major household brands. We focus on clear diagnostics, careful in-home repair work, honest pricing, and practical scheduling. Service call is $89 and waived when repair is completed. Completed repairs include a 12-month warranty.
+Aksenov LLC, operating as Alex Appliance Repair, provides appliance repair in Carmel, Hamilton County, and nearby Indiana communities. Our technicians service refrigerators, washers, dryers, dishwashers, freezers, cooktops, stoves, ovens, and microwaves from major household brands. We focus on clear diagnostics, careful in-home repair work, honest pricing, and practical scheduling. The diagnostic service call is $89. After diagnosis, the technician provides a repair quote. The fee is waived only if you approve that quote before the same visit ends, even if the repair is completed later. If you approve after that visit ends, the $89 is not refunded or credited toward the repair. Completed repairs include a 12-month warranty.
 
 ## Priority Categories
 
