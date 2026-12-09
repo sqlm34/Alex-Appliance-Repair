@@ -303,6 +303,35 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	moveServiceMediaCtas();
 
+	const main = document.querySelector('main');
+	const chatGptPluginUrl = 'https://chatgpt.com/plugins/plugin_asdk_app_6b04a7995c2481918206f204078bdfc2';
+	if (main && !main.querySelector(`a[href="${chatGptPluginUrl}"]`)) {
+		const cta = document.createElement('a');
+		cta.href = chatGptPluginUrl;
+		cta.className = 'site-chatgpt-booking';
+		cta.innerHTML = `
+			<span class="site-chatgpt-booking__icon" aria-hidden="true">
+				<img src="/images/alex-chatgpt-app-icon.png" width="34" height="34" alt="">
+				<img class="site-chatgpt-booking__openai" src="/images/openai-blossom-black.svg" width="22" height="22" alt="">
+			</span>
+			<span>Book in ChatGPT</span>
+		`;
+
+		const booking = main.querySelector(
+			'a[href*="aleksappliancerepair.com/booking"]:is(.local-button, .booking-button, .button-v1, .btn)'
+		);
+		if (booking) {
+			const note = booking.nextElementSibling;
+			const bookingAction = note?.classList.contains('booking-service-note') ? note : booking;
+			bookingAction.after(cta);
+		} else {
+			const bookingRow = document.createElement('div');
+			bookingRow.className = 'site-chatgpt-booking-row';
+			bookingRow.append(cta);
+			main.append(bookingRow);
+		}
+	}
+
 	const recentPostContainers = document.querySelectorAll('.alex-blog-recent, .alex-article-recent');
 	if (recentPostContainers.length) {
 		const normalizePath = (url) => {
