@@ -3,6 +3,8 @@
   <url>
     <loc>https://alex-repair.com/</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-perf/hero-wide-1920.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/alex-chatgpt-app-icon.png</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/openai-blossom-black.svg</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/smart-refrigerator-blue-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-icon.webp</image:loc></image:image>
@@ -45,12 +47,12 @@
   <url>
     <loc>https://alex-repair.com/blog.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/fishers-maytag-laundry/maytag-electric-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/mccordsville-estate-door-switch/estate-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/mccordsville-samsung-wf448aap/samsung-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-float-gasket-mccordsville/dishwasher.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-kfgd500ess01-igniters-carmel/double-oven-range.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wrs325sdhz01-ice-maker-fishers/refrigerator.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wm3400cw-gasket-carmel/washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -606,6 +608,9 @@
   <url>
     <loc>https://alex-repair.com/recent-work.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/fishers-maytag-laundry/maytag-electric-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/mccordsville-estate-door-switch/estate-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/mccordsville-samsung-wf448aap/samsung-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/noblesville-whirlpool-wed75hefw0/whirlpool-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-float-gasket-mccordsville/dishwasher.webp</image:loc></image:image>
@@ -1756,6 +1761,20 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/fishers-maytag-laundry/dryer-drive-belt.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/fishers-maytag-laundry/removed-washer-drain-pump.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/fishers-maytag-laundry/washer-drain-pump-mount.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-gas-valve-coil-repair-open-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/carmel-electrolux-eimed60lt3-dryer-e64-heating-element.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/factory-heater-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/label.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/e64-display.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/top-open.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/front-open.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/heater-housings.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/heater-access.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-gas-valve-coil-repair-open-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-01.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>

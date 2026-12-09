@@ -83,7 +83,7 @@
   "brands/miele-appliance-repair.html": "2026-12-06",
   "brands/samsung-appliance-repair.html": "2026-12-06",
   "brands/sharp-appliance-repair.html": "2026-12-06",
-  "recent-work.html": "2026-12-04",
+  "recent-work.html": "2026-12-09",
   "brands/smeg-appliance-repair.html": "2026-12-06",
   "brands/speed-queen-appliance-repair.html": "2026-12-06",
   "brands/sub-zero-appliance-repair.html": "2026-12-06",
@@ -91,7 +91,7 @@
   "brands/viking-appliance-repair.html": "2026-12-06",
   "brands/whirlpool-appliance-repair.html": "2026-12-06",
   "brands/wolf-appliance-repair.html": "2026-12-06",
-  "blog.html": "2026-12-04",
+  "blog.html": "2026-12-09",
   "repair-cases/carmel-dryer-gas-valve-coils.html": "2026-09-09",
   "repair-cases/carmel-freezer-evaporator-fan.html": "2026-09-09",
   "repair-cases/carmel-dishwasher-fill-funnel.html": "2026-09-09",
@@ -457,5 +457,6 @@
   "mccordsville-freezer-repair.html": "2026-12-06",
   "noblesville-freezer-repair.html": "2026-12-06",
   "fishers-freezer-repair.html": "2026-12-06",
-  "zionsville-freezer-repair.html": "2026-12-06"
+  "zionsville-freezer-repair.html": "2026-12-06",
+  "repair-cases/carmel-electrolux-eimed60lt3-dryer-e64-heating-element.html": "2026-12-09"
 }
