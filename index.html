@@ -795,6 +795,53 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
   ]
 }
 </script>
+
+  <style>
+    .unified-home-page .local-button.home-chatgpt-booking {
+      gap: 12px;
+      padding: 6px 17px;
+      border-color: #c8deee;
+      background: #f0f7ff;
+      color: #102c51;
+    }
+    .unified-home-page .local-button.home-chatgpt-booking:hover,
+    .unified-home-page .local-button.home-chatgpt-booking:focus-visible {
+      border-color: #ffd45c;
+      background: #fff;
+      color: #102c51;
+    }
+    .home-chatgpt-booking__icon {
+      position: relative;
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+    }
+    .home-chatgpt-booking__icon img {
+      display: block;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .home-chatgpt-booking__badge {
+      position: absolute;
+      inset: auto -4px -2px auto;
+      display: grid;
+      width: 17px;
+      height: 17px;
+      place-items: center;
+      border: 1px solid #f0f7ff;
+      border-radius: 50%;
+      background: #ffd45c;
+    }
+    .home-chatgpt-booking__badge::before {
+      width: 9px;
+      height: 8px;
+      border-radius: 3px 3px 3px 0;
+      background: #102c51;
+      content: "";
+    }
+  </style>
 </head>
 
 <body>
@@ -1127,6 +1174,13 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
       <p class="local-hero-lead">Same-day and next-day appointments when available for refrigerators, washers, dryers, dishwashers, ovens, cooktops, built-in microwave/oven combination units and freezers.</p>
       <div class="local-actions">
         <a class="local-button" href="https://aleksappliancerepair.com/booking">Book Service Online</a>
+        <a class="local-button home-chatgpt-booking" href="https://chatgpt.com/plugins/plugin_asdk_app_6b04a7995c2481918206f204078bdfc2">
+          <span class="home-chatgpt-booking__icon" aria-hidden="true">
+            <img src="images/alex-chatgpt-app-icon.png" width="34" height="34" alt="">
+            <span class="home-chatgpt-booking__badge"></span>
+          </span>
+          Book in ChatGPT
+        </a>
         <a class="local-button local-button--secondary" href="tel:+14632488429">Call (463) 248-8429</a>
       </div>
     </div>
@@ -1373,6 +1427,13 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
       </div>
       <div class="home-final-actions">
         <a class="local-button" href="https://aleksappliancerepair.com/booking">Book Service Online</a>
+        <a class="local-button home-chatgpt-booking" href="https://chatgpt.com/plugins/plugin_asdk_app_6b04a7995c2481918206f204078bdfc2">
+          <span class="home-chatgpt-booking__icon" aria-hidden="true">
+            <img src="images/alex-chatgpt-app-icon.png" loading="lazy" width="34" height="34" alt="">
+            <span class="home-chatgpt-booking__badge"></span>
+          </span>
+          Book in ChatGPT
+        </a>
         <a class="local-button local-button--secondary" href="tel:+14632488429">Call (463) 248-8429</a>
       </div>
     </div>
