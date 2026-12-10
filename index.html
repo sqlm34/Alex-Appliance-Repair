@@ -837,6 +837,74 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
       object-fit: contain;
     }
   </style>
+<!-- Christmas 2026: homepage-only, decorative layers. -->
+<style>
+  .aar-christmas-garland, .aar-christmas-snow { display: none; }
+  .aar-christmas-2026 .header-bottom, .aar-christmas-2026 .header-row { position: relative; }
+  .aar-christmas-2026 .aar-christmas-garland--desktop {
+    position: absolute; inset: calc(100% - 3px) 9px auto; display: flex;
+    align-items: flex-start; pointer-events: none;
+  }
+  .aar-christmas-garland svg { display: block; width: 100%; height: 36px; flex: 1 1 0; min-width: 0; overflow: visible; pointer-events: none; }
+  .aar-christmas-wire { fill: none; stroke: #183f3c; stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .aar-christmas-pin { fill: #d8bc86; stroke: #544634; stroke-width: 1; }
+  .aar-christmas-cap { fill: #284d46; }
+  .aar-christmas-bulb { fill: var(--bulb); filter: drop-shadow(0 0 2px var(--bulb)); }
+  .aar-christmas-2026 .aar-christmas-bulb {
+    animation: aar-christmas-glimmer var(--tempo) ease-in-out var(--offset) infinite;
+  }
+  @keyframes aar-christmas-glimmer {
+    0%, 100% { opacity: .66; }
+    34% { opacity: 1; }
+    65% { opacity: .48; }
+    82% { opacity: .82; }
+  }
+  .aar-christmas-pause {
+    flex: 0 0 28px; width: 28px; height: 28px; margin: 4px 0 0 3px;
+    border: 1px solid #e1cb9d; border-radius: 50%; background: #122943;
+    color: #fff5d7; cursor: pointer; pointer-events: auto; display: grid; place-items: center;
+    font: 700 13px/1 system-ui, sans-serif; padding: 0;
+  }
+  .aar-christmas-pause:focus-visible { outline: 2px solid #fff5d7; outline-offset: 2px; }
+  .aar-christmas-2026 .aar-christmas-snow {
+    position: absolute; inset: 112px 0 0; display: block; pointer-events: none; overflow: hidden;
+  }
+  .aar-christmas-snow span {
+    position: absolute; top: var(--y); left: var(--x); color: #eff8ff;
+    font: 400 var(--size)/1 system-ui, sans-serif; opacity: .14;
+    animation: aar-christmas-snowfall 4.1s ease-out var(--wait) 1 both;
+  }
+  @keyframes aar-christmas-snowfall {
+    from { opacity: 0; transform: translate3d(0,-17px,0); }
+    38% { opacity: .49; }
+    to { opacity: .14; transform: translate3d(9px,27px,0); }
+  }
+  .aar-christmas-paused .aar-christmas-bulb,
+  .aar-christmas-paused .aar-christmas-snow span { animation: none; }
+  @media (max-width: 992px) {
+    .aar-christmas-2026 .aar-christmas-garland--desktop { display: none; }
+    .aar-christmas-2026 .aar-christmas-garland--mobile {
+      position: absolute; inset: calc(100% - 3px) 10px auto 122px;
+      display: flex; align-items: flex-start; pointer-events: none;
+    }
+    .aar-christmas-garland--mobile svg { height: 25px; }
+    .aar-christmas-garland--mobile .aar-christmas-pause { margin-top: 1px; }
+    .aar-christmas-snow span:nth-child(n+6) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .aar-christmas-2026 .aar-christmas-bulb, .aar-christmas-snow span { animation: none; }
+    .aar-christmas-2026 .aar-christmas-snow, .aar-christmas-pause { display: none; }
+  }
+</style>
+<script>
+  (() => {
+    const now = Date.now();
+    if (now >= Date.parse('2026-12-01T00:00:00-05:00') &&
+        now < Date.parse('2027-01-07T00:00:00-05:00')) {
+      document.documentElement.classList.add('aar-christmas-2026');
+    }
+  })();
+</script>
 </head>
 
 <body>
@@ -847,6 +915,8 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
 		<div class="container header-top-line">
 
 			<div class="header-row">
+<div class="aar-christmas-garland aar-christmas-garland--mobile"><svg viewBox="0 0 240 36" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="aar-christmas-wire" d="M2 4Q120 37 238 4"/><circle class="aar-christmas-pin" cx="2" cy="4" r="2.3"/><circle class="aar-christmas-pin" cx="238" cy="4" r="2.3"/><g transform="translate(26 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9cd2ed;--tempo:3.4s;--offset:-1.2s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(56 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffa56f;--tempo:4.7s;--offset:-2.9s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(87 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#fff0b9;--tempo:3.2s;--offset:-4.6s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(120 20.5)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffcf78;--tempo:4.5s;--offset:-1.4s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(152 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ed8586;--tempo:3.0s;--offset:-3.1s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(183 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9ad9bc;--tempo:4.3s;--offset:-4.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(213 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffeead;--tempo:2.8s;--offset:-1.6s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g></svg>
+<svg viewBox="0 0 240 36" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="aar-christmas-wire" d="M2 4Q120 37 238 4"/><circle class="aar-christmas-pin" cx="2" cy="4" r="2.3"/><circle class="aar-christmas-pin" cx="238" cy="4" r="2.3"/><g transform="translate(26 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffcf78;--tempo:4.5s;--offset:-1.4s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(56 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ed8586;--tempo:3.0s;--offset:-3.1s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(87 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9ad9bc;--tempo:4.3s;--offset:-4.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(120 20.5)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffeead;--tempo:2.8s;--offset:-1.6s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(152 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9cd2ed;--tempo:4.1s;--offset:-3.3s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(183 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffa56f;--tempo:2.6s;--offset:-0.1s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(213 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#fff0b9;--tempo:3.9s;--offset:-1.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g></svg><button type="button" class="aar-christmas-pause" aria-label="Pause holiday animation" aria-pressed="false" title="Pause holiday animation"><span aria-hidden="true">Ⅱ</span></button></div>
 				<div class="header-left">
 					<a href="/" class="header-logo">
 						<img loading="lazy" src="../images/logo.webp" width="120" height="225" alt="Alex Appliance Repair logo">
@@ -883,6 +953,10 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
 						</div>
 					</div>
 					<div class="header-bottom">
+<div class="aar-christmas-garland aar-christmas-garland--desktop"><svg viewBox="0 0 240 36" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="aar-christmas-wire" d="M2 4Q120 37 238 4"/><circle class="aar-christmas-pin" cx="2" cy="4" r="2.3"/><circle class="aar-christmas-pin" cx="238" cy="4" r="2.3"/><g transform="translate(26 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffeead;--tempo:3.5s;--offset:-0.2s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(56 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9cd2ed;--tempo:4.8s;--offset:-1.9s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(87 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffa56f;--tempo:3.3s;--offset:-3.6s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(120 20.5)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#fff0b9;--tempo:4.6s;--offset:-0.4s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(152 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffcf78;--tempo:3.1s;--offset:-2.1s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(183 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ed8586;--tempo:4.4s;--offset:-3.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(213 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9ad9bc;--tempo:2.9s;--offset:-0.6s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g></svg>
+<svg viewBox="0 0 240 36" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="aar-christmas-wire" d="M2 4Q120 37 238 4"/><circle class="aar-christmas-pin" cx="2" cy="4" r="2.3"/><circle class="aar-christmas-pin" cx="238" cy="4" r="2.3"/><g transform="translate(26 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#fff0b9;--tempo:4.6s;--offset:-0.4s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(56 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffcf78;--tempo:3.1s;--offset:-2.1s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(87 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ed8586;--tempo:4.4s;--offset:-3.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(120 20.5)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9ad9bc;--tempo:2.9s;--offset:-0.6s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(152 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffeead;--tempo:4.2s;--offset:-2.3s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(183 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9cd2ed;--tempo:2.7s;--offset:-4.0s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(213 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffa56f;--tempo:4.0s;--offset:-0.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g></svg>
+<svg viewBox="0 0 240 36" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="aar-christmas-wire" d="M2 4Q120 37 238 4"/><circle class="aar-christmas-pin" cx="2" cy="4" r="2.3"/><circle class="aar-christmas-pin" cx="238" cy="4" r="2.3"/><g transform="translate(26 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9ad9bc;--tempo:2.9s;--offset:-0.6s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(56 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffeead;--tempo:4.2s;--offset:-2.3s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(87 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9cd2ed;--tempo:2.7s;--offset:-4.0s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(120 20.5)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffa56f;--tempo:4.0s;--offset:-0.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(152 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#fff0b9;--tempo:2.5s;--offset:-2.5s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(183 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffcf78;--tempo:3.8s;--offset:-4.2s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(213 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ed8586;--tempo:5.1s;--offset:-1.0s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g></svg>
+<svg viewBox="0 0 240 36" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="aar-christmas-wire" d="M2 4Q120 37 238 4"/><circle class="aar-christmas-pin" cx="2" cy="4" r="2.3"/><circle class="aar-christmas-pin" cx="238" cy="4" r="2.3"/><g transform="translate(26 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffa56f;--tempo:4.0s;--offset:-0.8s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(56 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#fff0b9;--tempo:2.5s;--offset:-2.5s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(87 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffcf78;--tempo:3.8s;--offset:-4.2s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(120 20.5)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ed8586;--tempo:5.1s;--offset:-1.0s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(152 19)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9ad9bc;--tempo:3.6s;--offset:-2.7s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(183 15)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#ffeead;--tempo:4.9s;--offset:-4.4s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g><g transform="translate(213 10)"><rect class="aar-christmas-cap" x="-2" y="0" width="4" height="3.7" rx=".8"/><path class="aar-christmas-bulb" style="--bulb:#9cd2ed;--tempo:3.4s;--offset:-1.2s" d="M-2.3 3.2 C-3.9 6.9 -2.5 10 0 11.2 C2.5 10 3.9 6.9 2.3 3.2Z"/></g></svg><button type="button" class="aar-christmas-pause" aria-label="Pause holiday animation" aria-pressed="false" title="Pause holiday animation"><span aria-hidden="true">Ⅱ</span></button></div>
 										<nav class="menu-nav">
     <ul>
         <li class="menu-item"><a href="https://alex-repair.com/">Home</a></li>
@@ -1155,6 +1229,7 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
         <img src="images/home-perf/hero-wide-1920.webp" srcset="images/home-perf/hero-wide-1280.webp 1280w, images/home-perf/hero-wide-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Alex Appliance Repair service for a refrigerator near Indianapolis, Indiana" fetchpriority="high">
       </picture>
     </div>
+    <div class="aar-christmas-snow" aria-hidden="true"><span style="--x:2%;--y:14%;--size:11px;--wait:0.00s">&#10052;</span><span style="--x:95%;--y:15%;--size:13px;--wait:0.07s">&#10052;</span><span style="--x:97%;--y:29%;--size:9px;--wait:0.14s">&#10052;</span><span style="--x:3%;--y:42%;--size:8px;--wait:0.21s">&#10052;</span><span style="--x:93%;--y:49%;--size:12px;--wait:0.28s">&#10052;</span><span style="--x:2%;--y:68%;--size:10px;--wait:0.35s">&#10052;</span><span style="--x:97%;--y:76%;--size:13px;--wait:0.42s">&#10052;</span><span style="--x:4%;--y:87%;--size:12px;--wait:0.49s">&#10052;</span></div>
     <div class="local-shell local-hero-content">
       <p class="local-eyebrow">Alex Appliance Repair | Indianapolis, Indiana</p>
       <h1>Appliance Repair in Indianapolis and Nearby Communities</h1>
@@ -1505,6 +1580,21 @@ main.local-seo-page .local-hero .local-eyebrow { margin-bottom: 12px; font-size:
     window.addEventListener('load', function () { setTimeout(startLogoAnimation, 6000); }, { once: true });
   }
 }());
+</script>
+<script>
+  (() => {
+    const root = document.documentElement;
+    if (!root.classList.contains('aar-christmas-2026')) return;
+    const toggles = document.querySelectorAll('.aar-christmas-pause');
+    toggles.forEach(button => button.addEventListener('click', () => {
+      const paused = root.classList.toggle('aar-christmas-paused');
+      toggles.forEach(toggle => {
+        toggle.setAttribute('aria-pressed', String(paused));
+        toggle.title = paused ? 'Resume holiday animation' : 'Pause holiday animation';
+        toggle.querySelector('span').textContent = paused ? '▶' : 'Ⅱ';
+      });
+    }));
+  })();
 </script>
 </body>
 
