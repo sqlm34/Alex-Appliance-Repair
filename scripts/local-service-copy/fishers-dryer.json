@@ -1,0 +1,199 @@
+{
+  "page": "fishers/dryer-repair-services.html",
+  "cityLabel": "Fishers, Indiana",
+  "modelNumbers": [
+    "DV400EWHDWR",
+    "DVE45B6300P",
+    "MEDX6STBW0",
+    "DVE50R5200W",
+    "MED5630HW2",
+    "DLE3400W"
+  ],
+  "lead": "Fishers dryer repair for no heat, overheating, a drum that will not turn or a dryer that lights up but will not start. We have documented six Fishers dryer jobs on Samsung, Maytag and LG machines, two of them stacked over a washer.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Three different no-start faults we found in Fishers",
+    "paragraphs": [
+      "&#8220;Won&#8217;t start&#8221; covers more than one problem. A Samsung DV400EWHDWR/AA in Fishers had a working control panel, yet pressing Start did nothing; inside we found a damaged idler pulley and heavy lint. A Samsung DVE45B6300P/A3 would not turn its drum because the drive belt had broken. On a Maytag MEDX6STBW0 the belt was torn and two rear rollers would not rotate.",
+      "Each of those needed a different set of parts, which is why we diagnose before quoting. We read the model from the label, test the circuit involved and look at the whole drive and heating path while the drum is out.",
+      "Heat complaints get the same treatment. A Samsung DVE50R5200W/A3 here had a burned-out element but a belt still in good condition, so the belt stayed. You pay for the parts the diagnosis supports."
+    ],
+    "asideTitle": "Replaced on Fishers dryers",
+    "asideItems": [
+      "Heating elements",
+      "Blower thermostat",
+      "Drive belts",
+      "Idler pulleys",
+      "Drum support rollers",
+      "Lint and blower-wheel cleaning"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Where we work in Fishers",
+    "paragraphs": [
+      "Dryer calls in Fishers cover 46037 and 46038 and nearby 46040 addresses, including Geist, Saxony, Sunblest and Downtown Fishers. We confirm the address and access details when you book.",
+      "We have serviced more than one stacked laundry pair in Fishers: the Maytag MED5630HW2 and the LG DLE3400W were both installed above a washer. The dryer has to come down for most internal repairs, so please mention a stack or a closet.",
+      "Arrival windows follow the day&#8217;s Fishers route rather than a fixed promise. We travel to your home; there is no separate Fishers office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "What Fishers customers reported, and where we start looking.",
+    "items": [
+      [
+        "Panel lights up, dryer will not run",
+        "The controls may be fine while the drive is not. An idler pulley or belt, a door switch or a thermal fuse can each stop the start."
+      ],
+      [
+        "Drum will not turn",
+        "Belt, idler pulley and drum rollers are checked together, since a roller that will not rotate puts extra load on the belt."
+      ],
+      [
+        "No hot air",
+        "We test the heating element and the thermal parts in its circuit, and look for wear on the drum drive while the cabinet is open."
+      ],
+      [
+        "Dryer runs too hot",
+        "Overheating often comes back to airflow. On an LG DLE3400W we replaced a failed blower thermostat and corrected a crushed exhaust duct."
+      ],
+      [
+        "Clothes still damp",
+        "A blocked vent grille, lint inside the cabinet or weak heat can each stretch the drying time."
+      ],
+      [
+        "Problems with a stacked unit",
+        "We take the dryer down from the stack, repair it, put it back and test it in place."
+      ]
+    ]
+  },
+  "prepare": {
+    "eyebrow": "Prepare for diagnosis",
+    "heading": "What to tell us before a Fishers dryer visit",
+    "paragraphs": [
+      "Say whether the dryer is gas or electric, whether the drum turns and whether the display lights up. Those three answers told us a lot on the Fishers no-start calls described above.",
+      "If clothes take too long, check that the outside vent flap opens while the dryer runs. We look at the dryer&#8217;s own airflow path; cleaning a long in-wall or roof vent may need a vent-cleaning company."
+    ],
+    "asideTitle": "Useful to have ready",
+    "asideItems": [
+      "Model number from the label",
+      "Gas or electric",
+      "Does the drum turn?",
+      "Stacked, closet or tight space"
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What happens on a Fishers dryer call",
+    "steps": [
+      [
+        "Tell us",
+        "Model, symptom and how the dryer is installed."
+      ],
+      [
+        "Find the cause",
+        "We test the dryer and open it to inspect the heating and drive parts."
+      ],
+      [
+        "Approve",
+        "You see the diagnosis and price before work starts."
+      ],
+      [
+        "Run it",
+        "The dryer is reassembled, returned to its place and run to confirm heat and tumbling."
+      ]
+    ]
+  },
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented dryer repairs in Fishers",
+    "intro": "Six Fishers dryer visits with original photos and verified models. They show what we found on those dryers; yours will be diagnosed on its own.",
+    "stories": [
+      {
+        "slug": "lg-dle3400w-dryer-thermostat-vent-repair-fishers-indiana",
+        "image": "images/repair-cases/lg-dle3400w-dryer-thermostat-fishers/lg-dle3400w-stacked-after-repair.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG DLE3400W dryer returned to its stacked position after repair in Fishers",
+        "title": "LG DLE3400W running hot",
+        "text": "A failed blower thermostat and a crushed exhaust duct. Thermostat replaced, dryer cleaned and the vent connection put right.",
+        "link": "See the Fishers repair"
+      },
+      {
+        "slug": "fishers-maytag-med5630hw2-dryer-not-heating-element-replacement",
+        "image": "images/repair-cases/maytag-no-heat-fishers/stacked-dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Maytag dryer stacked above its matching washer at the Fishers service visit",
+        "title": "Stacked Maytag MED5630HW2 with no heat",
+        "text": "Taken down from above the washer for a new heating element, four rollers and an idler pulley, then restacked and tested.",
+        "link": "See the Fishers repair"
+      },
+      {
+        "slug": "fishers-samsung-dv400ewhdwr-dryer-not-starting-idler-pulley-repair",
+        "image": "images/repair-cases/samsung-dv400-fishers/dryer-before.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung dryer before service at the Fishers home",
+        "title": "Samsung DV400EWHDWR/AA that would not start",
+        "text": "The display worked but Start did nothing. A damaged idler pulley and heavy lint were found inside.",
+        "link": "See the Fishers repair"
+      },
+      {
+        "slug": "fishers-samsung-dve45b6300p-dryer-belt-idler-repair",
+        "image": "images/repair-cases/samsung-dve45b6300p-belt-fishers/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung dryer at the Fishers, Indiana service visit",
+        "title": "Samsung DVE45B6300P/A3 with a broken belt",
+        "text": "New drive belt and idler pulley, with lint removed and the blower wheel cleaned.",
+        "link": "See the Fishers repair"
+      },
+      {
+        "slug": "fishers-samsung-dve50r5200w-dryer-not-heating-element-replacement",
+        "image": "images/repair-cases/samsung-dve50-fishers/samsung-dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung DVE50R5200W/A3 dryer at the Fishers service visit",
+        "title": "Samsung DVE50R5200W/A3 blowing cold air",
+        "text": "Burned-out element and a worn idler pulley replaced. The belt was in good shape and kept.",
+        "link": "See the Fishers repair"
+      },
+      {
+        "slug": "fishers-maytag-washer-dryer-repair",
+        "image": "images/repair-cases/fishers-maytag-laundry/maytag-electric-dryer.webp",
+        "width": 735,
+        "height": 980,
+        "alt": "Maytag MEDX6STBW0 electric dryer at the Fishers service visit",
+        "title": "Maytag MEDX6STBW0 drum not turning",
+        "text": "A torn belt and two rear rollers that would not spin, fixed on the same visit as the matching washer.",
+        "link": "See the Fishers repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my dryer light up but not start in Fishers?",
+        "Power to the control panel does not mean the drive can run. On a Samsung DV400EWHDWR/AA in Fishers the panel worked, but a damaged idler pulley and heavy lint kept the dryer from starting. Door switches and thermal fuses can cause the same symptom, so we test before quoting."
+      ],
+      [
+        "Can you repair a dryer that is stacked on the washer?",
+        "Yes. We lift the dryer down, repair it and put it back, as we did with a stacked Maytag MED5630HW2 in Fishers. Mention the stack when booking so we plan the time for it."
+      ],
+      [
+        "Will you replace the belt every time?",
+        "No. On a Samsung DVE50R5200W/A3 in Fishers the belt was in good condition and stayed in service. A broken or torn belt is replaced, and we check the rollers and idler that may have worn it."
+      ],
+      [
+        "My dryer gets very hot. Is that a vent problem?",
+        "It can be. An LG DLE3400W in Fishers was overheating because of a failed blower thermostat and a crushed exhaust duct behind the machine. Stop using a dryer that runs too hot until it is checked."
+      ],
+      [
+        "Do you clean dryer vents?",
+        "We clean lint inside the dryer and the reachable connection behind it while we are there. A full in-wall or roof vent run may need a vent-cleaning company."
+      ]
+    ]
+  },
+  "ctaText": "Send the model and a short description of the problem, and we will set up a Fishers dryer visit."
+}

@@ -1,0 +1,185 @@
+{
+  "page": "carmel/dryer-repair-services.html",
+  "cityLabel": "Carmel, Indiana",
+  "modelNumbers": [
+    "DVE50R5200W",
+    "WED8500DC4",
+    "EIMED60LT3",
+    "MEDB835DW4",
+    "DLEX4000W",
+    "DVE45T3200W"
+  ],
+  "lead": "Dryer repair in Carmel for no heat, weak heat, error codes, squeaks, a bouncing drum or a dryer that will not start. Our published Carmel dryer jobs cover Electrolux, Samsung, Whirlpool, Maytag and LG machines, with photos of the work on each one.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Reading the symptom before replacing parts",
+    "paragraphs": [
+      "A Carmel dryer that heats poorly can fail in more than one way. On a Samsung DVE50R5200W/A3 the heating coil had broken apart. On a Whirlpool WED8500DC4 that would not start at all, the outlet, terminal block and cord all checked out, and the fault was a blown thermal fuse on the blower housing. Same appliance, very different repairs.",
+      "That is why every visit starts with the reported symptom, the exact model from the label and any code on the display. An Electrolux EIMED60LT3 here showed E64, which the manufacturer&#8217;s data sheet ties to an open heater circuit. The code narrowed the search; the heater assembly was confirmed, replaced and followed by a 25-minute test run.",
+      "With the cabinet open we also tell you what else we see, such as worn drum rollers or lint packed around the blower, and you decide what gets done. If a dryer smells hot or scorched, stop using it until it has been checked."
+    ],
+    "asideTitle": "Work done on Carmel dryers",
+    "asideItems": [
+      "Heating element assemblies",
+      "Blower-housing thermal fuse",
+      "Gas valve coils",
+      "Drum support rollers and idler pulleys",
+      "A cracked drum",
+      "Internal lint and drum felt cleaning"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Dryer service across Carmel",
+    "paragraphs": [
+      "We schedule Carmel dryer calls in both 46032 and 46033, from Old Meridian and Carmel City Center to Home Place and the Village of WestClay. The exact address is confirmed when you book.",
+      "Some Carmel laundry rooms we have worked in have the dryer stacked over the washer or set in a closet. Mention that when booking, because the dryer may need to come down or out before the drum can be removed.",
+      "Your arrival window is set from that day&#8217;s Carmel route. If a part has to be ordered, the return visit is booked once it is in hand. We do the work at your home; there is no separate Carmel office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "These are dryer complaints Carmel customers have called us about, with what we check first for each one.",
+    "items": [
+      [
+        "Stops after a few minutes",
+        "A dryer that starts and then shuts down early may be protecting itself. We read any code, such as E64 on Electrolux, and test the heater circuit and its safeties."
+      ],
+      [
+        "Weak or no heat",
+        "Electric models get the element and thermal devices tested; gas models the igniter, flame sensor and valve coils. Airflow is checked on both."
+      ],
+      [
+        "Will not start",
+        "Power at the outlet and terminal block comes first, then the door switch, thermal fuse, motor and controls, so no good part is replaced by guesswork."
+      ],
+      [
+        "Squeaking that gets worse",
+        "Dry, worn drum rollers and idler pulleys are the usual source. The Maytag Bravos XL we serviced in Carmel needed all five rollers."
+      ],
+      [
+        "Drum bounces or thumps",
+        "A flat roller can cause it, and so can damage to the drum itself. One LG DLEX4000W here had a crack beside the drum seam."
+      ],
+      [
+        "Lint inside the cabinet",
+        "Lint that gets past the screen collects around the blower and heater. We clean what we can reach while the dryer is open."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Carmel dryer visit works",
+    "steps": [
+      [
+        "Book",
+        "Send the dryer model, gas or electric, and what it is doing. A photo of the label helps."
+      ],
+      [
+        "Test",
+        "We check power, run the dryer if it is safe, and open the cabinet to find the failed part."
+      ],
+      [
+        "Quote",
+        "You get the diagnosis and a price before any repair starts."
+      ],
+      [
+        "Repair and run",
+        "The dryer is reassembled and run to confirm heat and drum rotation."
+      ]
+    ]
+  },
+  "relatedIntro": "Another appliance acting up in Carmel? Each one has its own page with the problems we see on it.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented dryer repairs in Carmel",
+    "intro": "Six more dryer visits in Carmel, each with the model label, what we found and what was replaced. Your dryer still gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "carmel-electrolux-eimed60lt3-dryer-e64-heating-element",
+        "image": "images/repair-cases/electrolux-e64-carmel/dryer.webp",
+        "width": 840,
+        "height": 1120,
+        "alt": "Electrolux EIMED60LT3 electric dryer at the Carmel service visit",
+        "title": "Electrolux EIMED60LT3 stopping with E64",
+        "text": "It shut down three to five minutes into every cycle. The heating element assembly was replaced and the dryer ran 25 minutes without the code.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-samsung-dve45t3200w-dryer-heating-element-idler-pulley-replacement",
+        "image": "images/repair-cases/samsung-dve45t3200w-carmel/dryer-open.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung electric dryer opened for service in Carmel, with the drum removed",
+        "title": "Samsung DVE45T3200W/A3 heating poorly",
+        "text": "A weak-heat call that ended with a new heating element and a new idler pulley for the drum belt.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-samsung-dve50r5200w-dryer-heating-element-rollers-idler-repair",
+        "image": "images/repair-cases/samsung-dve50-carmel/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung DVE50R5200W/A3 dryer at the Carmel service visit",
+        "title": "Samsung DVE50R5200W/A3 with no heat",
+        "text": "The heating coil was broken. Four drum rollers and the idler pulley were replaced as well, and the drum felt was cleaned.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-whirlpool-wed8500dc4-dryer-not-starting-thermal-fuse",
+        "image": "images/repair-cases/whirlpool-no-start-carmel/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Whirlpool Cabrio electric dryer serviced at a home in Carmel, Indiana",
+        "title": "Whirlpool WED8500DC4 that would not start",
+        "text": "Power and cord tested fine; a blown thermal fuse on the blower housing had stopped it. Rollers and idler were renewed too.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-maytag-medb835dw4-dryer-squeaking-rollers-idler-repair",
+        "image": "images/repair-cases/maytag-medb835-carmel/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Maytag Bravos XL MEDB835DW4 dryer at the Carmel service visit",
+        "title": "Maytag MEDB835DW4 squeaking",
+        "text": "Five drum rollers and the idler pulley replaced, lint cleared from the cabinet, and the dryer ran quietly afterward.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-lg-dlex4000w-dryer-cracked-drum-roller-replacement",
+        "image": "images/repair-cases/lg-dlex4000w-drum-carmel/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG DLEX4000W dryer at the Carmel, Indiana service location",
+        "title": "LG DLEX4000W with a bouncing drum",
+        "text": "A crack near the drum seam caused the thumping. New drum, four support rollers and an idler pulley.",
+        "link": "Read this Carmel repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my dryer stop after a few minutes in Carmel?",
+        "Some dryers shut down when a heating or temperature fault is detected. The Electrolux EIMED60LT3 we repaired in Carmel did this with E64, which points to the heater circuit. The code tells us where to test; it does not prove which part failed."
+      ],
+      [
+        "My dryer will not start. Could it be the outlet?",
+        "It can be, so we check it first. On a Whirlpool WED8500DC4 in Carmel the outlet, terminal block and power cord were fine, and the fault was a blown thermal fuse. Because a thermal fuse opens when the dryer gets too hot, we also check airflow before closing it up."
+      ],
+      [
+        "Do you replace all the drum rollers at once?",
+        "It depends on the wear we find. Several Carmel dryers needed a full set, such as the five rollers on a Maytag Bravos XL. You approve the repair before any rollers are replaced."
+      ],
+      [
+        "Do you repair gas dryers in Carmel?",
+        "Yes. We have replaced gas valve coils on a Carmel gas dryer with weak heat and long drying times. Gas models are tested for ignition and flame as well as airflow."
+      ],
+      [
+        "Is it worth cleaning the inside of the dryer?",
+        "Lint that slips past the screen builds up around the blower and heater, where you cannot see it. We clean the reachable areas while the dryer is apart, and one Carmel customer booked an internal cleaning on its own. Cleaning the building vent run may need a vent-cleaning company."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the dryer brand, model and what it is doing, and we will plan the Carmel visit around it."
+}

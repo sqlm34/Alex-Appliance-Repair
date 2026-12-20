@@ -1,0 +1,186 @@
+{
+  "page": "mccordsville/dryer-repair-services.html",
+  "cityLabel": "McCordsville, Indiana",
+  "modelNumbers": [
+    "DV330AEW",
+    "DLE5977S",
+    "DLE4970W",
+    "DVE50R5200W",
+    "WED6200SW1",
+    "EED4300TQ0",
+    "MEDB835DC4"
+  ],
+  "lead": "Dryer repair in McCordsville for dryers that rattle, squeak, will not heat or will not start. Seven McCordsville dryer visits are published on our site, from a Whirlpool Cabrio about ten years old to an LG TROMM, with photos of the parts we replaced.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Patterns in our McCordsville dryer repairs",
+    "paragraphs": [
+      "Four of the seven McCordsville dryer calls we have documented came down to the parts that carry and turn the drum. A seized idler pulley wheel broke the belt on a Samsung DV330AEW/XAA. An LG DLE5977S had a broken belt with seized rollers and a seized idler. On an LG DLE4970W one rear roller had worn down until the drum bounced, and a Maytag Bravos XL needed five rollers.",
+      "Heat problems made up the second group. A Samsung DVE50R5200W/A3 had a burned-out element and scorched lint inside, while its rollers were still good and were left alone. A Whirlpool WED6200SW1 of about ten years needed a new heater plus its thermal fuses and thermostats.",
+      "The last was the simple kind that still needs testing: an <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/mccordsville-estate-eed4300tq0-dryer-door-switch.html\">Estate EED4300TQ0 that would not start</a> because of a broken door switch. Checking the likely, low-cost part first keeps the repair no bigger than it needs to be."
+    ],
+    "asideTitle": "Replaced on McCordsville dryers",
+    "asideItems": [
+      "Drive belts",
+      "Idler pulleys",
+      "Drum support rollers",
+      "Heating elements",
+      "Thermal fuses and thermostats",
+      "Door switch"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hancock County service area",
+    "heading": "Dryer service in McCordsville and nearby Hancock County",
+    "paragraphs": [
+      "McCordsville calls are scheduled across 46055, including homes toward the Geist Reservoir area and the rest of northwest Hancock County. Nearby Vernon Township addresses are scheduled on the same route.",
+      "When you book, tell us the dryer brand and model. Several McCordsville repairs needed a belt, rollers and an idler at once, and knowing the model ahead of time helps us arrive ready for that kind of job.",
+      "We come to your home for the repair. McCordsville is part of our service area, not a separate office location."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Symptoms McCordsville customers described, and what each one leads us to check.",
+    "items": [
+      [
+        "Rattling or banging drum",
+        "We look for a flat or worn roller first. A single worn rear roller let an LG DLE4970W drum bounce."
+      ],
+      [
+        "Squeak plus a thump",
+        "Usually the rollers and idler pulley together. A Maytag Bravos XL here needed five rollers and an idler."
+      ],
+      [
+        "Motor runs, drum stays still",
+        "A broken belt is common, but we also look for what broke it, such as an idler wheel that no longer turns."
+      ],
+      [
+        "No heat after years of use",
+        "Heater, thermal fuses and thermostats are tested as a group on older dryers like a Whirlpool Cabrio of about ten years."
+      ],
+      [
+        "Scorched lint inside",
+        "Lint near the heater can scorch. We vacuum the cabinet while it is open and tell you if the vent looks restricted."
+      ],
+      [
+        "Nothing happens at Start",
+        "Door switch, thermal fuse and power are checked in order. A broken door switch stopped an Estate dryer here."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "Your McCordsville dryer appointment",
+    "steps": [
+      [
+        "Share the details",
+        "Brand, model and what you hear or notice when the dryer runs."
+      ],
+      [
+        "Inspect",
+        "We test the dryer and take it apart far enough to see the failed part."
+      ],
+      [
+        "Decide",
+        "We explain what we found and the price; nothing is replaced until you say yes."
+      ],
+      [
+        "Check the result",
+        "The dryer is put back together and run for heat and quiet tumbling."
+      ]
+    ]
+  },
+  "relatedIntro": "Need help with something else in McCordsville? Pick the appliance below.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented dryer repairs in McCordsville",
+    "intro": "Real McCordsville dryer jobs with model labels and repair photos. They describe those dryers only; yours is diagnosed separately.",
+    "stories": [
+      {
+        "slug": "mccordsville-lg-dle4970w-dryer-rattling-drum-rollers-idler-pulley",
+        "image": "images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Worn rear drum support roller found in the LG DLE4970W dryer",
+        "title": "LG DLE4970W rattling",
+        "text": "One rear roller had worn down and the drum bounced. All four rollers and the idler pulley were replaced.",
+        "link": "View the McCordsville repair"
+      },
+      {
+        "slug": "mccordsville-lg-dle5977s-dryer-belt-rollers-idler-repair",
+        "image": "images/repair-cases/lg-dle5977s-mccordsville/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG TROMM DLE5977S dryer at the McCordsville service visit",
+        "title": "LG DLE5977S that would not start",
+        "text": "Broken belt, seized rollers and a seized idler, all replaced before the dryer and drum were cleaned.",
+        "link": "View the McCordsville repair"
+      },
+      {
+        "slug": "mccordsville-maytag-medb835dc4-dryer-rollers-idler-repair",
+        "image": "images/repair-cases/maytag-dryer-mccordsville/maytag-tested.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Reassembled Maytag Bravos XL dryer during the final test in McCordsville",
+        "title": "Maytag MEDB835DC4 squeaking and thumping",
+        "text": "Five rollers and an idler pulley, plus cleaning of the lint duct and the felt seals at both ends of the drum.",
+        "link": "View the McCordsville repair"
+      },
+      {
+        "slug": "mccordsville-samsung-dv330aew-dryer-belt-idler-pulley",
+        "image": "images/repair-cases/samsung-dv330aew-mccordsville/samsung-dv330aew-dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung DV330AEW/XAA dryer with its top removed during service in McCordsville, Indiana",
+        "title": "Samsung DV330AEW/XAA with a broken belt",
+        "text": "The idler wheel had stopped turning and the belt failed. Belt and idler assembly replaced.",
+        "link": "View the McCordsville repair"
+      },
+      {
+        "slug": "mccordsville-samsung-dve50r5200w-dryer-not-heating-repair",
+        "image": "images/repair-cases/samsung-dryer-mccordsville/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung dryer reassembled and powered on after the McCordsville repair",
+        "title": "Samsung DVE50R5200W/A3 not heating",
+        "text": "New element and idler pulley, scorched lint vacuumed out, rollers left in place because they were still good.",
+        "link": "View the McCordsville repair"
+      },
+      {
+        "slug": "mccordsville-whirlpool-wed6200sw1-dryer-not-heating",
+        "image": "images/repair-cases/whirlpool-wed6200-mccordsville/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Whirlpool Cabrio dryer powered on after repair in McCordsville",
+        "title": "Whirlpool WED6200SW1 with no heat",
+        "text": "A burned-out heater on a dryer about ten years old. Heater, thermal fuses and thermostats replaced.",
+        "link": "View the McCordsville repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is my dryer rattling in McCordsville?",
+        "The drum rides on support rollers, and a worn roller lets it bounce. On an LG DLE4970W in McCordsville one rear roller had worn down; we replaced all four with the idler pulley. Loose objects in the drum or blower can also rattle, so we look before ordering parts."
+      ],
+      [
+        "Should the idler pulley be replaced with the belt?",
+        "When the idler is worn or seized, yes, because it is often why the belt failed. A Samsung DV330AEW/XAA in McCordsville broke its belt after the idler wheel stopped turning."
+      ],
+      [
+        "Is a 10-year-old dryer worth repairing?",
+        "It can be, if the cabinet and drum are sound. We repaired a Whirlpool Cabrio of about that age in McCordsville by replacing its heater and thermal parts. You get the price first, so you can compare it with buying a new dryer."
+      ],
+      [
+        "Do you check the simple parts first?",
+        "Yes. An Estate dryer in McCordsville that would not start only needed a new door switch. We test switches, fuses and power before suggesting larger repairs."
+      ],
+      [
+        "Do you repair dryers outside McCordsville town limits?",
+        "Yes. Nearby Hancock County and Vernon Township addresses are scheduled on the McCordsville route. Give us the address when booking to confirm."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the brand, model and what the dryer is doing, and we will book your McCordsville visit."
+}

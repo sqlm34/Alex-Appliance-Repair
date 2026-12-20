@@ -145,6 +145,8 @@ function updateBrandPages() {
 function updateServicePages() {
   for (const [relative, slugs] of Object.entries(serviceCases)) {
     let html = read(relative);
+    // Pages rewritten by apply-local-service-copy.py carry their own city repair cards.
+    if (html.includes('data-local-copy="proof"')) continue;
     const [city, file] = relative.split("/");
     const appliance = file.replace("-repair-services.html", "");
     const cityName = city[0].toUpperCase() + city.slice(1);

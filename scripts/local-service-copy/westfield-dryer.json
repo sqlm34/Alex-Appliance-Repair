@@ -1,0 +1,140 @@
+{
+  "page": "westfield/dryer-repair-services.html",
+  "cityLabel": "Westfield, Indiana",
+  "modelNumbers": [
+    "PTD70EBST1WS",
+    "WED5800BW0"
+  ],
+  "lead": "Westfield dryer repair for squeaking, thumping, weak heat and dryers that will not start. Our two published Westfield dryer jobs, a GE Profile and a Whirlpool Cabrio, show how a noise complaint is traced to the right part.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Two squeaking dryers with different fixes",
+    "paragraphs": [
+      "A GE Profile PTD70EBST1WS in Westfield squeaked because of worn drum bearing slides, the glides that support the front of its drum. While it was open we also found and removed a shoelace tip from inside the dryer.",
+      "A Whirlpool Cabrio WED5800BW0 squeaked and thumped. That design carries the drum on rollers, so the front and rear rollers and the idler pulley were replaced. The belt was inspected, found in good condition and kept.",
+      "Brands support the drum in different ways, so the model number tells us what to look at before we arrive. We then confirm the worn part with the drum out."
+    ],
+    "asideTitle": "Found in Westfield dryers",
+    "asideItems": [
+      "Worn drum bearing slides",
+      "Front and rear support rollers",
+      "Idler pulley",
+      "A shoelace tip inside the cabinet",
+      "Lint in the blower and duct"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Dryer service throughout Westfield",
+    "paragraphs": [
+      "Westfield appointments cover the 46074 area, including Downtown Westfield, Grand Junction, Countryside, Harmony and Chatham Hills. We confirm your address when you book.",
+      "Noise is easier to place while the dryer is running, so it helps if we can run it for a minute when we arrive, unless it smells hot or looks damaged.",
+      "Visits are scheduled around our Westfield route for the day. We come to your home; Westfield is part of our service area rather than an office location."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Dryer problems Westfield customers call about, and our first checks.",
+    "items": [
+      [
+        "High squeal while tumbling",
+        "Worn drum glides, rollers or an idler pulley. We find out which ones the model uses before ordering."
+      ],
+      [
+        "Thump on every turn",
+        "A roller with a flat spot or a worn drum support often causes a steady, rhythmic thump."
+      ],
+      [
+        "Clicking or scraping",
+        "Small items like a coin, button or shoelace tip can slip past the drum. We remove what we find."
+      ],
+      [
+        "Weak heat",
+        "Element, thermal fuse, thermostats and airflow are tested before any heating part is replaced."
+      ],
+      [
+        "Will not start",
+        "We confirm power, then check the door switch, fuse, belt and motor."
+      ],
+      [
+        "Lint in the blower",
+        "Lint that builds up in the blower and internal duct slows drying. We clean it while the dryer is apart."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What to expect on a Westfield visit",
+    "steps": [
+      [
+        "Before we come",
+        "Tell us the brand, model and what the noise or problem sounds like."
+      ],
+      [
+        "Listen and look",
+        "We run the dryer if it is safe, then open it to inspect the drum support and drive."
+      ],
+      [
+        "Price first",
+        "You approve the repair after hearing the diagnosis and cost."
+      ],
+      [
+        "Final run",
+        "The dryer is reassembled and run to check that it is quiet and heating."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliance repair pages for Westfield homes.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented dryer repairs in Westfield",
+    "intro": "Two Westfield dryer jobs with original photos and the verified model. They show those dryers’ findings; your dryer gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "westfield-ge-profile-ptd70ebst1ws-dryer-squeaking-drum-slides",
+        "image": "images/repair-cases/ge-profile-westfield/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "GE Profile dryer serviced for squeaking in Westfield, Indiana",
+        "title": "GE Profile PTD70EBST1WS squeaking",
+        "text": "New drum bearing slides, a shoelace tip removed from inside, and the dryer cleaned and tested.",
+        "link": "Open the Westfield repair"
+      },
+      {
+        "slug": "westfield-whirlpool-wed5800bw0-dryer-noise-rollers-idler-pulley",
+        "image": "images/repair-cases/whirlpool-dryer-westfield/whirlpool-cabrio-service-visit.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Whirlpool Cabrio dryer opened for a noise inspection in Westfield, Indiana",
+        "title": "Whirlpool WED5800BW0 squeak and thump",
+        "text": "Front and rear rollers and the idler pulley replaced, belt kept, blower and lint duct cleaned.",
+        "link": "Open the Westfield repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is my dryer squeaking in Westfield?",
+        "Usually a part that supports or tensions the drum has worn. On a GE Profile in Westfield it was the drum bearing slides; on a Whirlpool Cabrio it was the rollers and idler pulley. The model tells us which parts to check."
+      ],
+      [
+        "Do I need a new belt if the dryer is noisy?",
+        "Not always. On the Whirlpool WED5800BW0 we repaired in Westfield, the belt was inspected, in good condition and left in place."
+      ],
+      [
+        "Can something stuck inside a dryer cause noise?",
+        "Yes. We found a shoelace tip inside a GE Profile dryer in Westfield during a squeak repair and removed it."
+      ],
+      [
+        "Do you clean the dryer during a repair?",
+        "When the dryer is open we clean the lint we can reach, including the blower and internal duct. Cleaning the building vent run may need a vent-cleaning company."
+      ],
+      [
+        "Do you repair gas dryers in Westfield?",
+        "Yes. We service gas and electric dryers; gas models are also checked for ignition and the gas valve."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the dryer model and describe the noise or problem, and we will schedule a Westfield visit."
+}

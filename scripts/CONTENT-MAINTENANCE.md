@@ -48,3 +48,14 @@ node scripts/audit-production-seo.mjs
 ```
 
 Measure US search clicks/impressions and fixed commercial queries over complete comparable periods, separately from booking clicks and completed leads. A booking click is not a completed repair request. Do not publish new conversion claims without checking the booking system's actual completion event.
+
+## City service page copy (December 2026)
+
+City service pages listed in `scripts/local-service-copy/` have hand-written, city-specific text built from published repair stories in that same city. `scripts/apply-local-service-copy.py` writes that copy into the existing page template: it changes visible text, the city repair cards and the FAQPage entry only. URLs, titles, meta descriptions, H1s, canonicals and the other structured data stay as they are.
+
+```sh
+python scripts/apply-local-service-copy.py           # apply every copy file
+python scripts/apply-local-service-copy.py --check   # exit 1 if a page differs from its copy file
+```
+
+`apply-seo-recovery.mjs` skips pages that already carry these city repair cards. After `rebuild-local-seo.mjs --full-rebuild`, run `apply-local-service-copy.py` again before publishing. `check-service-copy.py` reports "a href changed" for these pages because the city repair cards add links; check that no link was removed.
