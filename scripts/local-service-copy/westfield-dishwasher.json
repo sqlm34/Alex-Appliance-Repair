@@ -1,0 +1,129 @@
+{
+  "page": "westfield/dishwasher-repair-services.html",
+  "cityLabel": "Westfield, Indiana",
+  "modelNumbers": [
+    "SHP78CM6N"
+  ],
+  "lead": "Westfield dishwasher repair for unusual noise, leaks, poor cleaning and standing water. Our Westfield dishwasher story is a Bosch SHP78CM6N/25 that grew noisy during the wash cycle.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "A noisy Bosch dishwasher in Westfield",
+    "paragraphs": [
+      "A Bosch SHP78CM6N/25 in Westfield made an unusual noise while washing. Inspection showed the circulation pump needed replacement. We reached the pump from below, replaced it and reassembled the dishwasher.",
+      "Bosch dishwashers are quiet when they run well, so new noise is usually a sign worth checking. A pump with wear, a foreign object near the impeller or a loose spray arm can each make noise, and they sound different.",
+      "Tell us when the sound happens, during filling, washing or draining, and what it sounds like. That helps us decide whether to look at the circulation pump, the drain pump or the spray arms first."
+    ],
+    "asideTitle": "Noise checks on Westfield dishwashers",
+    "asideItems": [
+      "Circulation pump",
+      "Drain pump",
+      "Spray arms",
+      "Debris near the impeller",
+      "Mounting and leveling"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Dishwasher service throughout Westfield",
+    "paragraphs": [
+      "Westfield dishwasher appointments cover the 46074 area, including Downtown Westfield, Grand Junction, Countryside, Harmony and Chatham Hills.",
+      "Built-in models like the Bosch we serviced here may need to come out of the cabinet to reach the pump. A clear area in front of the dishwasher helps.",
+      "Visits are scheduled around our Westfield route for the day. We come to your home; Westfield is part of our service area rather than an office location."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Dishwasher problems Westfield customers call about, and our first checks.",
+    "items": [
+      [
+        "New noise while washing",
+        "The circulation pump is a common cause. A Bosch here needed a new one."
+      ],
+      [
+        "Rattle or knock",
+        "A loose spray arm or an item that fell through the rack can hit moving parts."
+      ],
+      [
+        "Water under the unit",
+        "Many Bosch models have a base pan with a leak sensor. We find the source before resetting it."
+      ],
+      [
+        "Not draining",
+        "Filter, drain pump and hose are checked."
+      ],
+      [
+        "Spots or film on dishes",
+        "Rinse aid, water temperature and spray arm flow are reviewed."
+      ],
+      [
+        "Will not start",
+        "Door latch, child lock and the control are tested."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What to expect on a Westfield visit",
+    "steps": [
+      [
+        "Before we come",
+        "Tell us the model and describe the noise or problem."
+      ],
+      [
+        "Listen and inspect",
+        "We run the dishwasher if safe, then open it to look at the pump and arms."
+      ],
+      [
+        "Price first",
+        "You approve the repair after hearing the cause and cost."
+      ],
+      [
+        "Final run",
+        "The dishwasher is reassembled and run to check it is quiet and dry underneath."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliance repair pages for Westfield homes.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented dishwasher repair in Westfield",
+    "intro": "A Westfield dishwasher visit with the verified model and photos. Your dishwasher gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "westfield-bosch-shp78cm6n-dishwasher-noise-circulation-pump-repair",
+        "image": "images/repair-cases/bosch-circulation-pump-westfield/dishwasher.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Bosch built-in dishwasher at the Westfield, Indiana service visit",
+        "title": "Bosch SHP78CM6N/25 noisy during washing",
+        "text": "The circulation pump was replaced, with photos of the access and reassembly.",
+        "link": "Open the Westfield repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is my Bosch dishwasher suddenly loud in Westfield?",
+        "A worn circulation pump is one common reason. On a Bosch SHP78CM6N/25 in Westfield the pump needed replacement."
+      ],
+      [
+        "Is a noisy dishwasher safe to keep using?",
+        "If it still washes and does not leak, it can usually wait for the visit. Stop using it if you hear grinding with a burning smell or see water on the floor."
+      ],
+      [
+        "Do you work on Bosch dishwashers?",
+        "Yes, including built-in models like the one we repaired in Westfield."
+      ],
+      [
+        "What if my dishwasher shows a leak error?",
+        "Many Bosch models collect leaked water in a base pan. We find where the water came from before clearing the error."
+      ],
+      [
+        "Do you check the dishwasher after the repair?",
+        "Yes. We run it to confirm it is quiet and that no water is leaking underneath."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the dishwasher model and describe the noise or problem, and we will schedule a Westfield visit."
+}

@@ -1,0 +1,126 @@
+{
+  "page": "carmel/dishwasher-repair-services.html",
+  "cityLabel": "Carmel, Indiana",
+  "lead": "Dishwasher repair in Carmel for leaks, poor cleaning, water left in the tub, noise and dishwashers that will not start. Our published Carmel dishwasher job is a leak traced to the fill funnel, the part where water enters the tub.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Where the water appears tells us where to look",
+    "paragraphs": [
+      "A leaking dishwasher in Carmel was repaired by replacing its fill funnel, the part that guides incoming water into the tub. That leak showed up while the dishwasher was filling, which pointed us to the water-entry side rather than the pump or the door seal.",
+      "A leak during washing or draining usually means other parts: the door gasket, the pump and its seals, the drain hose or the spray arms. So when you book, tell us at which stage of the cycle the water shows up and where you see it, at the door, at the front feet or under the sink.",
+      "If water is reaching the floor or the cabinet, stop running the dishwasher and wipe up what you can. We test the fill, wash and drain stages before choosing a repair."
+    ],
+    "asideTitle": "Parts we check for leaks",
+    "asideItems": [
+      "Fill funnel and water inlet",
+      "Door gasket and tub edge",
+      "Circulation pump and seals",
+      "Drain hose and connections",
+      "Float and overfill switch"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Dishwasher service across Carmel",
+    "paragraphs": [
+      "Carmel dishwasher calls are scheduled in 46032 and 46033, from Midtown and Carmel City Center to Old Meridian, Home Place and the Village of WestClay.",
+      "Built-in and panel-ready dishwashers may need to be loosened from the cabinet to reach the pump or the underside. Tell us if your model has a custom door panel so we plan for it.",
+      "Arrival windows are set from that day&#8217;s Carmel route. We work in your kitchen; there is no separate Carmel office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Dishwasher problems Carmel customers call about, and where we start.",
+    "items": [
+      [
+        "Leak while filling",
+        "The fill funnel, inlet valve and float area are checked first. A Carmel leak was fixed by a new fill funnel."
+      ],
+      [
+        "Leak while washing",
+        "Door gasket, spray arms and pump seals come next, because water is moving at that point."
+      ],
+      [
+        "Dishes still dirty",
+        "Low water fill, a weak pump, blocked filters or clogged spray arms all reduce cleaning."
+      ],
+      [
+        "Water left in the tub",
+        "The drain pump, filter, hose and disposal connection are checked in order."
+      ],
+      [
+        "Grinding or humming",
+        "A worn pump or something caught in the impeller can make noise. We open it and look."
+      ],
+      [
+        "Will not start",
+        "Door latch, control lock settings, power and the control board are tested."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Carmel dishwasher visit works",
+    "steps": [
+      [
+        "Book",
+        "Tell us the model and when in the cycle the problem shows up."
+      ],
+      [
+        "Diagnose",
+        "We run a test cycle if it is safe and check the fill, wash and drain stages."
+      ],
+      [
+        "Quote",
+        "You get the cause and the price before any repair."
+      ],
+      [
+        "Leak check",
+        "After the repair we run the dishwasher and look for water underneath."
+      ]
+    ]
+  },
+  "relatedIntro": "Looking for help with another appliance in Carmel? Each one has its own page.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented dishwasher repair in Carmel",
+    "intro": "A Carmel dishwasher visit with the repair photographed. Your dishwasher still gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "carmel-dishwasher-fill-funnel",
+        "image": "images/carmel-dishwasher-fill-funnel.jpeg",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Dishwasher fill funnel during service in Carmel",
+        "title": "Fill funnel replaced for a leak",
+        "text": "A leak during filling was traced to the fill funnel, which was replaced and tested.",
+        "link": "Read this Carmel repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is my dishwasher leaking in Carmel?",
+        "It depends on when the water appears. A Carmel dishwasher that leaked while filling needed a new fill funnel. Leaks during washing or draining usually come from the door gasket, pump seals or hoses."
+      ],
+      [
+        "Should I keep using a leaking dishwasher?",
+        "No. Water can damage flooring and cabinets. Turn it off, wipe up the water and book a visit."
+      ],
+      [
+        "Can you repair a panel-ready dishwasher?",
+        "Yes. Tell us about the custom panel when booking, since it may need to be removed or the dishwasher loosened from the cabinet."
+      ],
+      [
+        "Why are my dishes coming out dirty?",
+        "Low water fill, a clogged filter, blocked spray arms or a weak circulation pump. We test each before suggesting a part."
+      ],
+      [
+        "Do you check for leaks after the repair?",
+        "Yes. We run the dishwasher and look underneath for water before we leave."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the dishwasher model and when the problem shows up, and we will plan your Carmel visit."
+}

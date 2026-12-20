@@ -1,0 +1,148 @@
+{
+  "page": "fishers/dishwasher-repair-services.html",
+  "cityLabel": "Fishers, Indiana",
+  "modelNumbers": [
+    "GDT645SYN8FS"
+  ],
+  "lead": "Fishers dishwasher repair for water under the dishwasher, dirty dishes, standing water and noise. Our Fishers dishwasher story covers a GE GDT645SYN8FS leak caused by a damaged circulation pump seal.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "A leak under a GE dishwasher in Fishers",
+    "paragraphs": [
+      "Water was collecting under a GE GDT645SYN8FS in Fishers. The cause was a worn circulation pump seal, the seal around the pump that moves water through the spray arms. We replaced it; the repair itself took about 30 minutes.",
+      "We then ran the dishwasher through filling, circulation, washing and draining and checked underneath at each stage. No water appeared, so the repair was finished.",
+      "Not every leak is the pump. Door gaskets, the fill area and the drain hose can each let water out, so we confirm the source before replacing anything.",
+      "When the leak shows up only now and then, a photo of the water and a note of the cycle stage are very useful. Intermittent leaks are easier to find when we know when to watch, and we can then run that part of the cycle while looking underneath."
+    ],
+    "asideTitle": "Checked on Fishers leak calls",
+    "asideItems": [
+      "Circulation pump seal",
+      "Door gasket",
+      "Fill and inlet area",
+      "Drain hose and clamps",
+      "Underside of the tub"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Where we repair dishwashers in Fishers",
+    "paragraphs": [
+      "We cover Fishers addresses in 46037 and 46038 and nearby 46040, including Geist, Saxony, Sunblest and Downtown Fishers.",
+      "Leak repairs often mean sliding the dishwasher out of the cabinet to reach the pump from below, as on the GE we repaired here. A clear path in front of the dishwasher helps.",
+      "Arrival windows follow the Fishers route for the day. We come to your home; there is no separate Fishers office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Dishwasher problems reported in Fishers, and our first checks.",
+    "items": [
+      [
+        "Water under the dishwasher",
+        "Pump seals, gaskets and hoses are checked. A GE here leaked from its circulation pump seal."
+      ],
+      [
+        "Dishes not clean",
+        "Filters, spray arms, water fill and the circulation pump are tested."
+      ],
+      [
+        "Standing water",
+        "The drain pump, filter and drain hose are checked, including the connection to the disposal."
+      ],
+      [
+        "Loud during washing",
+        "A failing pump or debris near the impeller is a common source of noise."
+      ],
+      [
+        "Error lights flashing",
+        "Codes help us choose what to test; they do not name a part by themselves."
+      ],
+      [
+        "Will not dry",
+        "Heating element, vent and rinse-aid settings are checked depending on the model."
+      ]
+    ]
+  },
+  "prepare": {
+    "eyebrow": "Prepare for diagnosis",
+    "heading": "What to tell us before a Fishers dishwasher visit",
+    "paragraphs": [
+      "Tell us at which stage the problem appears, filling, washing or draining, and where you see water. Note any error lights and whether the dishwasher was recently installed or the sink plumbing changed.",
+      "If water is reaching the floor, stop using the dishwasher. Do not remove panels or disconnect the water line yourself."
+    ],
+    "asideTitle": "Useful to have ready",
+    "asideItems": [
+      "Model number from the door edge",
+      "Where the water appears",
+      "Error lights or codes",
+      "Recent plumbing changes"
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What happens on a Fishers dishwasher call",
+    "steps": [
+      [
+        "Tell us",
+        "Model, symptom and when in the cycle it happens."
+      ],
+      [
+        "Find the source",
+        "We run the dishwasher and check the fill, wash and drain stages."
+      ],
+      [
+        "Approve",
+        "You hear the cause and the price before work starts."
+      ],
+      [
+        "Leak test",
+        "After the repair we run it again and check underneath for water."
+      ]
+    ]
+  },
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented dishwasher repair in Fishers",
+    "intro": "A real Fishers dishwasher visit with the verified model and photos. Your dishwasher gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "ge-dishwasher-leak-repair-fishers-indiana",
+        "image": "images/repair-cases/ge-dishwasher-leak-fishers/ge-dishwasher-underneath-repair.webp",
+        "width": 1200,
+        "height": 900,
+        "alt": "GE dishwasher removed for access to the circulation pump in Fishers",
+        "title": "GE GDT645SYN8FS leaking underneath",
+        "text": "A worn circulation pump seal was replaced, then filling, washing and draining were checked with no leaks.",
+        "link": "See the Fishers repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is water under my dishwasher in Fishers?",
+        "On a GE GDT645SYN8FS in Fishers, a worn circulation pump seal let water out under the tub. Door gaskets and hoses can cause the same symptom, so we find the source first."
+      ],
+      [
+        "How long does a pump seal repair take?",
+        "The repair on the GE in Fishers took about 30 minutes once the cause was found. Diagnosis and the leak test after it add time."
+      ],
+      [
+        "Do you pull the dishwasher out of the cabinet?",
+        "When the repair needs access from below, yes. We reinstall it afterward."
+      ],
+      [
+        "Why is there water in the bottom after a cycle?",
+        "A clogged filter, a kinked drain hose or a failing drain pump. We check them in that order."
+      ],
+      [
+        "Should I run the dishwasher until you arrive?",
+        "Not if it leaks onto the floor. Otherwise, note what happens so you can describe it."
+      ],
+      [
+        "Can a new dishwasher installation cause leaks?",
+        "Yes. A loose drain hose clamp, a kinked line or a dishwasher that is not level can let water out. Tell us if the dishwasher or the sink plumbing was changed recently."
+      ]
+    ]
+  },
+  "ctaText": "Send the dishwasher model and where you see the problem, and we will set up a Fishers visit."
+}

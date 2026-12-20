@@ -1,0 +1,151 @@
+{
+  "page": "fishers/refrigerator-repair-services.html",
+  "cityLabel": "Fishers, Indiana",
+  "modelNumbers": [
+    "FFHS2311LBNA",
+    "RFG237AAWP",
+    "WRS325SDHZ01"
+  ],
+  "lead": "Fishers refrigerator repair for no ice, no water from the door, warm temperatures and cooling that comes and goes. Three Fishers refrigerator jobs on Frigidaire, Samsung and Whirlpool models are documented on our site.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "No ice in Fishers: two causes, two repairs",
+    "paragraphs": [
+      "Two Fishers refrigerators stopped making ice, and they needed different parts. A Frigidaire FFHS2311LBNA had no ice and no water at the door; the water inlet valve that feeds both had failed. After a new valve, both worked again.",
+      "A Whirlpool WRS325SDHZ01 had water reaching the ice maker, but the ice maker itself had stopped. We replaced the ice maker assembly and watched the mold fill and the new unit make ice.",
+      "Cooling problems take patience. A Samsung RFG237AAWP/XAA held 37&#176;F one day and warmed up the next, because its fan motor ran only some of the time. We replaced the fan motor and a sensor."
+    ],
+    "asideTitle": "Work on Fishers refrigerators",
+    "asideItems": [
+      "Water inlet valve",
+      "Ice maker assembly",
+      "Fan motor",
+      "Temperature sensor",
+      "Dispenser and ice checks"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Where we repair refrigerators in Fishers",
+    "paragraphs": [
+      "We cover Fishers addresses in 46037 and 46038 and nearby 46040, including Geist, Saxony, Sunblest and Downtown Fishers.",
+      "If cooling is weak, move food that spoils quickly into a cooler and keep the doors closed. Tell us the temperatures you have seen and on which days.",
+      "Arrival windows follow the Fishers route for the day. We come to your home; there is no separate Fishers office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Refrigerator problems reported in Fishers, and our first checks.",
+    "items": [
+      [
+        "No ice and no water",
+        "Both usually share one water inlet valve. A Frigidaire here needed a new valve."
+      ],
+      [
+        "Water works but no ice",
+        "The ice maker itself is tested. A Whirlpool in Fishers needed a new ice maker assembly."
+      ],
+      [
+        "Temperature goes up and down",
+        "A fan that runs only some of the time can do this. We check fans and sensors."
+      ],
+      [
+        "Warm fresh-food side",
+        "Airflow from the freezer, fans and defrost parts are checked."
+      ],
+      [
+        "Frost in the freezer",
+        "Door seals, defrost parts and drains are checked."
+      ],
+      [
+        "Noise from the back",
+        "Condenser fan and compressor area are inspected."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What happens on a Fishers refrigerator call",
+    "steps": [
+      [
+        "Tell us",
+        "Model, symptom and any temperatures you have noted."
+      ],
+      [
+        "Find the cause",
+        "We test water supply, ice maker, fans or sensors depending on the symptom."
+      ],
+      [
+        "Approve",
+        "You hear the diagnosis and price before work starts."
+      ],
+      [
+        "Confirm",
+        "After the repair we check that water, ice or cooling is working."
+      ]
+    ]
+  },
+  "relatedIntro": "Need help with another appliance in Fishers? Choose it below.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented refrigerator repairs in Fishers",
+    "intro": "Three Fishers refrigerator visits with verified models and photos. They show those refrigerators; yours is diagnosed on its own.",
+    "stories": [
+      {
+        "slug": "fishers-frigidaire-ffhs2311lbna-water-inlet-valve",
+        "image": "images/repair-cases/frigidaire-ffhs2311lbna-fishers/service.webp",
+        "width": 707,
+        "height": 728,
+        "alt": "Rear service compartment and water inlet valve of the Frigidaire refrigerator",
+        "title": "Frigidaire FFHS2311LBNA with no ice or water",
+        "text": "A failed water inlet valve was replaced; the dispenser and ice maker worked again.",
+        "link": "See the Fishers repair"
+      },
+      {
+        "slug": "fishers-whirlpool-wrs325sdhz01-refrigerator-ice-maker-replacement",
+        "image": "images/repair-cases/whirlpool-wrs325sdhz01-ice-maker-fishers/refrigerator.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Whirlpool side-by-side refrigerator serviced in Fishers, Indiana",
+        "title": "Whirlpool WRS325SDHZ01 not making ice",
+        "text": "Ice maker assembly replaced; water fill and ice production confirmed.",
+        "link": "See the Fishers repair"
+      },
+      {
+        "slug": "fishers-samsung-rfg237aawp-refrigerator-fan-motor-sensor",
+        "image": "images/repair-cases/samsung-rfg237aawp-fishers/samsung-rfg237aawp-refrigerator.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung RFG237AAWP/XAA refrigerator serviced for inconsistent cooling in Fishers, Indiana",
+        "title": "Samsung RFG237AAWP/XAA warming up",
+        "text": "The fan motor ran only some of the time. Fan motor and sensor replaced.",
+        "link": "See the Fishers repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my refrigerator have no ice and no water in Fishers?",
+        "Both often depend on one water inlet valve. On a Frigidaire FFHS2311LBNA in Fishers that valve had failed; a new one restored ice and water."
+      ],
+      [
+        "Water dispenses but there is no ice. Why?",
+        "Then the water supply is working and the ice maker is suspect. A Whirlpool WRS325SDHZ01 in Fishers needed a new ice maker assembly."
+      ],
+      [
+        "My refrigerator is cold some days and warm on others. What could it be?",
+        "A fan that runs only part of the time is one cause. On a Samsung RFG237AAWP/XAA in Fishers the fan motor and a sensor were replaced."
+      ],
+      [
+        "How long until a new ice maker makes ice?",
+        "It takes several hours to make the first batch. We confirm it fills with water before we leave."
+      ],
+      [
+        "Should I move the refrigerator before you arrive?",
+        "No. Leave it in place; we move it if the repair needs access to the back."
+      ]
+    ]
+  },
+  "ctaText": "Send the refrigerator model and what you are seeing, and we will set up a Fishers visit."
+}
