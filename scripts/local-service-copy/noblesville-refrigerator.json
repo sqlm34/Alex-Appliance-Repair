@@ -1,0 +1,128 @@
+{
+  "page": "noblesville/refrigerator-repair-services.html",
+  "cityLabel": "Noblesville, Indiana",
+  "modelNumbers": [
+    "GR-L228NKSM"
+  ],
+  "lead": "Noblesville refrigerator repair for noise, error codes, warm temperatures and frost. Our Noblesville refrigerator story is an LG GR-L228NKSM that was noisy and showed an E FF error.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "An LG refrigerator with an E FF code in Noblesville",
+    "paragraphs": [
+      "An LG GR-L228NKSM French-door refrigerator in Noblesville was making noise and showed E and FF on its control panel. We tested the fan motor with a diagnostic tester instead of replacing it on the code alone, confirmed it had failed, and replaced it.",
+      "After reassembly the refrigerator was checked to confirm it ran normally. Error codes are a good starting point, but the test shows whether the part, its wiring or the control is at fault.",
+      "Refrigerator noise has other sources too, such as the condenser fan at the back or ice touching a fan blade. We listen with the doors open and closed to narrow it down."
+    ],
+    "asideTitle": "Noblesville refrigerator work",
+    "asideItems": [
+      "Fan motor testing",
+      "Fan motor replacement",
+      "Error code diagnosis",
+      "Reassembly and operation check"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Refrigerator service across Noblesville",
+    "paragraphs": [
+      "Noblesville refrigerator calls run across 46060 and 46062, including Downtown Noblesville, Hazel Dell, Sagamore and the Morse Reservoir area.",
+      "If a code is on the display, write it down or take a photo before you power-cycle the refrigerator. It helps us test the right part first.",
+      "Appointment windows are set from the Noblesville route. We work at your home and have no separate Noblesville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Refrigerator problems Noblesville customers call about.",
+    "items": [
+      [
+        "Error code on the display",
+        "Codes such as E FF on LG point to a fan circuit. We test the fan before replacing it."
+      ],
+      [
+        "Humming or rattling",
+        "Fans, ice on fan blades and the compressor area are checked."
+      ],
+      [
+        "Fresh food too warm",
+        "Airflow from the freezer, fans and defrost parts are tested."
+      ],
+      [
+        "Frost on the back wall",
+        "Defrost heater, sensor and drain are checked."
+      ],
+      [
+        "Ice maker not working",
+        "Water supply, valve and ice maker are tested."
+      ],
+      [
+        "Water under the drawers",
+        "Defrost drain and water lines are inspected."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "From your call to a quiet, cold refrigerator",
+    "steps": [
+      [
+        "Call or book online",
+        "Give us the model and any code on the display."
+      ],
+      [
+        "Diagnose",
+        "We test the parts the code or noise points to."
+      ],
+      [
+        "Agree on the repair",
+        "You get the price first and decide."
+      ],
+      [
+        "Check",
+        "We reassemble and confirm the refrigerator runs normally."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Noblesville appliance pages, if the freezer or dishwasher needs help too.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented refrigerator repair in Noblesville",
+    "intro": "A Noblesville refrigerator visit with the verified model and photos. Your refrigerator gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "noblesville-lg-gr-l228nksm-freezer-fan-error",
+        "image": "images/repair-cases/lg-fan-noblesville/lg-refrigerator-noise.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG refrigerator displaying a fan error during the Noblesville service visit",
+        "title": "LG GR-L228NKSM with an E FF error",
+        "text": "The fan motor was tested with a diagnostic tester, replaced and the refrigerator checked.",
+        "link": "Read the Noblesville repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "What does E FF mean on my LG refrigerator in Noblesville?",
+        "It points to a fan circuit. On an LG GR-L228NKSM in Noblesville we tested the fan motor, found it had failed and replaced it."
+      ],
+      [
+        "Can I clear the code by unplugging the refrigerator?",
+        "It may clear for a while, but it usually returns if a part has failed. Note the code before you unplug it."
+      ],
+      [
+        "Why is my refrigerator noisy?",
+        "Fans are a common source. We check the fans and look for ice touching a blade."
+      ],
+      [
+        "Do you test parts before replacing them?",
+        "Yes. On the LG in Noblesville the fan motor was tested with a diagnostic tester first."
+      ],
+      [
+        "Do I need to empty the refrigerator before the visit?",
+        "Usually not, but clearing access to the back panel inside helps if the fan is in there."
+      ]
+    ]
+  },
+  "ctaText": "Have the refrigerator model and any error code ready; we will schedule the Noblesville visit."
+}

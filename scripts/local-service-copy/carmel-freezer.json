@@ -1,0 +1,160 @@
+{
+  "page": "carmel/freezer-repair-services.html",
+  "cityLabel": "Carmel, Indiana",
+  "modelNumbers": [
+    "CVE28DP4NBW2",
+    "CVE28DP2NJS1"
+  ],
+  "lead": "Freezer repair in Carmel for noisy freezer fans, ice on the freezer floor, frost on the back wall and food that will not stay frozen. Our Carmel freezer jobs include two Café French-door models and an evaporator fan replacement.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "What we found inside Carmel freezers",
+    "paragraphs": [
+      "Most freezer problems we see in Carmel start behind the back panel, where the evaporator coil and its fan sit. On a Caf&eacute; CVE28DP4NBW2 the freezer had become noisy; we replaced the evaporator fan and the thermistor that reports freezer temperature, and cleared the drain line with steam before closing it up.",
+      "On another Caf&eacute;, a CVE28DP2NJS1, the freezer floor was covered by a sheet of ice. Defrost water could not leave because insulation foam had found its way into the drain. Once that was removed, water ran through the drain again.",
+      "Frost on the back panel, a fan that rattles or a freezer that warms slowly all point to this area. We check the fan, the defrost parts and the drain together, because one problem often leads to the next."
+    ],
+    "asideTitle": "Freezer work in Carmel",
+    "asideItems": [
+      "Evaporator fan motors",
+      "Freezer thermistor",
+      "Defrost drain clearing",
+      "Steam cleaning of the drain line",
+      "Evaporator defrost"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Freezer service across Carmel",
+    "paragraphs": [
+      "We schedule Carmel freezer calls in 46032 and 46033, from the Arts &amp; Design District to Carmel City Center and the Village of WestClay.",
+      "If the freezer is warming, keep the door shut and move what you can to another freezer or a cooler. Let us know if the freezer is in a garage, since cold or hot garages affect how some models run.",
+      "Arrival windows follow the Carmel route for the day. We come to your home; there is no separate Carmel office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Freezer problems Carmel customers have called about, and what we check first.",
+    "items": [
+      [
+        "Fan noise from the back",
+        "The evaporator fan, or ice touching its blade, is the usual source. A Café here needed a new fan."
+      ],
+      [
+        "Ice on the freezer floor",
+        "Defrost water that cannot drain freezes in place. We clear the drain and find what blocked it."
+      ],
+      [
+        "Frost on the back panel",
+        "A defrost heater, sensor or control that is not doing its job lets frost build up on the coil."
+      ],
+      [
+        "Food softening",
+        "Fans, defrost parts and door seals are checked, and the temperature is measured."
+      ],
+      [
+        "Water under the refrigerator",
+        "Freezer defrost water can escape when the drain is blocked."
+      ],
+      [
+        "Freezer too cold or too warm",
+        "A temperature sensor such as a thermistor can misreport and confuse the control."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Carmel freezer visit works",
+    "steps": [
+      [
+        "Book",
+        "Tell us the model and whether you see frost, ice, noise or soft food."
+      ],
+      [
+        "Inspect",
+        "We remove the back panel if needed and check the fan, coil, defrost parts and drain."
+      ],
+      [
+        "Quote",
+        "You get the cause and price before anything is replaced."
+      ],
+      [
+        "Restart",
+        "We reassemble, confirm the fan runs and the drain flows, and explain how long it needs to cool down."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliance pages for Carmel homes.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented freezer repairs in Carmel",
+    "intro": "Carmel visits where the work was in the freezer section, with photos. Your freezer still gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "carmel-cafe-freezer-making-noise-fan-thermistor-repair",
+        "image": "images/repair-cases/cafe-freezer-noise-carmel/refrigerator.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Café refrigerator at the Carmel, Indiana service visit",
+        "title": "Café CVE28DP4NBW2 noisy freezer",
+        "text": "Evaporator fan and thermistor replaced; drain line cleared with steam before reassembly.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-cafe-cve28dp2njs1-freezer-drain",
+        "image": "images/repair-cases/cafe-freezer-drain-carmel/cafe-cve28dp2njs1-freezer-ice-before.webp",
+        "width": 720,
+        "height": 1220,
+        "alt": "Café CVE28DP2NJS1 in Carmel with the freezer drawer removed and ice visible below",
+        "title": "Café CVE28DP2NJS1 freezer ice sheet",
+        "text": "Foam in the defrost drain trapped the water. Drain cleared and flow confirmed.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-freezer-evaporator-fan",
+        "image": "images/carmel-completed-repairs/carmel-completed-repair-27.webp",
+        "width": 640,
+        "height": 480,
+        "alt": "Freezer evaporator fan motor replacement",
+        "title": "Freezer evaporator fan motor",
+        "text": "A Carmel freezer evaporator fan motor replaced, with the cooling section opened for access.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-frozen-evaporator-defrost",
+        "image": "images/carmel-completed-repairs/carmel-completed-repair-50.webp",
+        "width": 640,
+        "height": 480,
+        "alt": "Frozen refrigerator evaporator coil defrost service",
+        "title": "Frozen evaporator coil defrosted",
+        "text": "Heavy frost on the coil documented and defrosted during a Carmel visit.",
+        "link": "Read this Carmel repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is my freezer making a fan noise in Carmel?",
+        "Often the evaporator fan is worn or ice is touching it. On a Café CVE28DP4NBW2 in Carmel we replaced the evaporator fan and the thermistor and cleared the drain line."
+      ],
+      [
+        "Why is there ice on the bottom of my freezer?",
+        "Defrost water is not draining. On a Café CVE28DP2NJS1 in Carmel, insulation foam was blocking the drain."
+      ],
+      [
+        "Can I defrost the freezer myself?",
+        "Unplugging and letting it thaw can help short term, but the frost usually returns unless the cause is found. Never chip ice off the coil."
+      ],
+      [
+        "Do you repair freezers in garages?",
+        "Yes. Tell us it is in a garage, because temperature there affects some models."
+      ],
+      [
+        "How long after the repair until it is cold again?",
+        "It takes several hours to bring the freezer back down. Keep the door closed during that time."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the freezer or refrigerator model and what you see, and we will plan the Carmel visit."
+}

@@ -1,0 +1,129 @@
+{
+  "page": "mccordsville/stove-repair-services.html",
+  "cityLabel": "McCordsville, Indiana",
+  "modelNumbers": [
+    "LDE4413ST"
+  ],
+  "lead": "Stove and oven repair in McCordsville for burners stuck on high, ovens that will not heat and cooktop problems. Our McCordsville range story is an LG LDE4413ST whose burner heated on high even at the lowest setting.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "A burner that would not turn down",
+    "paragraphs": [
+      "An LG LDE4413ST electric range in McCordsville, with a glass cooktop and a double oven, had a burner that heated at full power even on the lowest setting. The surface-element control switch for that burner had failed. We replaced it, and the burner followed the knob again.",
+      "A burner stuck on high is a safety concern: pots boil over and the glass can get very hot. Use the other burners until it is repaired, and turn it off at the knob or breaker if it will not respond.",
+      "The same symptom can come from a control board on some models with touch controls, so the model number matters before we order a part."
+    ],
+    "asideTitle": "Range checks in McCordsville",
+    "asideItems": [
+      "Surface-element control switches",
+      "Cooktop elements",
+      "Oven bake and broil elements",
+      "Terminal block and power cord",
+      "Double-oven controls"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hancock County service area",
+    "heading": "Range and oven repair in McCordsville and nearby Hancock County",
+    "paragraphs": [
+      "McCordsville range calls are scheduled across 46055, including homes toward the Geist Reservoir area and the rest of northwest Hancock County.",
+      "Nearby Vernon Township addresses are scheduled on the same route.",
+      "We come to your home for the repair; McCordsville is part of our service area, not an office location."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Range problems we are asked about in McCordsville, and our first checks.",
+    "items": [
+      [
+        "Burner stuck on high",
+        "The burner’s control switch is the first suspect. An LG here needed a new one."
+      ],
+      [
+        "Burner will not heat",
+        "Element, switch and wiring are tested."
+      ],
+      [
+        "Oven will not heat",
+        "Bake and broil elements or gas igniters are checked, depending on the range."
+      ],
+      [
+        "Uneven baking",
+        "Temperature sensor, elements and fan on convection models are tested."
+      ],
+      [
+        "Glass cooktop cracked",
+        "A cracked top should not be used; we check whether a replacement top is available."
+      ],
+      [
+        "No power at all",
+        "Breaker, cord and terminal block are checked first."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "Your McCordsville range appointment",
+    "steps": [
+      [
+        "Share the details",
+        "Model, gas or electric, and which burner or oven is affected."
+      ],
+      [
+        "Inspect",
+        "We test the switch, element or control for that burner or oven."
+      ],
+      [
+        "Decide",
+        "You get the diagnosis and price; nothing is replaced without your yes."
+      ],
+      [
+        "Confirm",
+        "We run the burner or oven after the repair to check the heat follows the setting."
+      ]
+    ]
+  },
+  "relatedIntro": "Need another appliance looked at in McCordsville? Choose it below.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented range repair in McCordsville",
+    "intro": "A McCordsville range visit with the verified model and photos. Your range is diagnosed separately.",
+    "stories": [
+      {
+        "slug": "mccordsville-lg-lde4413st-burner-stays-on-high",
+        "image": "images/repair-cases/lg-switch-mccordsville/lg-lde4413st-range.webp",
+        "width": 1080,
+        "height": 1440,
+        "alt": "LG LDE4413ST electric range serviced for excessive burner heat in McCordsville, Indiana",
+        "title": "LG LDE4413ST burner stuck on high",
+        "text": "A failed surface-element control switch replaced; normal heat control confirmed after testing.",
+        "link": "View the McCordsville repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my burner stay on high in McCordsville?",
+        "Usually the burner’s control switch has failed. On an LG LDE4413ST in McCordsville we replaced the switch and normal heat control returned."
+      ],
+      [
+        "Is it safe to use a burner that stays on high?",
+        "Not without watching it closely. Use other burners until it is repaired."
+      ],
+      [
+        "Do you repair glass-top electric ranges?",
+        "Yes, including double-oven models like the LG we repaired in McCordsville."
+      ],
+      [
+        "Do you repair gas ranges too?",
+        "Yes. Gas ranges have igniters and valves instead of elements, and we test those."
+      ],
+      [
+        "Do you serve addresses outside McCordsville town limits?",
+        "Yes, nearby Hancock County and Vernon Township addresses are on the same route."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the range model and which burner or oven is acting up, and we will book your McCordsville visit."
+}

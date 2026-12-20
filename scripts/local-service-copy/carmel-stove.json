@@ -1,0 +1,151 @@
+{
+  "page": "carmel/stove-repair-services.html",
+  "cityLabel": "Carmel, Indiana",
+  "modelNumbers": [
+    "KFGD500ESS01",
+    "KSDG950ESS1",
+    "LDE4413ST"
+  ],
+  "lead": "Stove and oven repair in Carmel for ovens that will not heat, uneven baking and ranges with no power to the burners. Three Carmel range jobs on KitchenAid and LG models are documented on our site.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Three Carmel ranges, three different heat problems",
+    "paragraphs": [
+      "A KitchenAid KFGD500ESS01 double-oven gas range in Carmel had a cold lower oven and an upper oven that heated poorly. The fix was three new oven igniters, after which both ovens were tested.",
+      "A KitchenAid KSDG950ESS1 dual-fuel downdraft range would not heat in Bake. The gas burners on top and the electric oven work separately, and here the bake element itself was damaged. It was replaced and the oven checked in preheat and with a thermometer.",
+      "An LG LDE4413ST/00 had a working display but no heat anywhere. A loose high-current connection had overheated and burned the terminal block and the power cord, so both were replaced. A display that lights up does not mean full power is reaching the elements."
+    ],
+    "asideTitle": "Work on Carmel ranges",
+    "asideItems": [
+      "Gas oven igniters",
+      "Bake heating element",
+      "Terminal block and power cord",
+      "Preheat and thermometer checks",
+      "Dual-fuel and double-oven models"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Stove and oven service across Carmel",
+    "paragraphs": [
+      "Carmel range and oven calls are scheduled in 46032 and 46033, including Old Meridian, Midtown, Home Place and the Village of WestClay.",
+      "Let us know if the range is gas, electric or dual fuel, and whether it is freestanding, slide-in or a wall oven. Downdraft and double-oven models take more time to open up.",
+      "Arrival windows are set from the day&#8217;s Carmel route. We come to your home; there is no separate Carmel office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Range and oven problems Carmel customers call about, and our first checks.",
+    "items": [
+      [
+        "Gas oven will not heat",
+        "A weak igniter may glow but not open the gas valve. We test igniters before other parts."
+      ],
+      [
+        "Bake works poorly or not at all",
+        "On electric and dual-fuel ovens the bake element and its wiring are checked."
+      ],
+      [
+        "Display on, nothing heats",
+        "Power at the terminal block, the cord and the outlet are checked; a burned connection can cause it."
+      ],
+      [
+        "One oven of two not heating",
+        "Double ovens have separate heating parts. A Carmel KitchenAid needed three igniters."
+      ],
+      [
+        "Burner stuck on high",
+        "A failed burner control switch is a common cause on electric cooktops."
+      ],
+      [
+        "Burning smell at the back",
+        "Stop using the range. An overheated connection needs to be checked before it is used again."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Carmel range visit works",
+    "steps": [
+      [
+        "Book",
+        "Tell us the model, fuel type and which part of the range is not working."
+      ],
+      [
+        "Diagnose",
+        "We test igniters, elements, switches and the power connection as needed."
+      ],
+      [
+        "Quote",
+        "You get the cause and price before any repair."
+      ],
+      [
+        "Heat test",
+        "After the repair we run the oven or burners and check that they heat."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliance pages for your Carmel home.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented stove and oven repairs in Carmel",
+    "intro": "Three Carmel range visits with verified models and photos. Your range is diagnosed on its own.",
+    "stories": [
+      {
+        "slug": "carmel-kitchenaid-kfgd500ess01-double-oven-igniter-replacement",
+        "image": "images/repair-cases/kitchenaid-kfgd500ess01-igniters-carmel/double-oven-range.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "KitchenAid stainless steel double-oven gas range serviced in Carmel, Indiana",
+        "title": "KitchenAid KFGD500ESS01 double oven",
+        "text": "Lower oven cold, upper oven weak. Three igniters replaced and both ovens tested.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-kitchenaid-ksdg950ess1-bake-element",
+        "image": "images/repair-cases/kitchenaid-ksdg950ess1-bake-element-carmel/kitchenaid-ksdg950ess1-dual-fuel-range-carmel.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "KitchenAid KSDG950ESS1 dual-fuel range serviced in Carmel, Indiana",
+        "title": "KitchenAid KSDG950ESS1 with no Bake heat",
+        "text": "Damaged bake element replaced; preheat and oven temperature checked afterward.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-lg-lde4413st-terminal-block",
+        "image": "images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp",
+        "width": 1020,
+        "height": 1290,
+        "alt": "LG LDE4413ST electric range serviced in Carmel, Indiana",
+        "title": "LG LDE4413ST with no heat at all",
+        "text": "A burned terminal block and damaged power cord replaced after a loose connection overheated.",
+        "link": "Read this Carmel repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why will my gas oven not heat in Carmel?",
+        "A weak igniter is a common cause. On a KitchenAid double-oven gas range in Carmel we replaced three oven igniters to get both ovens heating."
+      ],
+      [
+        "The display works but nothing heats. What is wrong?",
+        "The control may have low-voltage power while the elements do not. On an LG LDE4413ST in Carmel a loose connection had burned the terminal block and cord."
+      ],
+      [
+        "Do you repair dual-fuel ranges?",
+        "Yes. On a KitchenAid KSDG950ESS1 in Carmel, the electric bake element had failed while the gas burners worked."
+      ],
+      [
+        "Is a burning smell from my range dangerous?",
+        "It can be. Turn the range off and do not use it until an overheated connection or part is ruled out."
+      ],
+      [
+        "Do you check the oven temperature after a repair?",
+        "Yes, when the oven was the problem. We run it and check that it heats."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the range model and which part will not heat, and we will plan the Carmel visit."
+}

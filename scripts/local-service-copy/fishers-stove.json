@@ -1,0 +1,129 @@
+{
+  "page": "fishers/stove-repair-services.html",
+  "cityLabel": "Fishers, Indiana",
+  "modelNumbers": [
+    "PLEB27S8CCC"
+  ],
+  "lead": "Fishers stove and oven repair for wall ovens that will not turn on, ovens that do not heat and ranges with burner problems. Our Fishers oven story is a 22-year-old Frigidaire wall oven brought back with a new control board.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "A 22-year-old wall oven back in service",
+    "paragraphs": [
+      "A Frigidaire PLEB27S8CCC built-in electric wall oven in Fishers, made in January 2004, would not turn on or heat. Testing pointed to the electronic control board. We replaced it, reassembled the oven and saw it operate in bake mode.",
+      "Older wall ovens are often worth repairing when the cabinet, door and elements are in good shape, because replacing a built-in oven can also mean cabinet work. We give you the price of the repair first so you can weigh it.",
+      "A wall oven has to come partly out of its cabinet for some repairs. We handle that, but tell us about trim or cabinetry around it when booking."
+    ],
+    "asideTitle": "Wall oven and range work",
+    "asideItems": [
+      "Electronic control board",
+      "Bake and broil elements",
+      "Temperature sensor",
+      "Door lock on self-clean models",
+      "Wall oven removal and reinstall"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Where we repair ovens in Fishers",
+    "paragraphs": [
+      "We cover Fishers addresses in 46037 and 46038 and nearby 46040, including Geist, Saxony, Sunblest and Downtown Fishers.",
+      "For a built-in wall oven like the Frigidaire we repaired in Fishers, please have the model label ready. On wall ovens it is often on the frame behind the door or around the lower drawer.",
+      "Arrival windows follow the Fishers route for the day. We come to your home; there is no separate Fishers office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Oven and range problems reported in Fishers, and where we start.",
+    "items": [
+      [
+        "Oven will not turn on",
+        "Power, fuses and the control board are tested. A Frigidaire here needed a new board."
+      ],
+      [
+        "Oven does not heat",
+        "Bake and broil elements, the temperature sensor and the control are checked."
+      ],
+      [
+        "Temperature is off",
+        "The oven sensor and calibration are checked against a thermometer."
+      ],
+      [
+        "Door stays locked",
+        "Self-clean lock motors and switches can fail after a cleaning cycle."
+      ],
+      [
+        "Surface burner will not heat",
+        "Element, switch and wiring are tested on electric cooktops."
+      ],
+      [
+        "Error code on the panel",
+        "The code tells us which circuit to test first."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What happens on a Fishers oven call",
+    "steps": [
+      [
+        "Tell us",
+        "Model, wall oven or range, and what the oven does or does not do."
+      ],
+      [
+        "Find the cause",
+        "We test power, controls, sensors and elements."
+      ],
+      [
+        "Approve",
+        "You hear the diagnosis and price before work starts."
+      ],
+      [
+        "Bake test",
+        "After the repair we run the oven to confirm it heats."
+      ]
+    ]
+  },
+  "relatedIntro": "Need another appliance looked at in Fishers? Choose it below.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented oven repair in Fishers",
+    "intro": "A Fishers wall oven visit with the verified model and photos. Your oven gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "fishers-frigidaire-wall-oven-not-heating-control-board",
+        "image": "images/repair-cases/frigidaire-wall-oven-fishers/finished-oven.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Frigidaire built-in oven operating after control board replacement in Fishers",
+        "title": "Frigidaire PLEB27S8CCC wall oven",
+        "text": "A 22-year-old built-in oven that would not turn on. New control board; bake mode working after reassembly.",
+        "link": "See the Fishers repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "My wall oven will not turn on in Fishers. What could it be?",
+        "Power, a fuse or the control board. On a 22-year-old Frigidaire PLEB27S8CCC in Fishers the electronic control board had failed and was replaced."
+      ],
+      [
+        "Is an old wall oven worth repairing?",
+        "It can be. Replacing a built-in oven may need cabinet changes, so a repair is often the simpler choice. You get the price first."
+      ],
+      [
+        "Where is the model number on a wall oven?",
+        "Usually on the frame behind the door or around the lower drawer. A photo of the label helps."
+      ],
+      [
+        "Do you repair ranges too?",
+        "Yes, gas, electric and dual-fuel ranges as well as wall ovens."
+      ],
+      [
+        "Will you remove the wall oven from the cabinet?",
+        "When the repair needs it, yes, and we put it back afterward."
+      ]
+    ]
+  },
+  "ctaText": "Send the oven model and what it is doing, and we will set up a Fishers visit."
+}

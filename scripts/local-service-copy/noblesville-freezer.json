@@ -1,0 +1,129 @@
+{
+  "page": "noblesville/freezer-repair-services.html",
+  "cityLabel": "Noblesville, Indiana",
+  "modelNumbers": [
+    "GR-L228NKSM"
+  ],
+  "lead": "Noblesville freezer repair for fan noise, error codes, frost and food that will not stay frozen. Our Noblesville freezer-related story is an LG bottom-freezer refrigerator whose fan motor failed with an E FF code.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "When the freezer fan stops",
+    "paragraphs": [
+      "In a French-door refrigerator with a bottom freezer, a fan behind the freezer panel moves cold air through both sections. On an LG GR-L228NKSM in Noblesville, noise and an E FF code led us to that fan circuit. A diagnostic test confirmed the fan motor had failed, and we replaced it.",
+      "When this fan stops, the freezer may still feel cold near the coil while the rest warms, and the fresh-food side often warms first. That is why a freezer fan fault can look like a refrigerator problem.",
+      "Upright and chest freezers work differently: chest models often have no fan at all. Tell us which type you have so we come prepared."
+    ],
+    "asideTitle": "Freezer checks in Noblesville",
+    "asideItems": [
+      "Freezer fan motor",
+      "Fan wiring and connector",
+      "Evaporator frost",
+      "Defrost heater and sensor",
+      "Door gasket"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Freezer repair across Noblesville",
+    "paragraphs": [
+      "Noblesville freezer calls run across 46060 and 46062, including Downtown Noblesville, Hazel Dell, Deer Path and the Morse Reservoir area.",
+      "If the freezer is warming, keep the door closed and move food to a cooler or another freezer. Tell us if the freezer is in a garage.",
+      "Appointment windows are set from the Noblesville route. We work at your home and have no separate Noblesville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Freezer problems we see in Noblesville, and what we check.",
+    "items": [
+      [
+        "E FF or fan error",
+        "The freezer fan circuit is tested; an LG in Noblesville needed a new fan motor."
+      ],
+      [
+        "Freezer noisy",
+        "Worn fan bearings or ice touching the blade are common."
+      ],
+      [
+        "Ice cream soft",
+        "Fan, defrost parts, door seal and temperature are checked."
+      ],
+      [
+        "Frost on the back panel",
+        "Defrost heater, sensor and control are tested."
+      ],
+      [
+        "Chest freezer warm",
+        "Compressor start parts, thermostat and lid seal are checked."
+      ],
+      [
+        "Freezer in a cold garage",
+        "Some models need a minimum room temperature to work as designed."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "From your call to a cold freezer",
+    "steps": [
+      [
+        "Call or book online",
+        "Give us the model, freezer type and any code shown."
+      ],
+      [
+        "Diagnose",
+        "We test the fan, defrost parts or sealed-system signs as needed."
+      ],
+      [
+        "Agree on the repair",
+        "You get the price first."
+      ],
+      [
+        "Restart",
+        "We confirm the fan runs and explain how long the freezer needs to cool back down."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Noblesville appliance pages, including refrigerator repair.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented freezer fan repair in Noblesville",
+    "intro": "A Noblesville visit where the fault was the freezer fan, with the verified model and photos.",
+    "stories": [
+      {
+        "slug": "noblesville-lg-gr-l228nksm-freezer-fan-error",
+        "image": "images/repair-cases/lg-fan-noblesville/lg-refrigerator-noise.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG refrigerator displaying a fan error during the Noblesville service visit",
+        "title": "LG GR-L228NKSM freezer fan failure",
+        "text": "Noise and an E FF code; the fan motor was tested, replaced and the unit checked after reassembly.",
+        "link": "Read the Noblesville repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is my freezer fan noisy in Noblesville?",
+        "The motor may be wearing out or ice may be touching the blade. On an LG GR-L228NKSM in Noblesville the fan motor had failed and was replaced."
+      ],
+      [
+        "Can a bad freezer fan make the refrigerator warm?",
+        "Yes. In many models the freezer fan also sends cold air to the fresh-food side."
+      ],
+      [
+        "Do you repair chest freezers?",
+        "Yes. Many chest freezers have no fan, so we check other parts depending on the model."
+      ],
+      [
+        "Will a garage affect my freezer?",
+        "It can. Some models do not run properly in very cold or very hot garages. Check your manual and tell us when booking."
+      ],
+      [
+        "How long until the freezer is cold again?",
+        "Several hours after the repair. Keep the door closed meanwhile."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the freezer type and model, and we will schedule the Noblesville visit."
+}
