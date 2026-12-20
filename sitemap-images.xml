@@ -175,8 +175,11 @@
     <loc>https://alex-repair.com/carmel/refrigerator-repair-services.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/refrigerator-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/cafe-freezer-drain-carmel/cafe-cve28dp2njs1-freezer-ice-before.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-fan-carmel/samsung-refrigerator.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/cafe-freezer-noise-carmel/refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-completed-repairs/carmel-completed-repair-32.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-completed-repairs/carmel-completed-repair-48.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/carmel-completed-repairs/carmel-completed-repair-50.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://alex-repair.com/carmel/stove-repair-services.html</loc>
@@ -186,7 +189,12 @@
   <url>
     <loc>https://alex-repair.com/carmel/washer-repair-services.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/home-repairs/samsung-washer-valve-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-control-board-carmel/washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wm4000hwa-gasket-carmel/washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wm3400cw-gasket-carmel/washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wm4270hva-carmel/washer-before.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wm3997hwa-drain-pump-carmel/lg-wm3997hwa-washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt7400cv-actuator-carmel/washer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://alex-repair.com/contacts.html</loc>
@@ -258,6 +266,12 @@
   <url>
     <loc>https://alex-repair.com/fishers/washer-repair-services.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt8400cb-drain-pump-fishers/drain-pump-in-base.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wtw5057-fishers/whirlpool-washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-suspension-fishers/washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-wa45h7000aw-fishers/washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/kenmore-drawer-fishers/kenmore-washer-open.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/fishers-maytag-laundry/maytag-electric-dryer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://alex-repair.com/freezer-repair.html</loc>
@@ -311,6 +325,7 @@
   <url>
     <loc>https://alex-repair.com/mccordsville/washer-repair-services.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/mccordsville-samsung-wf448aap/samsung-washer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://alex-repair.com/microwave-repair.html</loc>
@@ -361,6 +376,8 @@
   <url>
     <loc>https://alex-repair.com/noblesville/washer-repair-services.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wm9000hva-noblesville/washer-reassembled.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://alex-repair.com/refrigerator-repair.html</loc>
