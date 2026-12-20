@@ -1,0 +1,129 @@
+{
+  "page": "mccordsville/washer-repair-services.html",
+  "cityLabel": "McCordsville, Indiana",
+  "modelNumbers": [
+    "WF448AAP"
+  ],
+  "lead": "Washer repair in McCordsville for washers that will not drain, leak, shake or stop in the middle of a cycle. Our published McCordsville washer job, a Samsung front loader with a failed drain pump, shows how we work.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Finding why a front loader stops draining",
+    "paragraphs": [
+      "A Samsung WF448AAP/XAA-02 in McCordsville would not drain. The drain path on a front loader runs through a filter housing to the pump, so both were checked. The pump itself had failed, and we replaced the pump motor.",
+      "A clogged filter, a kinked hose or a foreign object can give the same symptom, which is why we look at the whole path before ordering a part. The model number tells us how the pump and filter are arranged on that washer.",
+      "Leaks, spin problems and control faults are handled the same way: we confirm the cause with the washer in front of us, give you the price, and only then make the repair."
+    ],
+    "asideTitle": "What we check on a drain call",
+    "asideItems": [
+      "Drain filter and housing",
+      "Drain pump and motor",
+      "Drain hose and standpipe",
+      "Error codes",
+      "Water level in the tub"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hancock County service area",
+    "heading": "Washer repair in McCordsville and nearby Hancock County",
+    "paragraphs": [
+      "We schedule McCordsville washer calls across 46055, including homes toward the Geist Reservoir area and the rest of northwest Hancock County.",
+      "Nearby Vernon Township addresses are booked on the same route. Give us the full address when booking so we can confirm.",
+      "We come to your home for the repair; McCordsville is part of our service area, not an office location."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Washer problems we are asked about in McCordsville, and what we look at first.",
+    "items": [
+      [
+        "Water left after the cycle",
+        "Filter, hose and pump are checked in that order. The Samsung we repaired here needed a new pump motor."
+      ],
+      [
+        "Front loader leaking",
+        "Door boot, dispenser and hose connections are the usual places water escapes."
+      ],
+      [
+        "Loud shaking in spin",
+        "Suspension parts, shipping bolts on a new install and load balance are checked."
+      ],
+      [
+        "Stops partway through",
+        "A washer that cannot drain or sense its water level may stop. Codes help narrow it down."
+      ],
+      [
+        "Will not start",
+        "Door lock, lid switch, power and controls are tested before any board is replaced."
+      ],
+      [
+        "Bad smell",
+        "Build-up in the gasket, filter or dispenser is cleaned when we find it during the visit."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "Your McCordsville washer appointment",
+    "steps": [
+      [
+        "Share the details",
+        "Front-load or top-load, model, and when the problem shows up."
+      ],
+      [
+        "Inspect",
+        "We remove standing water if needed and test the failing system."
+      ],
+      [
+        "Decide",
+        "You get the diagnosis and the price; nothing is replaced without your yes."
+      ],
+      [
+        "Confirm",
+        "The washer is put back together and run so you can see it drain and spin."
+      ]
+    ]
+  },
+  "relatedIntro": "Need another appliance looked at in McCordsville? Choose it below.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented washer repair in McCordsville",
+    "intro": "A real McCordsville washer visit with the verified model and service photos. It describes that washer only; yours gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "mccordsville-samsung-wf448aap-washer-not-draining",
+        "image": "images/repair-cases/mccordsville-samsung-wf448aap/samsung-washer.webp",
+        "width": 675,
+        "height": 900,
+        "alt": "Samsung WF448AAP/XAA-02 front-load washer during the McCordsville service visit",
+        "title": "Samsung WF448AAP/XAA-02 not draining",
+        "text": "The drain pump had failed. The pump motor was replaced, with photos of the motor and filter housing.",
+        "link": "View the McCordsville repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why will my front-load washer not drain in McCordsville?",
+        "The filter, hose or pump can each stop draining. On a Samsung WF448AAP/XAA-02 in McCordsville the drain pump had failed, and we replaced the pump motor."
+      ],
+      [
+        "Should I clean the drain filter myself?",
+        "If your manual shows how and the washer is empty, you can. Have towels ready, because water comes out. If the washer is still full or the filter will not open, leave it for the visit."
+      ],
+      [
+        "Is a drain pump repair worth it?",
+        "It can be, because the pump is a contained part and the rest of the washer may be in good shape. You get the price first so you can decide."
+      ],
+      [
+        "Do you repair top-load washers in McCordsville too?",
+        "Yes. We service front-load and top-load washers; tell us which type you have when booking."
+      ],
+      [
+        "Do you serve addresses outside McCordsville town limits?",
+        "Yes, nearby Hancock County and Vernon Township addresses are scheduled on the McCordsville route."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the washer model and what it is doing, and we will book your McCordsville visit."
+}

@@ -1,0 +1,185 @@
+{
+  "page": "carmel/washer-repair-services.html",
+  "cityLabel": "Carmel, Indiana",
+  "modelNumbers": [
+    "GFW550SSN3WW",
+    "WM3400CW",
+    "WM3997HWA",
+    "WM4000HWA",
+    "WM4270HVA",
+    "WT7400CV"
+  ],
+  "lead": "Washer repair in Carmel for leaks, water left in the drum, error codes and washers that spin but will not wash. We have published six Carmel washer repairs with photos, on LG and GE front-load and top-load machines.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "An error code is where testing starts",
+    "paragraphs": [
+      "A GE GFW550SSN3WW in Carmel showed a door-lock error, yet the door lock was not the problem. Testing traced the fault to the washer control board. Because this washer sat under a stacked gas dryer, the dryer had to be removed first; the new board was then installed, initialized and tested.",
+      "Front-load leaks need the same care. On an LG WM4000HWA water ran under the machine only during washing, and the cause was a hole in the lower part of the door boot. We replaced the boot, cleaned hardened detergent out of the dispenser and ran every cycle to confirm it was dry.",
+      "Top-load washers have their own weak points. An LG WT7400CV here spun normally but its washplate would not move; the actuator motor had failed, so we ordered one and came back to install it."
+    ],
+    "asideTitle": "Work done on Carmel washers",
+    "asideItems": [
+      "Control board replacement and setup",
+      "Door boot gaskets",
+      "Drain pumps",
+      "Actuator motor",
+      "Dispenser cleaning",
+      "Stacked dryer removed for access"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Washer service across Carmel",
+    "paragraphs": [
+      "Carmel washer calls are scheduled in 46032 and 46033, from Carmel City Center and Old Meridian to Home Place and the Village of WestClay.",
+      "If the washer is under a stacked dryer, or the laundry is in a closet, say so when booking. Some repairs need the dryer lifted off or the washer pulled out, and we plan time for that.",
+      "Arrival windows come from that day&#8217;s Carmel route, and an ordered part means a second visit once it arrives. The work is done in your home; there is no separate Carmel office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Washer problems Carmel customers have called about, and the first thing we check.",
+    "items": [
+      [
+        "Water stays in the drum",
+        "We remove the water, then check the drain pump, its filter and the hose. Two Carmel LG washers needed new drain pumps."
+      ],
+      [
+        "Noise when draining starts",
+        "A pump that hums or grinds but moves no water is often failing. An LG WM4270HVA here did exactly that."
+      ],
+      [
+        "Water under a front loader",
+        "The door boot is a common source. We look for tears or holes at the bottom, where they are easy to miss."
+      ],
+      [
+        "Spins but will not wash",
+        "On LG top loaders the washplate is driven separately. A failed actuator motor stopped washing on a WT7400CV."
+      ],
+      [
+        "Door-lock or control error",
+        "A door code does not always mean a bad lock. On a GE front loader the control board was at fault."
+      ],
+      [
+        "Musty smell or stiff gasket",
+        "Detergent build-up in the dispenser and a worn gasket can be cleaned or replaced while we are there."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Carmel washer visit works",
+    "steps": [
+      [
+        "Book",
+        "Tell us front-load or top-load, the model and what happens in the cycle."
+      ],
+      [
+        "Diagnose",
+        "We run the washer if it is safe, read codes and test the pump, controls and seals."
+      ],
+      [
+        "Quote",
+        "You see what failed and the price before any part is replaced."
+      ],
+      [
+        "Test cycles",
+        "After the repair we run the washer to check draining, spinning and leaks."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliances in your Carmel home have their own pages too.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented washer repairs in Carmel",
+    "intro": "Six Carmel washer visits, each with the verified model and photos of the work. They show those machines; yours is diagnosed on its own.",
+    "stories": [
+      {
+        "slug": "carmel-ge-gfw550ssn3ww-washer-control-board-replacement",
+        "image": "images/repair-cases/ge-control-board-carmel/washer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "GE GFW550SSN3WW front-load washer beneath a stacked dryer at the Carmel service visit",
+        "title": "GE GFW550SSN3WW with a door-lock error",
+        "text": "The stacked gas dryer came off first. The fault was the control board, which was replaced and initialized.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-lg-wm4000hwa-washer-leaking-door-boot-gasket",
+        "image": "images/repair-cases/lg-wm4000hwa-gasket-carmel/washer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG WM4000HWA front-load washer at the Carmel service visit",
+        "title": "LG WM4000HWA leaking during wash",
+        "text": "A hole low in the door boot let water out. New boot, cleaned dispenser and every cycle tested dry.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-lg-wm3400cw-washer-door-boot-gasket-replacement",
+        "image": "images/repair-cases/lg-wm3400cw-gasket-carmel/washer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG front-load washer at the Carmel, Indiana service visit",
+        "title": "LG WM3400CW door boot replacement",
+        "text": "A new door boot gasket was fitted and the washer tested with no leaks.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-lg-wm4270hva-washer-not-draining-noisy-drain-pump",
+        "image": "images/repair-cases/lg-wm4270hva-carmel/washer-before.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG WM4270HVA washer before drain pump replacement in Carmel",
+        "title": "LG WM4270HVA noisy and not draining",
+        "text": "Noise at the start of draining and no water leaving the tub. The drain pump was replaced.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-lg-wm3997hwa-drain-pump",
+        "image": "images/repair-cases/lg-wm3997hwa-drain-pump-carmel/lg-wm3997hwa-washer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG WM3997HWA front-load washer serviced for a drainage problem in Carmel, Indiana",
+        "title": "LG WM3997HWA with water in the drum",
+        "text": "The standing water was removed with a wet vacuum and the drain pump replaced.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-lg-wt7400cv-washer-spins-but-wont-agitate",
+        "image": "images/repair-cases/lg-wt7400cv-actuator-carmel/washer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG WT7400CV top-load washer during the Carmel service visit",
+        "title": "LG WT7400CV spins but will not wash",
+        "text": "A failed actuator motor stopped the washplate. A replacement was ordered and installed.",
+        "link": "Read this Carmel repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "My washer shows a door-lock error in Carmel. Is it the lock?",
+        "Not always. A GE GFW550SSN3WW we repaired in Carmel showed a door-lock error, and testing found a faulty control board instead. We check the lock, its wiring and the board before ordering parts."
+      ],
+      [
+        "Why is water under my front-load washer?",
+        "A torn or holed door boot is a frequent cause. On an LG WM4000HWA in Carmel the hole was at the bottom of the boot and leaked only during washing. Drain hoses, the pump and the dispenser are checked as well."
+      ],
+      [
+        "My washer will not drain. Can you get the water out?",
+        "Yes. On an LG WM3997HWA in Carmel we removed the water with a wet vacuum before opening the washer and replacing the drain pump."
+      ],
+      [
+        "Why does my LG top loader spin but not wash?",
+        "The washplate and the spin are driven differently. On an LG WT7400CV in Carmel the actuator motor had failed, so spin still worked while washing did not."
+      ],
+      [
+        "Can you work on a washer under a stacked dryer?",
+        "Yes. We removed a stacked gas dryer to reach a GE washer in Carmel and reinstalled it after the repair. Mention the stack when you book."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the washer model and what happens during the cycle, and we will plan your Carmel visit."
+}

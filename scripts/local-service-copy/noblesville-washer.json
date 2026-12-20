@@ -1,0 +1,139 @@
+{
+  "page": "noblesville/washer-repair-services.html",
+  "cityLabel": "Noblesville, Indiana",
+  "modelNumbers": [
+    "WM9000HVA",
+    "MVW6200KW0"
+  ],
+  "lead": "Noblesville washer repair for washers that will not drain, stop mid-cycle, leak or will not spin. Two Noblesville washer jobs are published on our site: an LG front loader and a Maytag top loader.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Two washers that stopped working for different reasons",
+    "paragraphs": [
+      "A Maytag MVW6200KW0 in Noblesville stopped in the middle of a wash. Diagnosis pointed to the control board, which was ordered, installed and initialized. The drive belt was worn as well and was replaced on the same visit.",
+      "An LG WM9000HVA would not drain. Here the drain pump needed replacement; after it was installed, the washer was reassembled and every cycle was tested.",
+      "Both stopped doing their job, but one was an electronic fault and the other a mechanical one. Testing tells the two apart, so you pay for the repair the washer actually needs."
+    ],
+    "asideTitle": "Noblesville washer work",
+    "asideItems": [
+      "Control board replaced and initialized",
+      "Drive belt",
+      "Drain pump",
+      "Full cycle testing"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Washer repair from downtown Noblesville to Morse Reservoir",
+    "paragraphs": [
+      "Noblesville washer calls run across 46060 and 46062, including Downtown Noblesville, Hazel Dell, Sagamore and the Morse Reservoir area.",
+      "Control boards are often ordered for the specific model. When that happens we explain the diagnosis first and return to install the part once it arrives.",
+      "Appointment windows are set from the Noblesville route for that day. We work at your home and have no separate Noblesville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Washer complaints Noblesville customers bring to us.",
+    "items": [
+      [
+        "Stops mid-cycle",
+        "Control faults, belts, lid locks and water-level sensing are tested to find why it quits."
+      ],
+      [
+        "Will not drain",
+        "Pump, filter and hose are checked. The LG we repaired here needed a new drain pump."
+      ],
+      [
+        "Agitates weakly",
+        "A worn drive belt slips under load. We check it while the cabinet is open."
+      ],
+      [
+        "Leaks on the floor",
+        "We find where the water appears and in which part of the cycle before choosing a repair."
+      ],
+      [
+        "Error code on display",
+        "Codes point to a system, not always a part. We test before replacing anything."
+      ],
+      [
+        "Loud spin",
+        "Suspension, bearings and load balance are checked to find the source of the noise."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "From your call to clean laundry",
+    "steps": [
+      [
+        "Call or book online",
+        "Give us the washer model and say where the cycle goes wrong."
+      ],
+      [
+        "Diagnose",
+        "We test controls, pump, belt or suspension depending on the symptom."
+      ],
+      [
+        "Agree on the repair",
+        "You get the price first and decide what to fix."
+      ],
+      [
+        "Test",
+        "We run the washer through its cycles before we leave."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Noblesville appliance pages, if the dryer or dishwasher needs help too.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented washer repairs in Noblesville",
+    "intro": "Two Noblesville washer visits with original photos. They show those washers’ findings, not a prediction for yours.",
+    "stories": [
+      {
+        "slug": "noblesville-maytag-mvw6200kw0-washer-stops-mid-cycle",
+        "image": "images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp",
+        "width": 1087,
+        "height": 1450,
+        "alt": "Maytag top-load washer serviced in Noblesville, Indiana",
+        "title": "Maytag MVW6200KW0 stopping mid-cycle",
+        "text": "A faulty control board was replaced and initialized, and the drive belt was renewed.",
+        "link": "Read the Noblesville repair"
+      },
+      {
+        "slug": "noblesville-lg-wm9000hva-washer-not-draining-drain-pump-replacement",
+        "image": "images/repair-cases/lg-wm9000hva-noblesville/washer-reassembled.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG WM9000HVA reassembled and powered on for testing after drain pump replacement in Noblesville",
+        "title": "LG WM9000HVA not draining",
+        "text": "New drain pump installed, washer reassembled and every cycle tested.",
+        "link": "Read the Noblesville repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my washer stop in the middle of a cycle in Noblesville?",
+        "Several things can do it. On a Maytag MVW6200KW0 in Noblesville the control board was faulty; we replaced and initialized it and also replaced a worn drive belt."
+      ],
+      [
+        "What does initializing a control board mean?",
+        "Some new boards must be set up for the exact washer before they run correctly. We do that after installing the board and then test the washer."
+      ],
+      [
+        "My LG front loader will not drain. What happens next?",
+        "We remove the water, check the filter and hose, and test the pump. On an LG WM9000HVA in Noblesville the pump needed replacement."
+      ],
+      [
+        "Do I have to be home while you wait for a part?",
+        "No. If a part must be ordered, we schedule the return visit once it arrives."
+      ],
+      [
+        "Do you fix both front-load and top-load washers?",
+        "Yes. Our Noblesville repairs include an LG front loader and a Maytag top loader."
+      ]
+    ]
+  },
+  "ctaText": "Have the washer model ready and tell us what it is doing; we will schedule the Noblesville visit."
+}

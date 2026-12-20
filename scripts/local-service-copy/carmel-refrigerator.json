@@ -1,0 +1,182 @@
+{
+  "page": "carmel/refrigerator-repair-services.html",
+  "cityLabel": "Carmel, Indiana",
+  "modelNumbers": [
+    "CVE28DP2NJS1",
+    "CVE28DP4NBW2",
+    "RF260BEAESR"
+  ],
+  "lead": "Refrigerator repair in Carmel for ice build-up, water on the floor, fan noise and temperature problems. Our published Carmel refrigerator jobs include Café, Samsung and KitchenAid models, with photos of each repair.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Ice and noise problems we have solved in Carmel",
+    "paragraphs": [
+      "Ice where it should not be is a frequent Carmel complaint. On a Caf&eacute; CVE28DP2NJS1 a sheet of ice covered the freezer floor and water reached the kitchen floor; insulation foam was blocking the defrost drain. Clearing it and checking that water flowed again fixed the leak.",
+      "Noise can come from the same place. A Samsung RF260BEAESR/AA made fan noise that stopped whenever the doors opened. Ice had built up at the fresh-food evaporator and drain, so we defrosted, cleaned the drain, fitted a new fan and sensor, and added a heater that we watched work during a forced defrost.",
+      "A second Caf&eacute;, a CVE28DP4NBW2, had a noisy freezer that needed a new evaporator fan and thermistor, and its drain line cleared with steam. Different models, related problems, each confirmed before the repair."
+    ],
+    "asideTitle": "Work on Carmel refrigerators",
+    "asideItems": [
+      "Defrost drain clearing",
+      "Evaporator fans",
+      "Temperature sensors and thermistors",
+      "Defrost heater added",
+      "Door switch replacement",
+      "Temperature checks after service"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Refrigerator service across Carmel",
+    "paragraphs": [
+      "Carmel refrigerator calls are scheduled in 46032 and 46033, from the Arts &amp; Design District and Midtown to Home Place and the Village of WestClay.",
+      "Tell us if the refrigerator is built in or panel-ready, and keep food in a cooler if the fresh-food side is warm. Please do not move the refrigerator or chip ice before we arrive.",
+      "Arrival windows are set from that day&#8217;s Carmel route. We come to your home; there is no separate Carmel office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Refrigerator problems Carmel customers have called us about, and our first checks.",
+    "items": [
+      [
+        "Ice sheet in the freezer",
+        "A blocked defrost drain lets water refreeze on the floor of the freezer. We thaw it and clear the drain."
+      ],
+      [
+        "Water on the kitchen floor",
+        "Drain lines, the water supply and the ice maker are checked to find where the water starts."
+      ],
+      [
+        "Fan noise that stops with the door open",
+        "Usually ice touching a fan blade. We look for why the ice formed, not only the noise."
+      ],
+      [
+        "Freezer noise",
+        "Evaporator and condenser fans are tested. A Café here needed a new evaporator fan."
+      ],
+      [
+        "Light or alarm acting up",
+        "A failed door switch can confuse lighting and door alarms. We replaced one on a KitchenAid."
+      ],
+      [
+        "Not cold enough",
+        "Airflow, defrost, fans and sensors are checked, and we confirm temperatures after the repair."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Carmel refrigerator visit works",
+    "steps": [
+      [
+        "Book",
+        "Share the model and what you see: ice, water, noise or warm food."
+      ],
+      [
+        "Diagnose",
+        "We check temperatures, fans, defrost parts and drains."
+      ],
+      [
+        "Quote",
+        "You get the cause and price before work begins."
+      ],
+      [
+        "Verify",
+        "After the repair we confirm airflow, drainage or temperature as the job requires."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliance pages for Carmel homes.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Documented refrigerator repairs in Carmel",
+    "intro": "Carmel refrigerator visits with the model and photos from the work. Each refrigerator gets its own diagnosis.",
+    "stories": [
+      {
+        "slug": "carmel-cafe-cve28dp2njs1-freezer-drain",
+        "image": "images/repair-cases/cafe-freezer-drain-carmel/cafe-cve28dp2njs1-freezer-ice-before.webp",
+        "width": 720,
+        "height": 1220,
+        "alt": "Café CVE28DP2NJS1 in Carmel with the freezer drawer removed and ice visible below",
+        "title": "Café CVE28DP2NJS1 with ice and a leak",
+        "text": "Insulation foam blocked the defrost drain. It was removed and water flow through the drain was confirmed.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-samsung-rf260beaesr-fan-noise-defrost-drain",
+        "image": "images/repair-cases/samsung-fan-carmel/samsung-refrigerator.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung RF260BEAESR/AA refrigerator serviced for fan noise in Carmel, Indiana",
+        "title": "Samsung RF260BEAESR/AA fan noise",
+        "text": "Ice at the evaporator and drain. New fan and sensor, drain cleaned, extra heater verified in defrost.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-cafe-freezer-making-noise-fan-thermistor-repair",
+        "image": "images/repair-cases/cafe-freezer-noise-carmel/refrigerator.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Café refrigerator at the Carmel, Indiana service visit",
+        "title": "Café CVE28DP4NBW2 noisy freezer",
+        "text": "New evaporator fan and thermistor, with the drain line cleared using steam.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-kitchenaid-door-switch",
+        "image": "images/carmel-completed-repairs/carmel-completed-repair-32.webp",
+        "width": 640,
+        "height": 480,
+        "alt": "KitchenAid refrigerator door switch replacement",
+        "title": "KitchenAid door switch",
+        "text": "A refrigerator door switch replaced to restore door sensing and lighting.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-refrigerator-drain-cleaning",
+        "image": "images/carmel-completed-repairs/carmel-completed-repair-48.webp",
+        "width": 640,
+        "height": 480,
+        "alt": "Refrigerator drain line cleaning for a water leak",
+        "title": "Drain line cleaned for a leak",
+        "text": "A restricted drain line was cleaned on a Carmel refrigerator with a water leak.",
+        "link": "Read this Carmel repair"
+      },
+      {
+        "slug": "carmel-frozen-evaporator-defrost",
+        "image": "images/carmel-completed-repairs/carmel-completed-repair-50.webp",
+        "width": 640,
+        "height": 480,
+        "alt": "Frozen refrigerator evaporator coil defrost service",
+        "title": "Frozen evaporator coil",
+        "text": "A frozen evaporator documented and defrosted during a Carmel refrigerator visit.",
+        "link": "Read this Carmel repair"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why is there a sheet of ice in my freezer in Carmel?",
+        "Defrost water that cannot drain refreezes on the freezer floor. On a Café CVE28DP2NJS1 in Carmel, insulation foam was blocking the drain. We thawed the ice, cleared the drain and confirmed water flowed."
+      ],
+      [
+        "My refrigerator fan is noisy but stops when I open the door. Why?",
+        "The fan usually stops when the door opens, so the noise stops too. On a Samsung RF260BEAESR/AA in Carmel, ice had built up at the evaporator and drain; we defrosted it, cleaned the drain and replaced the fan and sensor."
+      ],
+      [
+        "Will chipping the ice off fix it?",
+        "Please do not chip ice; tools can puncture cooling tubing. Thawing removes the ice, and we look for why it formed so it does not return."
+      ],
+      [
+        "Is water on the floor always a water line problem?",
+        "No. A blocked defrost drain can send water out of the refrigerator too, as on a Café in Carmel. We find where the water starts before choosing the repair."
+      ],
+      [
+        "Do you check temperatures after the repair?",
+        "Yes, when the job involves cooling. We check that the compartments are cooling after the repair, and the photos in our Carmel stories include a temperature check after service."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the refrigerator model and what you are seeing, and we will plan the Carmel visit."
+}
