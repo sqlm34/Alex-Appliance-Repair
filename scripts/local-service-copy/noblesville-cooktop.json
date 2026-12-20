@@ -1,0 +1,141 @@
+{
+  "page": "noblesville/cooktop-repair-services.html",
+  "cityLabel": "Noblesville, Indiana",
+  "modelNumbers": [
+    "LDE4413ST"
+  ],
+  "lead": "Noblesville cooktop repair for gas, electric and induction cooktops: burners that will not light or turn down, cold elements, error codes and no power. Two documented jobs on the same LG range model, in McCordsville and Carmel, show common electric faults.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Start with what the burner does on low and high",
+    "paragraphs": [
+      "Before we open a Noblesville cooktop, we ask one question: what does the burner do on its lowest and highest settings? If it is full power on both, the switch is suspect. If it does nothing on both, the element, switch and wiring are tested together.",
+      "That is how the LG LDE4413ST in McCordsville was found: the burner ran on high even when the knob was on low, and the surface-element control switch had failed. On the same model in Carmel the whole range was dead, and the cause was a burned terminal block and power cord.",
+      "For gas cooktops the questions are different: does it click, does it spark, and is there a flame that goes out? Those answers lead to the igniter, the spark module or gas flow."
+    ],
+    "asideTitle": "Cooktop work in Noblesville",
+    "asideItems": [
+      "Burner control switches",
+      "Radiant and coil elements",
+      "Igniters and spark modules",
+      "Power connections",
+      "Induction diagnostics"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Cooktop repair across Noblesville",
+    "paragraphs": [
+      "Noblesville cooktop calls run across 46060 and 46062, including Downtown Noblesville, Deer Path, Stony Creek and the Morse Reservoir area.",
+      "If a burner will not turn off, switch off the breaker for the cooktop until we arrive. If you smell gas, leave the home and call your gas utility first.",
+      "Appointment windows are set from the Noblesville route. We work at your home and have no separate Noblesville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Cooktop problems Noblesville customers call about.",
+    "items": [
+      [
+        "Will not turn down",
+        "The control switch for that burner is tested."
+      ],
+      [
+        "No heat on one burner",
+        "The element and its connection are tested."
+      ],
+      [
+        "Sparks but no flame",
+        "Gas flow, burner cap and ports are checked."
+      ],
+      [
+        "No spark at all",
+        "The igniter, its switch and the spark module are tested."
+      ],
+      [
+        "Induction zone shuts off",
+        "Cookware detection, sensors and cooling are checked."
+      ],
+      [
+        "Whole cooktop dead",
+        "Breaker, terminal block and supply are checked."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "From your call to a working cooktop",
+    "steps": [
+      [
+        "Call or book online",
+        "Model, fuel type and what each burner does."
+      ],
+      [
+        "Diagnose",
+        "We test the parts that symptom points to."
+      ],
+      [
+        "Agree on the repair",
+        "You get the price first and decide."
+      ],
+      [
+        "Check",
+        "We run every repaired burner on low and high."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Noblesville appliance pages, including stove and oven repair.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Cooktop faults we documented nearby",
+    "intro": "No Noblesville cooktop job is documented on the site yet. These two electric range visits are labeled with the city where they happened.",
+    "stories": [
+      {
+        "slug": "mccordsville-lg-lde4413st-burner-stays-on-high",
+        "image": "images/repair-cases/lg-switch-mccordsville/lg-lde4413st-range.webp",
+        "width": 1080,
+        "height": 1440,
+        "alt": "LG LDE4413ST electric range serviced for excessive burner heat in McCordsville, Indiana",
+        "title": "Burner that ran only on high",
+        "text": "On an LG LDE4413ST the surface-element switch failed. It was replaced and heat control returned.",
+        "link": "View this McCordsville repair",
+        "cityLabel": "McCordsville, Indiana"
+      },
+      {
+        "slug": "carmel-lg-lde4413st-terminal-block",
+        "image": "images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp",
+        "width": 1020,
+        "height": 1290,
+        "alt": "LG LDE4413ST electric range serviced in Carmel, Indiana",
+        "title": "Range with no power to the burners",
+        "text": "The same LG model had a burned terminal block and cord. Both were replaced.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why will my Noblesville cooktop burner not turn down?",
+        "The control switch for that burner has usually failed. We test it, and replace it if that is the fault."
+      ],
+      [
+        "What should I do if a burner will not turn off?",
+        "Turn off the cooktop's breaker and do not use it until it is repaired."
+      ],
+      [
+        "My gas burner sparks but will not light. Why?",
+        "Gas is not reaching the flame, often because the cap is misplaced or the ports are blocked. We check that before the gas parts."
+      ],
+      [
+        "Do you repair induction cooktops?",
+        "Yes, depending on the model and parts availability. Send the model when booking."
+      ],
+      [
+        "Why are your examples from McCordsville and Carmel?",
+        "We have no documented Noblesville cooktop job on the site yet. Each example names the city where the repair was done."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the cooktop model and what each burner does, and we will schedule the Noblesville visit."
+}

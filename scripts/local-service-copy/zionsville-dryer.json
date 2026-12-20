@@ -1,0 +1,166 @@
+{
+  "page": "zionsville/dryer-repair-services.html",
+  "cityLabel": "Zionsville, Indiana",
+  "modelNumbers": [
+    "DLEX4000W",
+    "WED8500DC4",
+    "GFDN110EL0WW",
+    "EIMED60LT3"
+  ],
+  "lead": "Dryer repair in Zionsville for dryers that will not start, take two cycles, run cold or thump and squeak. We schedule Zionsville calls across 46077, and our documented dryer jobs from Carmel and the north side of Indianapolis show the work we do.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "What a Zionsville dryer call usually comes down to",
+    "paragraphs": [
+      "Dryer problems sort into a few groups: no start, no heat, slow drying and noise. Each group has its own short list of parts, and we test them instead of guessing.",
+      "A dryer that will not start is often a safety fuse that blew because air was not moving. On a GE GFDN110EL0WW on the north side of Indianapolis we found a broken belt, a failed thermostat and thick lint inside the cabinet; after cleaning and new parts the drum turned and heated again.",
+      "Noise usually comes from worn drum rollers, the idler pulley or drum slides. In Carmel we replaced a drum on an LG DLEX4000W that thumped because of a crack near the seam."
+    ],
+    "asideTitle": "Dryer checks in Zionsville",
+    "asideItems": [
+      "Thermal fuse and thermostats",
+      "Heating element or gas ignition",
+      "Belt and idler pulley",
+      "Drum rollers and slides",
+      "Lint inside the cabinet"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Boone County service area",
+    "heading": "Dryer service in Zionsville",
+    "paragraphs": [
+      "We schedule Zionsville dryer calls across 46077, including the Village of Zionsville, Austin Oaks, Stonegate and Holliday Farms.",
+      "Tell us if the dryer is gas or electric and whether it is stacked on a washer. A long vent run to an outside wall is worth mentioning too, because it affects drying time.",
+      "We come to your home; there is no separate Zionsville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Dryer problems we are called about in Zionsville, and the first checks.",
+    "items": [
+      [
+        "Will not start",
+        "Door switch, thermal fuse and power are tested. A blown fuse often points to poor airflow."
+      ],
+      [
+        "Runs but no heat",
+        "Element or gas ignition parts, thermostats and fuses are tested."
+      ],
+      [
+        "Two cycles to dry",
+        "Lint in the cabinet and vent, heat output and the moisture sensor are checked."
+      ],
+      [
+        "Thumping drum",
+        "Rollers, slides and the drum itself are inspected."
+      ],
+      [
+        "Squeal at start",
+        "The idler pulley and belt are the usual suspects."
+      ],
+      [
+        "Stops mid-cycle",
+        "Overheating protection and the motor are tested."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Zionsville dryer visit works",
+    "steps": [
+      [
+        "Tell us",
+        "Gas or electric, stacked or not, and what the dryer does."
+      ],
+      [
+        "Open and test",
+        "We check the parts for that symptom and the lint inside."
+      ],
+      [
+        "Price",
+        "You get the cause and price before the repair."
+      ],
+      [
+        "Run",
+        "We run the dryer with heat and check the drum turns smoothly."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliance pages for your Zionsville home.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Dryer repairs near Zionsville",
+    "intro": "We do not have a documented Zionsville dryer job on the site yet. These visits nearby show the work; each card names the city where it was done.",
+    "stories": [
+      {
+        "slug": "north-indianapolis-ge-gfdn110el0ww-dryer-belt-thermostat",
+        "image": "images/repair-cases/ge-dryer-indianapolis/ge-dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "GE GFDN110EL0WW dryer serviced on the north side of Indianapolis",
+        "title": "GE GFDN110EL0WW would not start",
+        "text": "Broken belt, failed thermostat and heavy lint. Cleaned inside, new belt, thermostat and drum slides; it heated again.",
+        "link": "View this Indianapolis repair",
+        "cityLabel": "North side of Indianapolis"
+      },
+      {
+        "slug": "carmel-lg-dlex4000w-dryer-cracked-drum-roller-replacement",
+        "image": "images/repair-cases/lg-dlex4000w-drum-carmel/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG DLEX4000W dryer at the Carmel, Indiana service location",
+        "title": "LG DLEX4000W thumping",
+        "text": "A cracked drum caused the noise. New drum, support rollers and idler pulley were fitted.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "carmel-whirlpool-wed8500dc4-dryer-not-starting-thermal-fuse",
+        "image": "images/repair-cases/whirlpool-no-start-carmel/dryer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Whirlpool Cabrio electric dryer serviced at a home in Carmel, Indiana",
+        "title": "Whirlpool WED8500DC4 no start",
+        "text": "Power was fine; a blown thermal fuse had stopped it. Rollers and the idler were replaced too.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "carmel-electrolux-eimed60lt3-dryer-e64-heating-element",
+        "image": "images/repair-cases/electrolux-e64-carmel/dryer.webp",
+        "width": 840,
+        "height": 1120,
+        "alt": "Electrolux EIMED60LT3 electric dryer at the Carmel service visit",
+        "title": "Electrolux EIMED60LT3 with E64",
+        "text": "It shut off a few minutes into each cycle. A new heating element assembly ended the code.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my Zionsville dryer need two cycles?",
+        "Lint in the cabinet or vent is common, but weak heat or a sensor fault can do the same. We test before cleaning or replacing parts."
+      ],
+      [
+        "My dryer will not start at all. What is it?",
+        "Often a door switch or a blown thermal fuse. A blown fuse usually means airflow was restricted, so we look for that too."
+      ],
+      [
+        "Do you repair gas dryers in Zionsville?",
+        "Yes. Gas ignition parts and electric heating circuits are tested differently, so tell us which you have."
+      ],
+      [
+        "Why do your examples come from Carmel and Indianapolis?",
+        "We have no documented Zionsville dryer job on the site yet. Each example is labeled with the city where the repair was done."
+      ],
+      [
+        "Is a squeaking dryer safe to use?",
+        "Usually for a short time, but worn rollers or pulleys get louder and can load the belt and motor."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the dryer model and what it is doing, and we will set up the Zionsville visit."
+}

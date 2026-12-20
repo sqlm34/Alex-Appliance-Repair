@@ -1,0 +1,166 @@
+{
+  "page": "zionsville/washer-repair-services.html",
+  "cityLabel": "Zionsville, Indiana",
+  "modelNumbers": [
+    "WM4270HVA",
+    "WT7400CV",
+    "GFW550SSN3WW",
+    "WM4000HWA"
+  ],
+  "lead": "Washer repair in Zionsville for washers that will not drain, leak, shake or stop washing. We schedule Zionsville calls across 46077, and our documented washer jobs from Carmel show the kind of repairs we do.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Front-load or top-load: where Zionsville washer faults start",
+    "paragraphs": [
+      "On front-load washers the most common calls are water left in the drum and leaks at the door. The drain pump and its filter, and the rubber door boot, are tested first. In Carmel we replaced the drain pump on an LG WM4270HVA that was noisy and not draining, and a torn door boot on an LG WM4000HWA.",
+      "On top-load washers we see units that spin but will not wash, and units that shake. On an LG WT7400CV in Carmel the washplate stopped because the actuator motor had failed.",
+      "Error codes and door-lock faults point to the control side. A GE GFW550SSN3WW in Carmel needed a new control board after a door-lock error."
+    ],
+    "asideTitle": "Washer checks in Zionsville",
+    "asideItems": [
+      "Drain pump and filter",
+      "Door boot gasket",
+      "Door lock and control board",
+      "Top-load actuator and washplate",
+      "Suspension rods and leveling"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Boone County service area",
+    "heading": "Washer service in Zionsville",
+    "paragraphs": [
+      "We schedule Zionsville washer calls across 46077, including the Village of Zionsville, Royal Run, Stonegate and Eagle Township.",
+      "If there is water in the drum, leave it and lay towels around the washer. Tell us if the washer is under a stacked dryer, because the dryer may need to come off for some repairs.",
+      "We come to your home; there is no separate Zionsville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Washer problems we are called about in Zionsville.",
+    "items": [
+      [
+        "Water stays in the drum",
+        "Filter, drain hose and pump are checked, then the control."
+      ],
+      [
+        "Leak at the front",
+        "The door boot is inspected for tears and the dispenser for overflow."
+      ],
+      [
+        "Spins but will not wash",
+        "On top-loaders the actuator and washplate drive are tested."
+      ],
+      [
+        "Shakes hard on spin",
+        "Leveling, load and suspension rods are checked."
+      ],
+      [
+        "Door locked with a code",
+        "Lock assembly and control board are tested."
+      ],
+      [
+        "Noise while draining",
+        "The drain pump is checked for wear or debris."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What happens on a Zionsville washer call",
+    "steps": [
+      [
+        "Book",
+        "Front-load or top-load, the code if any, and where it stops."
+      ],
+      [
+        "Test",
+        "We drain the water if needed and test the parts involved."
+      ],
+      [
+        "Approve",
+        "You get the price before the repair."
+      ],
+      [
+        "Run a cycle",
+        "We run the washer and check for leaks and a full drain."
+      ]
+    ]
+  },
+  "relatedIntro": "Other appliance pages for Zionsville homes.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Washer repairs near Zionsville",
+    "intro": "We do not have a documented Zionsville washer job on the site yet. These are washer visits in Carmel and our wider service area, each labeled with where it was done.",
+    "stories": [
+      {
+        "slug": "carmel-lg-wm4270hva-washer-not-draining-noisy-drain-pump",
+        "image": "images/repair-cases/lg-wm4270hva-carmel/washer-before.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG WM4270HVA washer before drain pump replacement in Carmel",
+        "title": "LG WM4270HVA not draining",
+        "text": "Noisy at the start of the drain, then no water leaving. The drain pump was replaced.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "carmel-lg-wt7400cv-washer-spins-but-wont-agitate",
+        "image": "images/repair-cases/lg-wt7400cv-actuator-carmel/washer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG WT7400CV top-load washer during the Carmel service visit",
+        "title": "LG WT7400CV will not wash",
+        "text": "It spun but the washplate stayed still. A new actuator motor was installed.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "carmel-ge-gfw550ssn3ww-washer-control-board-replacement",
+        "image": "images/repair-cases/ge-control-board-carmel/washer.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "GE GFW550SSN3WW front-load washer beneath a stacked dryer at the Carmel service visit",
+        "title": "GE GFW550SSN3WW door-lock error",
+        "text": "The stacked dryer came off first; the control board was replaced and set up.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "service-area-lg-washer-suspension",
+        "image": "images/home-repairs/lg-washer-suspension-01.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG washing machine suspension rod replacement — photo 1",
+        "title": "LG washer suspension rods",
+        "text": "Suspension rods replaced on an LG washer with vibration and balance problems.",
+        "link": "View this repair",
+        "cityLabel": "Central Indiana service area"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why will my Zionsville washer not drain?",
+        "A blocked filter or hose is common, but the drain pump or control can also be at fault. We test before replacing anything."
+      ],
+      [
+        "My front-loader leaks at the door. What is it?",
+        "Often a tear in the rubber door boot. We also check the dispenser and hoses, because the leak path is not always obvious."
+      ],
+      [
+        "Can you repair a washer under a stacked dryer?",
+        "Yes. Some repairs need the dryer lifted off first, which we handle during the visit."
+      ],
+      [
+        "Why are your washer examples from Carmel?",
+        "We have no documented Zionsville washer job on the site yet. Each example is labeled with the city where it was done."
+      ],
+      [
+        "Should I remove the water before you come?",
+        "No need. Leave it and put towels down; we drain it during the visit."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the washer model and what it is doing, and we will set up the Zionsville visit."
+}

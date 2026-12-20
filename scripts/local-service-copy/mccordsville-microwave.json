@@ -1,0 +1,115 @@
+{
+  "page": "mccordsville/microwave-repair-services.html",
+  "cityLabel": "McCordsville, Indiana",
+  "modelNumbers": [],
+  "lead": "McCordsville repair for the microwave section of a built-in microwave and wall-oven combination. Over-the-range, countertop, drawer and standalone microwaves are outside what we service.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Finding the model label on a combination unit",
+    "paragraphs": [
+      "The model and serial label on a combination unit is usually on the frame. Open the microwave door and look around the opening, or open the oven door and check the frame and the edges of the door. A photo of that label is the most useful thing you can send us.",
+      "With the model number we can look up how the unit is built, whether the microwave and oven share one control and which parts are still available before the visit.",
+      "Do not remove the unit or its trim to find the label. If it cannot be found from the front, tell us and we will locate it during the visit.",
+      "It also helps to say when the problem started and what happened just before, such as a power outage, a spill inside the cavity or a door that was slammed. Those details often shorten the diagnosis."
+    ],
+    "asideTitle": "Before your McCordsville visit",
+    "asideItems": [
+      "Photo of the model label",
+      "Which section has the problem",
+      "Any error code shown",
+      "When the problem started",
+      "Whether the oven still works"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hancock County service area",
+    "heading": "Combination unit repair in McCordsville and nearby Hancock County",
+    "paragraphs": [
+      "We schedule McCordsville calls across 46055, including homes toward the Geist Reservoir area and the rest of northwest Hancock County.",
+      "Nearby Vernon Township addresses are scheduled on the same route.",
+      "We come to your home; McCordsville is part of our service area, not an office location."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Microwave section problems we diagnose on McCordsville combination units.",
+    "items": [
+      [
+        "No heat, light and fan on",
+        "The high-voltage circuit is tested after the unit is discharged."
+      ],
+      [
+        "Dead until the door is pressed",
+        "Interlock switches and latch hooks are checked for alignment."
+      ],
+      [
+        "Buttons do not respond",
+        "Touch panel, ribbon cable and control are tested."
+      ],
+      [
+        "Plate does not turn",
+        "The coupler and turntable motor under the floor of the cavity are checked."
+      ],
+      [
+        "Burning smell",
+        "Stop using it; we inspect for overheated wiring or debris in the cavity."
+      ],
+      [
+        "Both sections dead",
+        "Supply power and the shared control are tested first."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "Your McCordsville combination unit appointment",
+    "steps": [
+      [
+        "Send the label",
+        "A photo of the model label lets us prepare."
+      ],
+      [
+        "Inspect",
+        "We test the microwave function that failed."
+      ],
+      [
+        "Approve",
+        "You hear the cause and price before work starts."
+      ],
+      [
+        "Confirm",
+        "We heat a test load and check the oven still runs."
+      ]
+    ]
+  },
+  "relatedIntro": "Need another appliance looked at in McCordsville? Choose it below.",
+  "faq": {
+    "items": [
+      [
+        "Where is the model number on my combination unit?",
+        "Usually on the frame, visible with the microwave door or the oven door open. Send a photo if you find it."
+      ],
+      [
+        "Do you repair microwaves above a range in McCordsville?",
+        "We do not service over-the-range, countertop, drawer or standalone built-in microwaves."
+      ],
+      [
+        "Can the microwave be fixed without replacing the oven too?",
+        "Yes, when parts are available. The microwave section is diagnosed and repaired on its own."
+      ],
+      [
+        "What if I cannot find the model label?",
+        "Book anyway and tell us. We will find it during the visit."
+      ],
+      [
+        "Can I keep using the oven while the microwave is broken?",
+        "If the oven works normally and nothing smells or sparks, usually yes. Leave the microwave section switched off until it is checked."
+      ],
+      [
+        "Do you serve addresses outside McCordsville town limits?",
+        "Yes, we schedule nearby Hancock County addresses, including Vernon Township, on the same route."
+      ]
+    ]
+  },
+  "ctaText": "Send a photo of the model label and tell us what the microwave does, and we will book your McCordsville visit."
+}

@@ -120,7 +120,7 @@ def card(story, city_label):
 
 
 def render_proof(proof, city_label):
-    cards = "\n".join(card(s, city_label) for s in proof["stories"])
+    cards = "\n".join(card(s, s.get("cityLabel", city_label)) for s in proof["stories"])
     return f"""<section class="local-section local-section--soft" data-content-recovery="repair-proof" data-local-copy="proof">
   <div class="local-shell">
     <header class="local-section-header"><p class="local-eyebrow">{esc(proof['eyebrow'])}</p><h2>{esc(proof['heading'])}</h2><p>{esc(proof['intro'])}</p></header>
@@ -197,13 +197,15 @@ def apply(page, c):
             page = page[:s] + block + page[e:]
 
     # Repair stories from this city.
-    proof = render_proof(c["proof"], c["cityLabel"])
-    at = page.find('data-content-recovery="repair-proof"')
-    if at >= 0:
+    if "proof" not in c:
+        pass  # No repair story fits this page; keep the page as it is here.
+    elif (at := page.find('data-content-recovery="repair-proof"')) >= 0:
+        proof = render_proof(c["proof"], c["cityLabel"])
         s = page.rfind("<section", 0, at)
         e = page.find("</section>", at) + len("</section>")
         page = page[:s] + proof + page[e:]
     else:
+        proof = render_proof(c["proof"], c["cityLabel"])
         target = find_section(page, "related") or find_section(page, "faq")
         page = page[:target[0]] + proof + "\n\n" + page[target[0]:]
 
@@ -266,8 +268,12 @@ def check_copy(name, c):
     """Return problems in a copy file: part-number-like tokens, other-city stories."""
     problems = []
     city = name.split("-")[0]
-    for story in c["proof"]["stories"]:
-        if not story["slug"].startswith(city) and city not in story["slug"]:
+    for story in c.get("proof", {}).get("stories", []):
+        if story.get("cityLabel"):
+            # A story from another city must say so on its card.
+            if city in story["slug"] or c["cityLabel"] == story["cityLabel"]:
+                problems.append(f"{name}: story {story['slug']} has a needless cityLabel")
+        elif not story["slug"].startswith(city) and city not in story["slug"]:
             problems.append(f"{name}: story {story['slug']} is not from {city}")
         if not os.path.exists(os.path.join(ROOT, "repair-cases", story["slug"] + ".html")):
             problems.append(f"{name}: missing story {story['slug']}")

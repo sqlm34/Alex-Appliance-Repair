@@ -1,0 +1,152 @@
+{
+  "page": "fishers/freezer-repair-services.html",
+  "cityLabel": "Fishers, Indiana",
+  "modelNumbers": [
+    "RFG237AAWP",
+    "GR-L228NKSM"
+  ],
+  "lead": "Fishers freezer repair for freezers that warm up, fans that stop or get noisy, frost on the back wall and error codes. Our documented fan repairs, including a Samsung in Fishers and an LG in Noblesville, show how we track down cooling faults.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Cooling that comes and goes",
+    "paragraphs": [
+      "Some freezer and refrigerator problems are not constant. A Samsung RFG237AAWP/XAA in Fishers held its set temperature one day and ran warmer the next. The cause was a fan motor that worked only some of the time; the fan motor and a sensor were replaced.",
+      "A fan that fails completely is easier to spot. On an LG GR-L228NKSM in Noblesville, noise and an E FF code led to the freezer fan, which a diagnostic test confirmed had failed.",
+      "Frost on the back panel is a different problem: the defrost system. We check the heater, the sensor and the drain, because a blocked drain can freeze and stop the fan blade too."
+    ],
+    "asideTitle": "Freezer checks in Fishers",
+    "asideItems": [
+      "Freezer fan motor",
+      "Temperature sensors",
+      "Defrost heater and drain",
+      "Door gaskets",
+      "Error code tests"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Freezer repair in Fishers",
+    "paragraphs": [
+      "We cover Fishers addresses in 46037 and 46038 and nearby 46040, including Downtown Fishers, Geist, Saxony and Fall Creek.",
+      "If the freezer is warming, keep the door shut and move what you can to a cooler. Tell us if it is a garage freezer, a chest freezer or the freezer of a refrigerator.",
+      "Arrival windows follow the Fishers route for the day. We come to your home; there is no separate Fishers office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Freezer problems reported in Fishers, and what we check.",
+    "items": [
+      [
+        "Warm one day, fine the next",
+        "Fans that work only sometimes, and sensors, are tested."
+      ],
+      [
+        "Fan noise or no fan",
+        "The freezer fan and anything touching its blade are checked."
+      ],
+      [
+        "Frost on the back wall",
+        "Defrost heater, sensor and drain are tested."
+      ],
+      [
+        "Error code on the display",
+        "The code points to a circuit; the part is tested before replacing."
+      ],
+      [
+        "Ice on the freezer floor",
+        "The defrost drain is cleared and the cause found."
+      ],
+      [
+        "Chest freezer not cold",
+        "Thermostat, start parts and lid seal are checked."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What happens on a Fishers freezer call",
+    "steps": [
+      [
+        "Tell us",
+        "Freezer type, model and what you notice."
+      ],
+      [
+        "Find the cause",
+        "We test fans, sensors and the defrost system."
+      ],
+      [
+        "Approve",
+        "You hear the diagnosis and price before work starts."
+      ],
+      [
+        "Restart",
+        "We confirm the fan runs and explain the cool-down time."
+      ]
+    ]
+  },
+  "relatedIntro": "Need another appliance looked at in Fishers? Choose it below.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Fan and cooling repairs we documented",
+    "intro": "One repair from Fishers and two nearby. Each card names the city or area where it was done.",
+    "stories": [
+      {
+        "slug": "fishers-samsung-rfg237aawp-refrigerator-fan-motor-sensor",
+        "image": "images/repair-cases/samsung-rfg237aawp-fishers/samsung-rfg237aawp-refrigerator.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Samsung RFG237AAWP/XAA refrigerator serviced for inconsistent cooling in Fishers, Indiana",
+        "title": "Samsung RFG237AAWP/XAA warming",
+        "text": "Cooling came and went. A fan motor that ran only some of the time and a sensor were replaced.",
+        "link": "Read the Fishers repair"
+      },
+      {
+        "slug": "noblesville-lg-gr-l228nksm-freezer-fan-error",
+        "image": "images/repair-cases/lg-fan-noblesville/lg-refrigerator-noise.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG refrigerator displaying a fan error during the Noblesville service visit",
+        "title": "LG GR-L228NKSM freezer fan",
+        "text": "Noise and an E FF code. The fan motor was tested, found failed and replaced.",
+        "link": "View this Noblesville repair",
+        "cityLabel": "Noblesville, Indiana"
+      },
+      {
+        "slug": "service-area-frigidaire-freezer-fan",
+        "image": "images/home-repairs/frigidaire-freezer-fan-01.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Frigidaire Gallery refrigerator freezer fan replacement — photo 1",
+        "title": "Frigidaire Gallery freezer fan",
+        "text": "The fan in the freezer compartment was replaced; the photos show the access.",
+        "link": "View this repair",
+        "cityLabel": "Central Indiana service area"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my Fishers freezer warm up only some days?",
+        "A fan motor that works only some of the time can do that, as on a Samsung we repaired in Fishers. Sensors are checked too."
+      ],
+      [
+        "Can a bad freezer fan warm the refrigerator side?",
+        "Yes. In many models the freezer fan also sends cold air to the fresh-food side."
+      ],
+      [
+        "Why is there frost on the back of my freezer?",
+        "The defrost system is not clearing the coil. The heater, sensor and drain are tested."
+      ],
+      [
+        "Do you repair chest and garage freezers?",
+        "Yes, depending on the model. Tell us the type and where it is installed."
+      ],
+      [
+        "Why is one example from Noblesville?",
+        "Our only documented freezer fan failure with an error code is from Noblesville, so its card names that city."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the freezer type and model, and we will set up a Fishers visit."
+}

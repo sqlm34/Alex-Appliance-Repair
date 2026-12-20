@@ -1,0 +1,109 @@
+{
+  "page": "fishers/microwave-repair-services.html",
+  "cityLabel": "Fishers, Indiana",
+  "modelNumbers": [],
+  "lead": "Fishers repair for the microwave half of built-in microwave and wall-oven combination units. Before booking, check that your microwave is installed in the wall above an oven: we do not service over-the-range, countertop, drawer or standalone microwaves.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Is your Fishers microwave a combination unit?",
+    "paragraphs": [
+      "A combination unit is one appliance: a microwave on top and a full wall oven underneath, set into a tall kitchen cabinet with one trim frame around both. One model number often covers the whole unit, and it is the kind of microwave we repair.",
+      "A microwave mounted over a cooktop with a vent fan, one that sits on the counter, or a drawer microwave under the counter is a different appliance, and we do not service those.",
+      "Once we know it is a combination unit, the diagnosis follows the symptom: no heat, a door switch fault, a keypad that does not respond or a turntable that stopped. We test before we quote."
+    ],
+    "asideTitle": "Combination unit signs",
+    "asideItems": [
+      "Microwave directly above a wall oven",
+      "One frame around both sections",
+      "Installed in a tall wall cabinet",
+      "One model label for the unit",
+      "No range or cooktop underneath"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Where we repair combination units in Fishers",
+    "paragraphs": [
+      "Fishers calls are scheduled in 46037 and 46038 and nearby 46040, including Downtown Fishers, Geist, Saxony and Sunblest.",
+      "A photo of the installed unit sent with your booking lets us confirm it is a combination unit before we come out."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Combination unit microwave problems we hear about in Fishers.",
+    "items": [
+      [
+        "Heats weakly or not at all",
+        "Testing of the high-voltage parts is done only after the unit is safely discharged."
+      ],
+      [
+        "Keypad ignores some buttons",
+        "The touch panel and its connection to the control are tested."
+      ],
+      [
+        "Stops when the door is touched",
+        "A worn latch or interlock switch can cut power mid-cycle."
+      ],
+      [
+        "Light out inside",
+        "The lamp and its circuit are checked; on some models it shares a circuit with other features."
+      ],
+      [
+        "Loud hum or buzzing",
+        "A strong change in sound while heating is a reason to stop using it and book a test."
+      ],
+      [
+        "Error code on the panel",
+        "The code points us to the circuit to test first."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "What a Fishers combination unit call looks like",
+    "steps": [
+      [
+        "Confirm the type",
+        "We check that it is a built-in combination unit from your photo or model."
+      ],
+      [
+        "Test",
+        "The affected microwave function is tested with the unit made safe."
+      ],
+      [
+        "Decide",
+        "You get the diagnosis and price; nothing is ordered without your yes."
+      ],
+      [
+        "Check",
+        "We run the microwave and the oven before we leave."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Fishers appliance pages, including stove and oven repair for the lower oven.",
+  "faq": {
+    "items": [
+      [
+        "How do I know if my Fishers microwave is a combination unit?",
+        "It is built into a wall cabinet directly above a wall oven, with one frame around both. If it hangs over a cooktop or sits on a counter, it is not."
+      ],
+      [
+        "Do you repair over-the-range microwaves?",
+        "We do not service over-the-range, countertop, drawer or standalone built-in microwaves."
+      ],
+      [
+        "My keypad works for the oven but not the microwave. Can that be fixed?",
+        "Often the touch panel or its connection is at fault. We test it before quoting a part."
+      ],
+      [
+        "Is a humming microwave dangerous?",
+        "A new or louder hum while heating should be checked. Stop using the microwave section until it is tested."
+      ],
+      [
+        "Can I send a photo before booking?",
+        "Yes. A photo of the installed unit and its model label helps us confirm we can service it."
+      ]
+    ]
+  },
+  "ctaText": "Send the combination unit model or a photo of it, and we will set up a Fishers visit."
+}

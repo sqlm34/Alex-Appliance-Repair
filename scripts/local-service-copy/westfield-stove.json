@@ -1,0 +1,154 @@
+{
+  "page": "westfield/stove-repair-services.html",
+  "cityLabel": "Westfield, Indiana",
+  "modelNumbers": [
+    "KSDG950ESS1",
+    "KFGD500ESS01",
+    "LDE4413ST"
+  ],
+  "lead": "Westfield stove and oven repair for dual-fuel ranges with no bake heat, gas double ovens that will not heat and burners stuck on high. Our documented range jobs in Carmel, just south of Westfield, and in McCordsville show these faults.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Dual-fuel, double oven and burner faults",
+    "paragraphs": [
+      "A dual-fuel range has gas burners on top and an electric oven below, so the two halves fail separately. A KitchenAid KSDG950ESS1 in Carmel would not heat in Bake because the bake element itself was damaged; a new element and a thermometer check finished the job.",
+      "Double-oven gas ranges have an igniter for each oven, and they can wear out together. On a KitchenAid KFGD500ESS01 in Carmel, three igniters were replaced so both ovens heated again.",
+      "On the cooktop side, a burner that stays on high usually means a failed control switch. That was the fault on an LG LDE4413ST in McCordsville."
+    ],
+    "asideTitle": "Range work for Westfield homes",
+    "asideItems": [
+      "Bake elements on dual-fuel ovens",
+      "Igniters on gas ovens",
+      "Surface burner switches",
+      "Downdraft and slide-in ranges",
+      "Thermometer check after repair"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Stove and oven service across Westfield",
+    "paragraphs": [
+      "We schedule Westfield range and oven calls in 46074, including Downtown Westfield, Countryside, Harmony and Chatham Hills.",
+      "Let us know if the range is freestanding, slide-in or downdraft, and whether it is gas, electric or dual fuel. Downdraft models take longer to open.",
+      "Arrival windows follow the Westfield route for the day. We come to your home; there is no separate Westfield office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Range and oven problems Westfield customers call about.",
+    "items": [
+      [
+        "Dual-fuel oven not baking",
+        "The bake element and its wiring are tested."
+      ],
+      [
+        "Gas oven slow to heat",
+        "Igniters are tested for the current they draw."
+      ],
+      [
+        "Burner stuck on high",
+        "The control switch for that burner is tested."
+      ],
+      [
+        "One of two ovens cold",
+        "Each oven's igniter or element is checked separately."
+      ],
+      [
+        "Oven runs hot or cool",
+        "The sensor and calibration are checked."
+      ],
+      [
+        "Burner will not light",
+        "Cap, ports and igniter are inspected."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "How a Westfield range visit works",
+    "steps": [
+      [
+        "Book",
+        "Model, fuel type and range style."
+      ],
+      [
+        "Diagnose",
+        "We test the element, igniter or switch for that fault."
+      ],
+      [
+        "Quote",
+        "You get the cause and the price before any repair."
+      ],
+      [
+        "Heat test",
+        "We run the oven or burner and check the temperature."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Westfield appliance pages for your home.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Range repairs near Westfield",
+    "intro": "We do not have a documented Westfield range job on the site yet. These visits are labeled with the city where each repair was done.",
+    "stories": [
+      {
+        "slug": "carmel-kitchenaid-ksdg950ess1-bake-element",
+        "image": "images/repair-cases/kitchenaid-ksdg950ess1-bake-element-carmel/kitchenaid-ksdg950ess1-dual-fuel-range-carmel.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "KitchenAid KSDG950ESS1 dual-fuel range serviced in Carmel, Indiana",
+        "title": "KitchenAid KSDG950ESS1 dual fuel",
+        "text": "No heat in Bake. The damaged bake element was replaced and the temperature checked.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "carmel-kitchenaid-kfgd500ess01-double-oven-igniter-replacement",
+        "image": "images/repair-cases/kitchenaid-kfgd500ess01-igniters-carmel/double-oven-range.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "KitchenAid stainless steel double-oven gas range serviced in Carmel, Indiana",
+        "title": "KitchenAid KFGD500ESS01 double oven",
+        "text": "Both gas ovens heated poorly. Three igniters were replaced.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "mccordsville-lg-lde4413st-burner-stays-on-high",
+        "image": "images/repair-cases/lg-switch-mccordsville/lg-lde4413st-range.webp",
+        "width": 1080,
+        "height": 1440,
+        "alt": "LG LDE4413ST electric range serviced for excessive burner heat in McCordsville, Indiana",
+        "title": "LG LDE4413ST burner on high",
+        "text": "The burner ignored the knob. A new surface-element switch restored control.",
+        "link": "View this McCordsville repair",
+        "cityLabel": "McCordsville, Indiana"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why does my dual-fuel oven not bake in Westfield?",
+        "The electric bake element is the first suspect, followed by its wiring and the control. We test before replacing."
+      ],
+      [
+        "My gas oven takes forever to heat. Why?",
+        "A weak igniter opens the gas valve slowly or not at all. We test how much current it draws."
+      ],
+      [
+        "Can a burner stuck on high be repaired?",
+        "Yes. Usually the burner's control switch has failed and is replaced."
+      ],
+      [
+        "Do you repair downdraft ranges?",
+        "Yes. They take longer to open up, so tell us when booking."
+      ],
+      [
+        "Why are your examples from Carmel and McCordsville?",
+        "We have no documented Westfield range job on the site yet. Each example is labeled with the city where it was done."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the range model and which part will not heat, and we will plan the Westfield visit."
+}

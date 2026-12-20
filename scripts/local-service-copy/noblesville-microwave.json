@@ -1,0 +1,115 @@
+{
+  "page": "noblesville/microwave-repair-services.html",
+  "cityLabel": "Noblesville, Indiana",
+  "modelNumbers": [],
+  "lead": "Built-in microwave and oven combination repair in Noblesville, for the microwave section only. We do not service over-the-range, countertop, drawer or standalone built-in microwaves.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Why we ask you not to open the microwave",
+    "paragraphs": [
+      "A microwave keeps a high-voltage charge after it is switched off or unplugged. In a combination unit those parts sit behind the trim, just above the oven. That is why every Noblesville visit starts by making the unit safe before any testing.",
+      "After that we test in order: door switches, the keypad and control, then the heating circuit. A no-heat fault can come from a door switch or latch, which is a simpler repair than the heating parts.",
+      "If the oven below is affected too, we check whether the two share a control panel. That decides whether one repair fixes both.",
+      "When the repair is done, we run the microwave and then the oven, so you see both sections working before we leave your Noblesville home."
+    ],
+    "asideTitle": "Safe testing order",
+    "asideItems": [
+      "Unit made safe first",
+      "Door switches and latch",
+      "Keypad and control",
+      "Heating circuit",
+      "Shared control with the oven"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Combination unit repair across Noblesville",
+    "paragraphs": [
+      "Noblesville calls are scheduled across 46060 and 46062, including Downtown Noblesville, Hazel Dell, Sagamore and the Morse Reservoir area.",
+      "Until we arrive, use the oven only if it works normally and the microwave is switched off. If you smell burning or see sparks, stop using the unit and turn off its breaker if you can.",
+      "Appointment windows are set from the Noblesville route. We work at your home and have no separate Noblesville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Combination unit problems we see in Noblesville, and the first test.",
+    "items": [
+      [
+        "Will not heat",
+        "Door switches first, then the heating circuit."
+      ],
+      [
+        "Sparking or arcing",
+        "Turn it off. The cavity and its cover are inspected for damage or buildup."
+      ],
+      [
+        "Trips the breaker",
+        "Wiring and components are tested for a short."
+      ],
+      [
+        "Runs with the door open",
+        "A safety fault. Stop using it until the switches are tested."
+      ],
+      [
+        "Display flickers",
+        "Control and power connections are checked."
+      ],
+      [
+        "Oven and microwave both affected",
+        "We check whether they share a control that has failed."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "From your call to a working microwave",
+    "steps": [
+      [
+        "Call or book online",
+        "Give us the model and what the microwave does."
+      ],
+      [
+        "Make safe and diagnose",
+        "We discharge the unit and test step by step."
+      ],
+      [
+        "Agree on the repair",
+        "You get the price first and decide."
+      ],
+      [
+        "Test",
+        "We run the microwave and confirm the oven still works."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Noblesville appliance pages, including oven and cooktop repair.",
+  "faq": {
+    "items": [
+      [
+        "Is it safe to open my Noblesville microwave myself?",
+        "No. The microwave holds a high-voltage charge after it is unplugged. Leave the trim and covers in place."
+      ],
+      [
+        "What kinds of microwaves do you repair?",
+        "Only the microwave section of built-in microwave and wall-oven combination units. We do not service over-the-range, countertop, drawer or standalone built-in microwaves."
+      ],
+      [
+        "My microwave sparks. What should I do?",
+        "Stop using it and turn it off. Metal, food buildup or a damaged cover in the cavity can cause it, and it should be checked."
+      ],
+      [
+        "Can one part affect both the oven and the microwave?",
+        "On some models they share a control panel, so a control fault can affect both sections."
+      ],
+      [
+        "Will you check the oven after repairing the microwave?",
+        "Yes. We run both sections before we leave."
+      ],
+      [
+        "Why does my microwave work only when I press on the door?",
+        "A worn latch or a door switch that barely makes contact is the usual cause. Stop using it and have the switches tested, because they are safety parts."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the combination unit model and what is happening, and we will schedule the Noblesville visit."
+}

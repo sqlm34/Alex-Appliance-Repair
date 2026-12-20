@@ -1,0 +1,110 @@
+{
+  "page": "carmel/microwave-repair-services.html",
+  "cityLabel": "Carmel, Indiana",
+  "modelNumbers": [],
+  "lead": "Repair in Carmel for the microwave section of a built-in microwave and wall-oven combination unit: no heat, a door that will not latch, a dead keypad or a turntable that stops. We do not repair over-the-range, countertop, drawer or standalone microwaves.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "When the microwave on top stops and the oven below still bakes",
+    "paragraphs": [
+      "In a combination unit the microwave sits directly above a wall oven in the same cabinet opening. The two sections share a frame and sometimes a control panel, so a fault in one can look like a fault in both. On a Carmel call we first find out which section is really affected.",
+      "If the oven still bakes but the microwave runs without warming food, the problem is usually in the microwave's own high-voltage circuit. If neither section responds, we look at power to the unit and the shared controls before anything else.",
+      "Please do not remove trim, vent covers or the unit from the cabinet to look for the cause. The microwave section holds a charge after it is unplugged, and the testing is done by us with the unit made safe."
+    ],
+    "asideTitle": "What we check on combination units",
+    "asideItems": [
+      "Which section has the fault",
+      "Door latch and interlock switches",
+      "High-voltage heating circuit",
+      "Shared control panel and keypad",
+      "Turntable motor and coupler"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Combination unit repair across Carmel",
+    "paragraphs": [
+      "We schedule Carmel combination unit calls in 46032 and 46033, including Old Meridian, Midtown, Home Place and the Village of WestClay.",
+      "When you book, tell us the model of the combination unit and whether the microwave, the oven or both are acting up. If you are not sure the microwave is part of a combination unit, a photo of the kitchen wall where it is installed helps.",
+      "Arrival windows come from the day's Carmel route. We come to your home; there is no separate Carmel office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Microwave problems in combination units, and where testing starts in a Carmel kitchen.",
+    "items": [
+      [
+        "Runs but food stays cold",
+        "The high-voltage heating circuit is tested once the unit is made safe."
+      ],
+      [
+        "Nothing happens when you press Start",
+        "Door interlock switches and the keypad are checked before the control board."
+      ],
+      [
+        "Display dark on both sections",
+        "Power to the unit and the shared control are checked first."
+      ],
+      [
+        "Turntable stays still",
+        "The tray, coupler and turntable motor are checked in that order."
+      ],
+      [
+        "Door will not stay closed",
+        "Latch hooks and the door hinges are inspected for wear or damage."
+      ],
+      [
+        "Sparks inside the cavity",
+        "Stop using it. Metal, food buildup or a damaged cover inside the cavity can cause it."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "A Carmel combination unit visit, step by step",
+    "steps": [
+      [
+        "Book",
+        "Give us the model and say which section is affected."
+      ],
+      [
+        "Make safe and test",
+        "Power is isolated and the microwave circuit is tested safely."
+      ],
+      [
+        "Price first",
+        "You get the cause and the price before any part is ordered."
+      ],
+      [
+        "Run both sections",
+        "After the repair we run the microwave and check the oven still works."
+      ]
+    ]
+  },
+  "relatedIntro": "If the oven below needs work, or another appliance in your Carmel home, choose it here.",
+  "faq": {
+    "items": [
+      [
+        "Can you fix only the microwave part of my Carmel wall unit?",
+        "Yes. We diagnose and repair the microwave section of built-in combination units, and the oven section is covered by our stove and oven repair."
+      ],
+      [
+        "Why does the oven work but the microwave does not heat?",
+        "The two sections have separate heating systems. A microwave that runs without heating usually has a fault in its own high-voltage circuit."
+      ],
+      [
+        "Do you repair over-the-range microwaves in Carmel?",
+        "We do not service over-the-range, countertop, drawer or standalone built-in microwaves. This page covers the microwave section of combination units only."
+      ],
+      [
+        "Should I take the unit out of the wall before you come?",
+        "No. Leave it installed. If removal is needed for a repair, we handle it during the visit."
+      ],
+      [
+        "What should I have ready for the visit?",
+        "The model of the combination unit and a short description of what each section does or does not do."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the combination unit model and which section is acting up, and we will plan the Carmel visit."
+}

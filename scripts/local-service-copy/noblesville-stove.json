@@ -1,0 +1,154 @@
+{
+  "page": "noblesville/stove-repair-services.html",
+  "cityLabel": "Noblesville, Indiana",
+  "modelNumbers": [
+    "KFGD500ESS01",
+    "PLEB27S8CCC",
+    "LDE4413ST"
+  ],
+  "lead": "Stove and oven repair in Noblesville for gas ovens that will not heat, wall ovens that will not turn on and ranges with no power. Our documented oven jobs from Carmel and Fishers show the faults we test for.",
+  "approach": {
+    "eyebrow": "Model-specific diagnosis",
+    "heading": "Gas, electric or wall oven: different first checks",
+    "paragraphs": [
+      "On a gas oven that will not heat, the igniter is the first test, because a weak igniter can glow without opening the gas valve. A KitchenAid KFGD500ESS01 double-oven range in Carmel needed three new igniters before both ovens heated properly.",
+      "On an electric oven or range we start with power: the breaker, the cord and the terminal block where it connects. An LG LDE4413ST in Carmel had a lit display and no heat because a loose connection had burned the terminal block.",
+      "Built-in wall ovens add the control board to the list. A 22-year-old Frigidaire PLEB27S8CCC wall oven in Fishers came back to life with a new control board."
+    ],
+    "asideTitle": "Oven and range work in Noblesville",
+    "asideItems": [
+      "Gas oven igniters",
+      "Bake and broil elements",
+      "Terminal block and cord",
+      "Wall oven control boards",
+      "Temperature sensor checks"
+    ]
+  },
+  "coverage": {
+    "eyebrow": "Hamilton County service area",
+    "heading": "Stove and oven repair across Noblesville",
+    "paragraphs": [
+      "Noblesville range and oven calls run across 46060 and 46062, including Downtown Noblesville, Hazel Dell, Sagamore and Stony Creek.",
+      "Tell us whether the oven is gas, electric or dual fuel, and whether it is a range or a built-in wall oven. Have the model number ready if you can find it.",
+      "Appointment windows are set from the Noblesville route. We work at your home and have no separate Noblesville office."
+    ]
+  },
+  "symptoms": {
+    "eyebrow": "Problems we diagnose",
+    "intro": "Oven and range problems we see in Noblesville.",
+    "items": [
+      [
+        "Gas oven stays cold",
+        "The igniter is tested first, then the gas valve."
+      ],
+      [
+        "Electric oven not baking",
+        "Bake element, sensor and control are tested."
+      ],
+      [
+        "Display on, no heat",
+        "Power at the terminal block and cord is checked."
+      ],
+      [
+        "Wall oven will not turn on",
+        "Fuses, power and the control board are tested."
+      ],
+      [
+        "Temperature wrong",
+        "Sensor and calibration are checked with a thermometer."
+      ],
+      [
+        "Burning smell at the back",
+        "Stop using it; the power connection is inspected."
+      ]
+    ]
+  },
+  "process": {
+    "eyebrow": "Clear repair process",
+    "heading": "From your call to a working oven",
+    "steps": [
+      [
+        "Call or book online",
+        "Model, fuel type, range or wall oven."
+      ],
+      [
+        "Diagnose",
+        "We test igniters, elements, power or controls."
+      ],
+      [
+        "Agree on the repair",
+        "You get the price first."
+      ],
+      [
+        "Bake test",
+        "We run the oven and check it heats."
+      ]
+    ]
+  },
+  "relatedIntro": "Other Noblesville appliance pages, including cooktop repair.",
+  "proof": {
+    "eyebrow": "Original job photos",
+    "heading": "Oven repairs near Noblesville",
+    "intro": "No Noblesville oven job is documented on the site yet. These nearby visits are labeled with the city where each was done.",
+    "stories": [
+      {
+        "slug": "carmel-kitchenaid-kfgd500ess01-double-oven-igniter-replacement",
+        "image": "images/repair-cases/kitchenaid-kfgd500ess01-igniters-carmel/double-oven-range.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "KitchenAid stainless steel double-oven gas range serviced in Carmel, Indiana",
+        "title": "KitchenAid KFGD500ESS01 gas double oven",
+        "text": "One oven cold and one weak. Three new igniters, then both ovens tested.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      },
+      {
+        "slug": "fishers-frigidaire-wall-oven-not-heating-control-board",
+        "image": "images/repair-cases/frigidaire-wall-oven-fishers/finished-oven.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Frigidaire built-in oven operating after control board replacement in Fishers",
+        "title": "Frigidaire PLEB27S8CCC wall oven",
+        "text": "The built-in oven would not turn on. A new control board got it baking again.",
+        "link": "View this Fishers repair",
+        "cityLabel": "Fishers, Indiana"
+      },
+      {
+        "slug": "carmel-lg-lde4413st-terminal-block",
+        "image": "images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp",
+        "width": 1020,
+        "height": 1290,
+        "alt": "LG LDE4413ST electric range serviced in Carmel, Indiana",
+        "title": "LG LDE4413ST range, display only",
+        "text": "A burned terminal block and cord kept power from the heating parts. Both replaced.",
+        "link": "View this Carmel repair",
+        "cityLabel": "Carmel, Indiana"
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      [
+        "Why will my gas oven not heat in Noblesville?",
+        "A weak igniter is the most common cause. It can glow but not draw enough current to open the gas valve."
+      ],
+      [
+        "The display works but the oven does not heat. Why?",
+        "Full power may not be reaching the heating parts. The terminal block and cord are checked, along with the elements."
+      ],
+      [
+        "Do you repair built-in wall ovens?",
+        "Yes. Wall ovens sometimes need to come partly out of the cabinet, which we handle."
+      ],
+      [
+        "Is a burning smell from the back of my range serious?",
+        "It can be. Stop using the range until the power connection is checked."
+      ],
+      [
+        "Why are your oven examples from Carmel and Fishers?",
+        "We have no documented Noblesville oven job on the site yet. Each example names the city where it was done."
+      ]
+    ]
+  },
+  "ctaText": "Tell us the oven or range model and what it is doing, and we will schedule the Noblesville visit."
+}
