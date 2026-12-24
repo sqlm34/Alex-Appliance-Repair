@@ -6,13 +6,15 @@ export const whirlpoolFreezerDefrostStory = {
  slug:'carmel-whirlpool-wsz57l18dm00-freezer-not-cooling-iced-evaporator',
  title:'Whirlpool Freezer Defrost Heater and Thermostat Replacement',
  headline:'Whirlpool Freezer Not Cooling Enough in Carmel, Indiana: Iced-Over Evaporator Coil',
- seoTitle:'Whirlpool Freezer Not Cooling | Carmel, IN Defrost Repair',
- description:'A Whirlpool WSZ57L18DM00 upright freezer in Carmel, IN was too warm because its evaporator coil iced over. See the defrost heater and thermostat repair.',
+ seoTitle:'Whirlpool Freezer Not Cooling, Frost Buildup | Carmel, IN',
+ description:'Whirlpool upright freezer not cooling, with frost on the back wall? See how we fixed the iced-over evaporator in a WSZ57L18DM00 freezer in Carmel, IN.',
  summary:'A Carmel homeowner called because their Whirlpool upright freezer was not cooling enough and the temperature inside was above normal. Alex Appliance Repair found the evaporator coil covered in ice and snow, so cold air could not circulate. The bimetal defrost thermostat and the defrost heating element were replaced, and the freezer is working again.',
  city:'carmel',
  appliance:'freezer',
  published:'2026-12-21',
- modified:'2026-12-21',
+ modified:'2026-12-23',
+ faqSchema:true,
+ relatedSlugs:['carmel-cafe-cve28dp2njs1-freezer-drain','carmel-frozen-evaporator-defrost','carmel-cafe-freezer-making-noise-fan-thermistor-repair'],
  editorialStylesheet:'lg-fan-noblesville',
  enlargeOverviewImage:true,
  overviewZoomLabel:'Enlarge Whirlpool freezer parts diagram',
@@ -53,25 +55,25 @@ export function whirlpoolFreezerDefrostArticle(story,image,escapeHtml) {
   `<section class="repair-story-section lg-fan-row${right?' lg-fan-row--right':''}">${figure(index)}<div class="lg-fan-copy"><h2>${heading}</h2>${paragraphs.map(text=>`<p>${text}</p>`).join('')}</div></section>`;
 
  return `<article class="case-body editorial-story">
- ${row(1,'Identifying the Whirlpool Freezer',[
+ ${row(1,'Whirlpool WSZ57L18DM00 Freezer: Model and Parts Diagram',[
   'The original appliance label identifies this upright freezer as the Whirlpool <strong>'+model+'</strong>. The parts diagram above is Whirlpool’s exploded view of the cooling unit for this model.',
   'On the diagram, the defrost heater is circled at callout 5 and the defrost thermostat is circled at callout 9. The inset photos show the heater and the old and new thermostats from this repair.'
  ])}
- ${row(2,'A Freezer That Was Too Warm in Carmel',[
+ ${row(2,'Whirlpool Freezer Not Cooling Enough in Carmel',[
   'A homeowner in <strong>Carmel, Indiana</strong>, called Alex Appliance Repair because their Whirlpool freezer was not cooling enough. The temperature inside was higher than it should be.',
   'A home freezer is normally kept at about 0 °F. The thermometer inside this one was reading in the mid 20s, so the food was not being held at a proper freezer temperature.'
  ],true)}
- ${row(3,'Frost on the Back Panel',[
+ ${row(3,'Frost on the Back Wall of the Freezer',[
   'The evaporator coil sits behind the back panel at the bottom of the freezer. On this freezer, frost had formed on the panel itself.',
   'Frost in that spot is a reason to look at the coil behind it, so our technician removed the panel.'
  ])}
  <section class="repair-story-section">
- <h2>An Evaporator Coil Packed With Ice</h2>
+ <h2>Frozen Evaporator Coil Packed With Ice</h2>
  <p>Behind the panel, the evaporator coil was iced over and covered in snow. The photos show both sides of the coil as it was found.</p>
  ${pair(4,5)}
  <p>The fan has to move air through the fins of this coil to cool the freezer. With the fins blocked by ice and snow, there was no circulation, and the compartment stayed too warm.</p>
  </section>
- ${row(0,'Why the Coil Iced Over',[
+ ${row(0,'Why the Freezer Evaporator Iced Over',[
   'Some frost on an evaporator is normal. A frost-free freezer melts it off regularly with a heater mounted around the coil, and a thermostat clipped to the coil tubing is part of that defrost system. When the defrost system stops doing its job, the frost keeps building until air can no longer pass.',
   'Our diagnosis on this freezer was that two defrost parts needed to be replaced: the bimetal thermostat and the heating element.'
  ],true)}
@@ -80,27 +82,36 @@ export function whirlpoolFreezerDefrostArticle(story,image,escapeHtml) {
  ${pair(6,7)}
  <p>With the ice gone, the fins and tubing are visible again. In the right photo, the thermostat is the small part clipped to the tubing at the upper left, and the black heater wire runs down the side of the coil.</p>
  </section>
- ${row(8,'Replacing the Bimetal Thermostat',[
+ ${row(8,'Replacing the Bimetal Defrost Thermostat',[
   'The defrost thermostat clips directly onto the evaporator tubing, where it follows the temperature of the coil. The photo shows the original one still in place.',
   'We removed it and installed a new thermostat.'
  ])}
  <section class="repair-story-section">
- <h2>Old and New Defrost Parts</h2>
+ <h2>Defrost Thermostat and Defrost Heater Replacement</h2>
  ${pair(9,10)}
  <p>The left photo compares the old thermostat with the new one. The right photo shows the heating element, a long loop that fits around the evaporator and melts the frost off during the defrost cycle. Both parts were replaced on this freezer.</p>
  </section>
  <section class="repair-story-section">
- <h2>The Freezer Is Working Again</h2>
+ <h2>The Whirlpool Freezer Is Working Again</h2>
  <p>With the new bimetal thermostat and heating element installed, the repair was complete and the Whirlpool freezer is working.</p>
+ </section>
+ <section class="repair-story-section">
+ <h2>Upright Freezer Not Freezing: Signs of a Defrost Problem</h2>
+ <p>Soft food, frost on the back wall and weak airflow from the vents often appear together when an evaporator is icing over. The freezer can keep running the whole time, because the cold is there but the air cannot carry it into the compartment.</p>
+ <p>While you wait for a repair, keep the door closed and move food to another freezer or a cooler with ice. Check that the door closes fully and that nothing blocks the vents inside. Do not chip the ice off with a sharp tool, because it can puncture the coil. A blocked drain is a different fault that also leaves ice in a freezer; our <a href="/repair-cases/carmel-cafe-cve28dp2njs1-freezer-drain.html">Café freezer drain repair in Carmel</a> shows one.</p>
  </section>
  <section class="repair-story-section">
  <h2>Questions About a Whirlpool Freezer That Is Not Cooling Enough</h2>
  <h3>Why is my Whirlpool freezer running but not cold enough?</h3>
  <p>On this WSZ57L18DM00, the evaporator coil was blocked with ice, so cold air could not circulate. Other faults can also make a freezer too warm, so the cause has to be confirmed on the appliance.</p>
- <h3>What does frost on the back panel of a freezer mean?</h3>
+ <h3>What does frost on the back wall of a freezer mean?</h3>
  <p>It can be a sign that the evaporator behind the panel is icing over. A defrost fault is one possible reason. A door that does not seal well can also let in moisture that turns to frost.</p>
  <h3>Will the problem go away if I defrost the freezer by hand?</h3>
  <p>Melting the ice can bring the cooling back for a while. If a defrost part has failed, the ice will build up again until that part is replaced.</p>
+ <h3>Can a freezer defrost heater be replaced?</h3>
+ <p>Yes. The heater is a separate part that fits around the evaporator. On this Whirlpool, the defrost heater and the defrost thermostat were replaced and the freezer is working.</p>
+ <h3>Do you repair Whirlpool freezers near Carmel?</h3>
+ <p>Yes. We repair Whirlpool freezers and refrigerators in Carmel and also serve Fishers, Westfield, Noblesville, Zionsville, McCordsville and the north side of Indianapolis.</p>
  </section>
  <section class="repair-story-section">
  <h2>Book Whirlpool Freezer Repair in Carmel</h2>

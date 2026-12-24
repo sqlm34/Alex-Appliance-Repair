@@ -8,15 +8,16 @@
     "DVE50R5200W",
     "WED6200SW1",
     "EED4300TQ0",
-    "MEDB835DC4"
+    "MEDB835DC4",
+    "DLG2241W"
   ],
-  "lead": "Dryer repair in McCordsville for dryers that rattle, squeak, will not heat or will not start. Seven McCordsville dryer visits are published on our site, from a Whirlpool Cabrio about ten years old to an LG TROMM, with photos of the parts we replaced.",
+  "lead": "Dryer repair in McCordsville for dryers that rattle, squeak, will not heat or will not start. Eight McCordsville dryer visits are published on our site, from a Whirlpool Cabrio about ten years old to an LG gas dryer, with photos of the parts we replaced.",
   "approach": {
     "eyebrow": "Model-specific diagnosis",
     "heading": "Patterns in our McCordsville dryer repairs",
     "paragraphs": [
-      "Four of the seven McCordsville dryer calls we have documented came down to the parts that carry and turn the drum. A seized idler pulley wheel broke the belt on a Samsung DV330AEW/XAA. An LG DLE5977S had a broken belt with seized rollers and a seized idler. On an LG DLE4970W one rear roller had worn down until the drum bounced, and a Maytag Bravos XL needed five rollers.",
-      "Heat problems made up the second group. A Samsung DVE50R5200W/A3 had a burned-out element and scorched lint inside, while its rollers were still good and were left alone. A Whirlpool WED6200SW1 of about ten years needed a new heater plus its thermal fuses and thermostats.",
+      "Four of the eight McCordsville dryer calls we have documented came down to the parts that carry and turn the drum. A seized idler pulley wheel broke the belt on a Samsung DV330AEW/XAA. An LG DLE5977S had a broken belt with seized rollers and a seized idler. On an LG DLE4970W one rear roller had worn down until the drum bounced, and a Maytag Bravos XL needed five rollers.",
+      "Heat problems made up the second group. A Samsung DVE50R5200W/A3 had a burned-out element and scorched lint inside, while its rollers were still good and were left alone. A Whirlpool WED6200SW1 of about ten years needed a new heater plus its thermal fuses and thermostats. An LG DLG2241W turned out to be a gas dryer, and it needed a new igniter: see the <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/mccordsville-lg-dlg2241w-gas-dryer-not-heating-igniter.html\">LG gas dryer not heating repair</a>.",
       "The last was the simple kind that still needs testing: an <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/mccordsville-estate-eed4300tq0-dryer-door-switch.html\">Estate EED4300TQ0 that would not start</a> because of a broken door switch. Checking the likely, low-cost part first keeps the repair no bigger than it needs to be."
     ],
     "asideTitle": "Replaced on McCordsville dryers",
@@ -25,6 +26,7 @@
       "Idler pulleys",
       "Drum support rollers",
       "Heating elements",
+      "Gas dryer igniter",
       "Thermal fuses and thermostats",
       "Door switch"
     ]
@@ -57,6 +59,10 @@
       [
         "No heat after years of use",
         "Heater, thermal fuses and thermostats are tested as a group on older dryers like a Whirlpool Cabrio of about ten years."
+      ],
+      [
+        "Gas dryer with no heat",
+        "The igniter, flame sensor and gas valve coils are tested. An LG gas dryer here needed a new igniter."
       ],
       [
         "Scorched lint inside",
@@ -96,6 +102,16 @@
     "heading": "Documented dryer repairs in McCordsville",
     "intro": "Real McCordsville dryer jobs with model labels and repair photos. They describe those dryers only; yours is diagnosed separately.",
     "stories": [
+      {
+        "slug": "mccordsville-lg-dlg2241w-gas-dryer-not-heating-igniter",
+        "image": "images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp",
+        "width": 1600,
+        "height": 913,
+        "alt": "New igniter for an LG DLG2241W gas dryer in McCordsville",
+        "title": "LG DLG2241W gas dryer not heating",
+        "text": "The igniter in the gas burner needed replacement. A new one was ordered and installed.",
+        "link": "View the McCordsville repair"
+      },
       {
         "slug": "mccordsville-lg-dle4970w-dryer-rattling-drum-rollers-idler-pulley",
         "image": "images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp",
@@ -163,6 +179,10 @@
       [
         "Why is my dryer rattling in McCordsville?",
         "The drum rides on support rollers, and a worn roller lets it bounce. On an LG DLE4970W in McCordsville one rear roller had worn down; we replaced all four with the idler pulley. Loose objects in the drum or blower can also rattle, so we look before ordering parts."
+      ],
+      [
+        "Do you repair gas dryers in McCordsville?",
+        "Yes, gas and electric. An LG DLG2241W gas dryer in McCordsville was not heating, and we replaced its igniter."
       ],
       [
         "Should the idler pulley be replaced with the belt?",

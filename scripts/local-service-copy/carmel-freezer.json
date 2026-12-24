@@ -3,21 +3,24 @@
   "cityLabel": "Carmel, Indiana",
   "modelNumbers": [
     "CVE28DP4NBW2",
-    "CVE28DP2NJS1"
+    "CVE28DP2NJS1",
+    "WSZ57L18DM00"
   ],
-  "lead": "Freezer repair in Carmel for noisy freezer fans, ice on the freezer floor, frost on the back wall and food that will not stay frozen. Our Carmel freezer jobs include two Café French-door models and an evaporator fan replacement.",
+  "lead": "Freezer repair in Carmel for noisy freezer fans, ice on the freezer floor, frost on the back wall and food that will not stay frozen. Our Carmel freezer jobs include a Whirlpool upright freezer with an iced-over coil, two Café French-door models and an evaporator fan replacement.",
   "approach": {
     "eyebrow": "Model-specific diagnosis",
     "heading": "What we found inside Carmel freezers",
     "paragraphs": [
       "Most freezer problems we see in Carmel start behind the back panel, where the evaporator coil and its fan sit. On a Caf&eacute; CVE28DP4NBW2 the freezer had become noisy; we replaced the evaporator fan and the thermistor that reports freezer temperature, and cleared the drain line with steam before closing it up.",
       "On another Caf&eacute;, a CVE28DP2NJS1, the freezer floor was covered by a sheet of ice. Defrost water could not leave because insulation foam had found its way into the drain. Once that was removed, water ran through the drain again.",
+      "A Whirlpool WSZ57L18DM00 upright freezer was running too warm. Its evaporator coil was packed with ice, so no air could pass, and we replaced the defrost thermostat and the defrost heater. See the <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/carmel-whirlpool-wsz57l18dm00-freezer-not-cooling-iced-evaporator.html\">Whirlpool freezer not cooling repair</a>.",
       "Frost on the back panel, a fan that rattles or a freezer that warms slowly all point to this area. We check the fan, the defrost parts and the drain together, because one problem often leads to the next."
     ],
     "asideTitle": "Freezer work in Carmel",
     "asideItems": [
       "Evaporator fan motors",
       "Freezer thermistor",
+      "Defrost heater and thermostat",
       "Defrost drain clearing",
       "Steam cleaning of the drain line",
       "Evaporator defrost"
@@ -46,7 +49,7 @@
       ],
       [
         "Frost on the back panel",
-        "A defrost heater, sensor or control that is not doing its job lets frost build up on the coil."
+        "A defrost heater, sensor or control that is not doing its job lets frost build up on the coil. A Whirlpool upright freezer here needed a new heater and thermostat."
       ],
       [
         "Food softening",
@@ -90,6 +93,16 @@
     "heading": "Documented freezer repairs in Carmel",
     "intro": "Carmel visits where the work was in the freezer section, with photos. Your freezer still gets its own diagnosis.",
     "stories": [
+      {
+        "slug": "carmel-whirlpool-wsz57l18dm00-freezer-not-cooling-iced-evaporator",
+        "image": "images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-iced.webp",
+        "width": 1600,
+        "height": 1118,
+        "alt": "Evaporator coil of a Whirlpool upright freezer in Carmel covered in ice and snow",
+        "title": "Whirlpool WSZ57L18DM00 freezer not cooling",
+        "text": "The evaporator coil was iced over and air could not circulate. Defrost thermostat and defrost heater replaced.",
+        "link": "Read this Carmel repair"
+      },
       {
         "slug": "carmel-cafe-freezer-making-noise-fan-thermistor-repair",
         "image": "images/repair-cases/cafe-freezer-noise-carmel/refrigerator.webp",
@@ -137,6 +150,10 @@
       [
         "Why is my freezer making a fan noise in Carmel?",
         "Often the evaporator fan is worn or ice is touching it. On a Café CVE28DP4NBW2 in Carmel we replaced the evaporator fan and the thermistor and cleared the drain line."
+      ],
+      [
+        "Why is my freezer running but not cold enough?",
+        "Ice on the evaporator coil can block the airflow. On a Whirlpool WSZ57L18DM00 in Carmel the coil was packed with ice, and we replaced the defrost thermostat and the defrost heater."
       ],
       [
         "Why is there ice on the bottom of my freezer?",

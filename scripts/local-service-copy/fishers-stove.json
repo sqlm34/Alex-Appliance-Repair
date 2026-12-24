@@ -2,14 +2,16 @@
   "page": "fishers/stove-repair-services.html",
   "cityLabel": "Fishers, Indiana",
   "modelNumbers": [
-    "PLEB27S8CCC"
+    "PLEB27S8CCC",
+    "LRE3194ST"
   ],
-  "lead": "Fishers stove and oven repair for wall ovens that will not turn on, ovens that do not heat and ranges with burner problems. Our Fishers oven story is a 22-year-old Frigidaire wall oven brought back with a new control board.",
+  "lead": "Fishers stove and oven repair for wall ovens that will not turn on, ovens that do not heat and ranges with burner problems. Our Fishers oven stories include an LG range with burnt element wires and a 22-year-old Frigidaire wall oven brought back with a new control board.",
   "approach": {
     "eyebrow": "Model-specific diagnosis",
-    "heading": "A 22-year-old wall oven back in service",
+    "heading": "What we found in Fishers ovens",
     "paragraphs": [
       "A Frigidaire PLEB27S8CCC built-in electric wall oven in Fishers, made in January 2004, would not turn on or heat. Testing pointed to the electronic control board. We replaced it, reassembled the oven and saw it operate in bake mode.",
+      "An LG LRE3194ST electric range would not heat up to the set temperature. The heating element tested good, but both of its wires had burnt off, so we repaired the wires and replaced the connectors. See the <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/fishers-lg-lre3194st-oven-not-reaching-temperature-burnt-wires.html\">LG oven not reaching temperature repair</a>.",
       "Older wall ovens are often worth repairing when the cabinet, door and elements are in good shape, because replacing a built-in oven can also mean cabinet work. We give you the price of the repair first so you can weigh it.",
       "A wall oven has to come partly out of its cabinet for some repairs. We handle that, but tell us about trim or cabinetry around it when booking."
     ],
@@ -17,6 +19,7 @@
     "asideItems": [
       "Electronic control board",
       "Bake and broil elements",
+      "Burnt wires and connectors",
       "Temperature sensor",
       "Door lock on self-clean models",
       "Wall oven removal and reinstall"
@@ -45,7 +48,7 @@
       ],
       [
         "Temperature is off",
-        "The oven sensor and calibration are checked against a thermometer."
+        "The sensor, elements and wiring are checked. An LG range here stayed too cool because its element wires had burnt off."
       ],
       [
         "Door stays locked",
@@ -86,9 +89,19 @@
   "relatedIntro": "Need another appliance looked at in Fishers? Choose it below.",
   "proof": {
     "eyebrow": "Original job photos",
-    "heading": "Documented oven repair in Fishers",
-    "intro": "A Fishers wall oven visit with the verified model and photos. Your oven gets its own diagnosis.",
+    "heading": "Documented oven repairs in Fishers",
+    "intro": "Fishers oven visits with the verified models and photos. Your oven gets its own diagnosis.",
     "stories": [
+      {
+        "slug": "fishers-lg-lre3194st-oven-not-reaching-temperature-burnt-wires",
+        "image": "images/repair-cases/lg-lre3194st-oven-wiring-fishers/range-front.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "LG LRE3194ST electric range in Fishers preheating after the wiring repair",
+        "title": "LG LRE3194ST oven not reaching temperature",
+        "text": "The heating element was good, but both of its wires had burnt off. Wires repaired and connectors replaced.",
+        "link": "See the Fishers repair"
+      },
       {
         "slug": "fishers-frigidaire-wall-oven-not-heating-control-board",
         "image": "images/repair-cases/frigidaire-wall-oven-fishers/finished-oven.webp",
@@ -106,6 +119,10 @@
       [
         "My wall oven will not turn on in Fishers. What could it be?",
         "Power, a fuse or the control board. On a 22-year-old Frigidaire PLEB27S8CCC in Fishers the electronic control board had failed and was replaced."
+      ],
+      [
+        "Why is my oven not reaching the set temperature?",
+        "An element, its wiring, the relay or the temperature sensor can be at fault. On an LG LRE3194ST in Fishers the element was good, but both of its wires had burnt off."
       ],
       [
         "Is an old wall oven worth repairing?",
