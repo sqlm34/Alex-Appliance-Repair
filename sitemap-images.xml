@@ -45,12 +45,12 @@
   <url>
     <loc>https://alex-repair.com/blog.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lre3194st-oven-wiring-fishers/burnt-wire-orange.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-iced.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt8400cb-drain-pump-fishers/drain-pump-in-base.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -148,6 +148,7 @@
   <url>
     <loc>https://alex-repair.com/carmel/dishwasher-repair-services.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/dishwasher-repair.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-dishwasher-fill-funnel.jpeg</image:loc></image:image>
   </url>
   <url>
@@ -686,6 +687,7 @@
   <url>
     <loc>https://alex-repair.com/recent-work.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lre3194st-oven-wiring-fishers/burnt-wire-orange.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-iced.webp</image:loc></image:image>
@@ -2018,5 +2020,16 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/cafe-freezer-drain-carmel/cafe-cve28dp2njs1-freezer-ice-before.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-completed-repairs/carmel-completed-repair-50.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/cafe-freezer-noise-carmel/refrigerator.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/carmel-ge-pdt715syn2fs-dishwasher-leaking-burned-spray-arm.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/model-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-tip.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/spray-arm-in-tub.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-dishwasher-leak-fishers/ge-dishwasher-underneath-repair.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/carmel-dishwasher-fill-funnel.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-float-gasket-mccordsville/dishwasher.webp</image:loc></image:image>
   </url>
 </urlset>

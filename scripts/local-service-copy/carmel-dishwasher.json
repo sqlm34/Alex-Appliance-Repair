@@ -1,18 +1,23 @@
 {
   "page": "carmel/dishwasher-repair-services.html",
   "cityLabel": "Carmel, Indiana",
-  "lead": "Dishwasher repair in Carmel for leaks, poor cleaning, water left in the tub, noise and dishwashers that will not start. Our published Carmel dishwasher job is a leak traced to the fill funnel, the part where water enters the tub.",
+  "modelNumbers": [
+    "PDT715SYN2FS"
+  ],
+  "lead": "Dishwasher repair in Carmel for leaks, poor cleaning, water left in the tub, noise and dishwashers that will not start. Our published Carmel dishwasher jobs are two leaks: one on a GE with a burned spray arm, one from the fill funnel, the part where water enters the tub.",
   "approach": {
     "eyebrow": "Model-specific diagnosis",
     "heading": "Where the water appears tells us where to look",
     "paragraphs": [
       "A leaking dishwasher in Carmel was repaired by replacing its fill funnel, the part that guides incoming water into the tub. That leak showed up while the dishwasher was filling, which pointed us to the water-entry side rather than the pump or the door seal.",
+      "A GE PDT715SYN2FS put water on the floor while it was running with the door closed. The lower spray arm was melted and burned at one end. We replaced it, ran a wash cycle, and the leak was gone. See the <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/carmel-ge-pdt715syn2fs-dishwasher-leaking-burned-spray-arm.html\">GE dishwasher leaking on the floor repair</a>.",
       "A leak during washing or draining usually means other parts: the door gasket, the pump and its seals, the drain hose or the spray arms. So when you book, tell us at which stage of the cycle the water shows up and where you see it, at the door, at the front feet or under the sink.",
       "If water is reaching the floor or the cabinet, stop running the dishwasher and wipe up what you can. We test the fill, wash and drain stages before choosing a repair."
     ],
     "asideTitle": "Parts we check for leaks",
     "asideItems": [
       "Fill funnel and water inlet",
+      "Lower spray arm",
       "Door gasket and tub edge",
       "Circulation pump and seals",
       "Drain hose and connections",
@@ -38,7 +43,7 @@
       ],
       [
         "Leak while washing",
-        "Door gasket, spray arms and pump seals come next, because water is moving at that point."
+        "Door gasket, spray arms and pump seals come next, because water is moving at that point. On a GE here, we found a burned lower spray arm."
       ],
       [
         "Dishes still dirty",
@@ -83,9 +88,19 @@
   "relatedIntro": "Looking for help with another appliance in Carmel? Each one has its own page.",
   "proof": {
     "eyebrow": "Original job photos",
-    "heading": "Documented dishwasher repair in Carmel",
-    "intro": "A Carmel dishwasher visit with the repair photographed. Your dishwasher still gets its own diagnosis.",
+    "heading": "Documented dishwasher repairs in Carmel",
+    "intro": "Carmel dishwasher visits with the repair photographed. Your dishwasher still gets its own diagnosis.",
     "stories": [
+      {
+        "slug": "carmel-ge-pdt715syn2fs-dishwasher-leaking-burned-spray-arm",
+        "image": "images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp",
+        "width": 1593,
+        "height": 1600,
+        "alt": "Burned lower spray arm inside a GE dishwasher in Carmel",
+        "title": "GE PDT715SYN2FS dishwasher leaking on the floor",
+        "text": "The lower spray arm was melted and burned at one end. The arm was replaced, and the leak was gone.",
+        "link": "Read this Carmel repair"
+      },
       {
         "slug": "carmel-dishwasher-fill-funnel",
         "image": "images/carmel-dishwasher-fill-funnel.jpeg",
@@ -102,7 +117,11 @@
     "items": [
       [
         "Why is my dishwasher leaking in Carmel?",
-        "It depends on when the water appears. A Carmel dishwasher that leaked while filling needed a new fill funnel. Leaks during washing or draining usually come from the door gasket, pump seals or hoses."
+        "It depends on when the water appears. A Carmel dishwasher that leaked while filling needed a new fill funnel, and a GE that leaked while running needed a new lower spray arm. Door gaskets, pump seals and hoses can also leak."
+      ],
+      [
+        "Can a broken spray arm make a dishwasher leak?",
+        "Yes. Water can escape through the damage and hit the door area. On a GE PDT715SYN2FS in Carmel, the lower spray arm was burned. After it was replaced, the leak was gone."
       ],
       [
         "Should I keep using a leaking dishwasher?",

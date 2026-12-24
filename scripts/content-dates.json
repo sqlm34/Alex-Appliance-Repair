@@ -3,7 +3,7 @@
   "10-warning-signs-your-refrigerator.html": "2026-10-19",
   "about.html": "2026-12-06",
   "carmel/cooktop-repair-services.html": "2026-12-06",
-  "carmel/dishwasher-repair-services.html": "2026-12-20",
+  "carmel/dishwasher-repair-services.html": "2026-12-24",
   "carmel/dryer-repair-services.html": "2026-12-20",
   "carmel/freezer-repair-services.html": "2026-12-23",
   "carmel/microwave-repair-services.html": "2026-12-20",
@@ -83,7 +83,7 @@
   "brands/miele-appliance-repair.html": "2026-12-06",
   "brands/samsung-appliance-repair.html": "2026-12-06",
   "brands/sharp-appliance-repair.html": "2026-12-06",
-  "recent-work.html": "2026-12-23",
+  "recent-work.html": "2026-12-24",
   "brands/smeg-appliance-repair.html": "2026-12-06",
   "brands/speed-queen-appliance-repair.html": "2026-12-06",
   "brands/sub-zero-appliance-repair.html": "2026-12-06",
@@ -91,7 +91,7 @@
   "brands/viking-appliance-repair.html": "2026-12-06",
   "brands/whirlpool-appliance-repair.html": "2026-12-06",
   "brands/wolf-appliance-repair.html": "2026-12-06",
-  "blog.html": "2026-12-23",
+  "blog.html": "2026-12-24",
   "repair-cases/carmel-dryer-gas-valve-coils.html": "2026-09-09",
   "repair-cases/carmel-freezer-evaporator-fan.html": "2026-09-09",
   "repair-cases/carmel-dishwasher-fill-funnel.html": "2026-09-09",
@@ -135,7 +135,7 @@
   "carmel/fisher-paykel-appliance-repair.html": "2026-12-06",
   "carmel/frigidaire-appliance-repair.html": "2026-12-06",
   "carmel/gaggenau-appliance-repair.html": "2026-12-06",
-  "carmel/ge-appliance-repair.html": "2026-12-06",
+  "carmel/ge-appliance-repair.html": "2026-12-24",
   "carmel/haier-appliance-repair.html": "2026-12-06",
   "carmel/hisense-appliance-repair.html": "2026-12-06",
   "carmel/jenn-air-appliance-repair.html": "2026-12-06",
@@ -466,5 +466,6 @@
   "repair-cases/mccordsville-lg-dle4970w-dryer-rattling-drum-rollers-idler-pulley.html": "2026-12-18",
   "repair-cases/mccordsville-lg-dlg2241w-gas-dryer-not-heating-igniter.html": "2026-12-23",
   "repair-cases/fishers-lg-lre3194st-oven-not-reaching-temperature-burnt-wires.html": "2026-12-23",
-  "repair-cases/carmel-whirlpool-wsz57l18dm00-freezer-not-cooling-iced-evaporator.html": "2026-12-23"
+  "repair-cases/carmel-whirlpool-wsz57l18dm00-freezer-not-cooling-iced-evaporator.html": "2026-12-23",
+  "repair-cases/carmel-ge-pdt715syn2fs-dishwasher-leaking-burned-spray-arm.html": "2026-12-24"
 }
