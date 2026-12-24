@@ -6,7 +6,7 @@ SOURCE_DIR holds the technician photos named by the last three digits of the
 camera file (289.jpg, 291.jpg, ... 712.jpg) and diagram-src.png, the Whirlpool
 "Unit parts" sheet for WSZ57L18DM00 as listed by Sears PartsDirect, captured
 without its heading and page footer. The defrost heater (callout 5) and the
-defrost thermostat (callout 9) are circled and joined to insets of the
+evaporator thermistor (callout 9) are circled and joined to insets of the
 technician's photos.
 """
 from pathlib import Path
@@ -32,8 +32,8 @@ for filename, name, box in [
     ('298.jpg', 'evaporator-ice-right', (0, 0, 1932, 2400)),
     ('299.jpg', 'evaporator-clear', (0, 250, 1932, 2576)),
     ('300.jpg', 'evaporator-clear-left', (0, 0, 1932, 2326)),
-    ('708.jpg', 'thermostat-in-place', None),
-    ('712.jpg', 'thermostat-old-new', None),
+    ('708.jpg', 'thermistor-in-place', None),
+    ('712.jpg', 'thermistor-old-new', None),
 ]:
     photo = open_photo(filename)
     if box:
