@@ -3,8 +3,6 @@
   <url>
     <loc>https://alex-repair.com/</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-perf/hero-wide-1920.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/alex-chatgpt-app-icon.png</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/openai-blossom-black.svg</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/smart-refrigerator-blue-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-icon.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-icon.webp</image:loc></image:image>
@@ -47,12 +45,12 @@
   <url>
     <loc>https://alex-repair.com/blog.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt8400cb-drain-pump-fishers/drain-pump-in-base.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve45t3200w-carmel/dryer-open.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lfxs26973s-fan-mccordsville/refrigerator.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -685,6 +683,7 @@
   <url>
     <loc>https://alex-repair.com/recent-work.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt8400cb-drain-pump-fishers/drain-pump-in-base.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
@@ -949,9 +948,9 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle3400w-dryer-thermostat-fishers/crushed-dryer-exhaust-duct.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle3400w-dryer-thermostat-fishers/dryer-exhaust-duct-secured-with-clamp.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle3400w-dryer-thermostat-fishers/lg-dryer-reassembled-internal-components.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve45t3200w-carmel/dryer-open.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/dryer.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://alex-repair.com/repair-cases/carmel-cafe-cve28dp2njs1-freezer-drain.html</loc>
@@ -1961,6 +1960,19 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/blower-clean.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/duct-lint.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/duct-clean.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-gas-valve-coil-repair-open-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/mccordsville-lg-dlg2241w-gas-dryer-not-heating-igniter.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/igniter-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/model-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/dryer-front.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/front-panel-off.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/gas-valve.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/igniter-out.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-gas-valve-coil-repair-open-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-01.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
