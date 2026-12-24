@@ -47,10 +47,10 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lre3194st-oven-wiring-fishers/burnt-wire-orange.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-iced.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt8400cb-drain-pump-fishers/drain-pump-in-base.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve45t3200w-carmel/dryer-open.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -685,6 +685,7 @@
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lre3194st-oven-wiring-fishers/burnt-wire-orange.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-iced.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt8400cb-drain-pump-fishers/drain-pump-in-base.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
@@ -1996,5 +1997,23 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-ksdg950ess1-bake-element-carmel/kitchenaid-ksdg950ess1-dual-fuel-range-carmel.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-gas-valve-coil-repair-open-dryer.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/carmel-whirlpool-wsz57l18dm00-freezer-not-cooling-iced-evaporator.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/defrost-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/model-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/thermometer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/panel-frost.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-ice-left.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-ice-right.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-iced.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-clear.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/evaporator-clear-left.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/thermostat-in-place.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/thermostat-old-new.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wsz57l18dm00-defrost-carmel/defrost-heater.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/carmel-completed-repairs/carmel-completed-repair-27.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/kitchenaid-ksdg950ess1-bake-element-carmel/kitchenaid-ksdg950ess1-dual-fuel-range-carmel.webp</image:loc></image:image>
   </url>
 </urlset>
