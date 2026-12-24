@@ -1,3 +1,4 @@
+import { lgLre3194stWiringStory, lgLre3194stWiringArticle } from './lg-lre3194st-oven-wiring-fishers-story.mjs';
 import { lgWt8400cbDrainStory, lgWt8400cbDrainArticle } from './lg-wt8400cb-drain-pump-fishers-story.mjs';
 import { lgDlg2241wIgniterStory, lgDlg2241wIgniterArticle } from './lg-dlg2241w-igniter-mccordsville-story.mjs';
 import { lgDle4970wRollersStory, lgDle4970wRollersArticle } from './lg-dle4970w-drum-rollers-mccordsville-story.mjs';
@@ -87,7 +88,7 @@ function rootAssets(html){return html.replace(/\b(href|src)="([^"#]+)"/g,(all,at
 const cta='<section class="local-cta"><div class="local-shell"><h2>Need help with your appliance?</h2><p>Tell us the appliance, symptom and service address. We explain the diagnosis and estimate before approved repair work.</p><div class="local-actions"><a class="local-button" href="https://aleksappliancerepair.com/booking">Book service online</a><a class="local-button local-button--secondary" href="tel:+14632488429">Call (463) 248-8429</a></div></div></section>';
 export function buildRepairCases(onlySlug){
  const storedCases=JSON.parse(fs.readFileSync(path.join(ROOT,'scripts/repair-cases.json'),'utf8'));
- const cases=[lgDlg2241wIgniterStory,lgWt8400cbDrainStory,lgDle4970wRollersStory,maytagMidCycleStory,samsungCarmelHeatPulleyStory,lgMcFanStory,electroluxE64Story,maytagLaundryFishersStory,estateDoorStory,samsungMcDrainStory,whirlpoolNoblesvilleStory,kitchenAidFloatStory,kitchenAidCarmelOvenStory,whirlpoolFishersIceStory,lg3400Story,boschPumpStory,samsungFishersBeltStory,lgDrumStory,lgMaintenanceStory,geProfileStory,ovenStory,geIceStory,cafeNoiseStory,whirlpoolMcStory,samsungMcStory,lgGasketStory,kitchenAidWashStory,lgActuatorStory,geSuspensionStory,maytagCarmelStory,maytagNoblesvilleStory,lgBeltStory,samsungCarmelStory,geBoardStory,maytagHeatStory,whirlpoolNoStartStory,lgIceStory,kenmoreGasketStory,samsungHeatStory,fishersWasherStory,fishersDryerStory,noblesvilleWasherStory,lgDrainStory,maytagDryerStory,whirlpoolDryerStory,lgNoiseStory,whirlpoolWaterStory,lgFanStory,lgSwitchStory,carmelFridgeStory,geDryerStory,drawerStory,fridgeStory,samsungStory,washerStory,lgRangeStory,...storedCases];
+ const cases=[lgDlg2241wIgniterStory,lgLre3194stWiringStory,lgWt8400cbDrainStory,lgDle4970wRollersStory,maytagMidCycleStory,samsungCarmelHeatPulleyStory,lgMcFanStory,electroluxE64Story,maytagLaundryFishersStory,estateDoorStory,samsungMcDrainStory,whirlpoolNoblesvilleStory,kitchenAidFloatStory,kitchenAidCarmelOvenStory,whirlpoolFishersIceStory,lg3400Story,boschPumpStory,samsungFishersBeltStory,lgDrumStory,lgMaintenanceStory,geProfileStory,ovenStory,geIceStory,cafeNoiseStory,whirlpoolMcStory,samsungMcStory,lgGasketStory,kitchenAidWashStory,lgActuatorStory,geSuspensionStory,maytagCarmelStory,maytagNoblesvilleStory,lgBeltStory,samsungCarmelStory,geBoardStory,maytagHeatStory,whirlpoolNoStartStory,lgIceStory,kenmoreGasketStory,samsungHeatStory,fishersWasherStory,fishersDryerStory,noblesvilleWasherStory,lgDrainStory,maytagDryerStory,whirlpoolDryerStory,lgNoiseStory,whirlpoolWaterStory,lgFanStory,lgSwitchStory,carmelFridgeStory,geDryerStory,drawerStory,fridgeStory,samsungStory,washerStory,lgRangeStory,...storedCases];
  if(onlySlug&&!cases.some(c=>c.slug===onlySlug))throw Error('Unknown repair case: '+onlySlug);
  cases.sort((a,b)=>b.published.localeCompare(a.published));
  const editorialStories=new Map([[washerStory.slug,washerArticle],[fishersSlug,fishersArticle],[lgDryerSlug,lgDryerArticle],[lgRangeStory.slug,lgRangeArticle],[cafeSlug,cafeArticle]]);
@@ -132,6 +133,7 @@ export function buildRepairCases(onlySlug){
  editorialStories.set(lg3400Story.slug,lg3400Article);
  editorialStories.set(kitchenAidFloatStory.slug,kitchenAidFloatArticle);
  editorialStories.set(samsungMcDrainStory.slug,samsungMcDrainArticle);
+ editorialStories.set(lgLre3194stWiringStory.slug,lgLre3194stWiringArticle);
  editorialStories.set(lgWt8400cbDrainStory.slug,lgWt8400cbDrainArticle);
  editorialStories.set(lgDlg2241wIgniterStory.slug,lgDlg2241wIgniterArticle);
  editorialStories.set(lgDle4970wRollersStory.slug,lgDle4970wRollersArticle);
