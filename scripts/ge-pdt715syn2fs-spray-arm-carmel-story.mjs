@@ -12,7 +12,7 @@ export const geSprayArmStory = {
  city:'carmel',
  appliance:'dishwasher',
  published:'2026-12-24',
- modified:'2026-12-24',
+ modified:'2026-12-25',
  faqSchema:true,
  relatedSlugs:['ge-dishwasher-leak-repair-fishers-indiana','carmel-dishwasher-fill-funnel','mccordsville-kitchenaid-kdpe234gps0-dishwasher-float-gasket-leak'],
  editorialStylesheet:'lg-fan-noblesville',
@@ -32,7 +32,8 @@ export const geSprayArmStory = {
   photo('lower-spray-arm-burned',1593,1600,'Lower spray arm of the GE dishwasher with its end melted and burned above the heating element'),
   photo('model-label',936,88,'Original GE dishwasher label cropped to show the model number'),
   photo('lower-spray-arm-tip',1600,1600,'Close view of the burned end of the lower spray arm, with holes through the plastic'),
-  photo('spray-arm-in-tub',1593,1600,'Spray arm at the bottom of the GE dishwasher tub, above the filter')
+  photo('new-lower-spray-arm',1593,1600,'New lower spray arm installed in the GE dishwasher with its spray holes facing up'),
+  photo('new-lower-spray-arm-installed',1593,1600,'GE dishwasher tub with the new lower spray arm in place above the filter')
  ]
 };
 
@@ -65,13 +66,12 @@ export function geSprayArmArticle(story,image,escapeHtml) {
  <p>An arm that cannot turn freely can cause a similar problem, because it keeps spraying the same place. That is why a leak at the door does not always mean a bad door seal, and why it helps to look at the spray arms before replacing a gasket.</p>
  </section>
  ${row(3,'Replacing the Lower Spray Arm',[
-  'We ordered a new lower spray arm for this model and installed it.',
+  'We ordered a new lower spray arm for this model and installed it. In the photo, its spray holes face up, toward the dishes.',
   'The lower arm washes the dishes in the lower rack. Spray arms can look alike from one dishwasher to another, but the right one has to match the full model number.'
  ],true)}
- <section class="repair-story-section">
- <h2>Wash Cycle Test: The Leak Is Gone</h2>
- <p>With the new lower spray arm in place, we started a wash cycle and checked the dishwasher while it ran. The leak was gone.</p>
- </section>
+ ${row(4,'Wash Cycle Test: The Leak Is Gone',[
+  'With the new lower spray arm in place, we started a wash cycle and checked the dishwasher while it ran. The leak was gone.'
+ ])}
  <section class="repair-story-section">
  <h2>Dishwasher Leaking From the Front: What to Check First</h2>
  <p>Turn the dishwasher off, let it cool and pull out the lower rack. Look for cracks, melted spots or an open seam on the lower spray arm, then turn it by hand. It should spin without touching dishes, the rack or the heating element.</p>

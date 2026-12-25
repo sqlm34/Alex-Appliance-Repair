@@ -3,7 +3,7 @@
 Usage: python3 scripts/prepare-ge-pdt715syn2fs-carmel-images.py SOURCE_DIR
 
 SOURCE_DIR holds the technician photos named by the last three digits of the
-camera file (684.jpg, 693.jpg, 694.jpg, 858.jpg) and the GE catalog sheet for
+camera file (684.jpg, 693.jpg, 694.jpg, 902.jpg, 904.jpg) and the GE catalog sheet for
 PDT715SYN2FS as listed by Sears PartsDirect: sump.png ("Motor, sump & filter
 assembly"). The lower spray arm (callout 501) is circled and joined to an
 inset of the technician's photo.
@@ -26,7 +26,9 @@ def open_photo(name):
 for filename, name, box in [
     ('694.jpg', 'lower-spray-arm-burned', (0, 420, 1932, 2360)),
     ('693.jpg', 'lower-spray-arm-tip', (300, 640, 1932, 2272)),
-    ('858.jpg', 'spray-arm-in-tub', (0, 420, 1932, 2360)),
+    ('904.jpg', 'new-lower-spray-arm', (0, 636, 1932, 2576)),
+    # Crop starts right of the rating label on the tub frame.
+    ('902.jpg', 'new-lower-spray-arm-installed', (100, 440, 1932, 2280)),
 ]:
     photo = open_photo(filename).crop(box)
     photo.thumbnail((1600, 1600), Image.Resampling.LANCZOS)
