@@ -12,7 +12,7 @@ export const geSprayArmStory = {
  city:'carmel',
  appliance:'dishwasher',
  published:'2026-12-24',
- modified:'2026-12-25',
+ modified:'2026-12-24',
  faqSchema:true,
  relatedSlugs:['ge-dishwasher-leak-repair-fishers-indiana','carmel-dishwasher-fill-funnel','mccordsville-kitchenaid-kdpe234gps0-dishwasher-float-gasket-leak'],
  editorialStylesheet:'lg-fan-noblesville',
