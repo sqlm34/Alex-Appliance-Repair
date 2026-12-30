@@ -79,7 +79,7 @@ for (const url of urls) if (retired.some((pattern) => pattern.test(new URL(url).
 
 const brandsHtml = fs.readFileSync(path.join(ROOT, "brands.html"), "utf8");
 const detailedBrandLinks = [...brandsHtml.matchAll(/href=["']https:\/\/alex-repair\.com\/brands\/([^"']+)-appliance-repair\.html["']/g)].map((match) => match[1]);
-const expectedBrands = ["bosch", "frigidaire", "ge", "kitchenaid", "lg", "samsung"];
+const expectedBrands = ["bosch", "electrolux", "frigidaire", "ge", "kitchenaid", "lg", "samsung"];
 if (JSON.stringify([...new Set(detailedBrandLinks)].sort()) !== JSON.stringify(expectedBrands)) errors.push(`Unexpected detailed brand links: ${[...new Set(detailedBrandLinks)].sort().join(", ")}`);
 
 const proofPages = [
