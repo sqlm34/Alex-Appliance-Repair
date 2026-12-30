@@ -14,7 +14,7 @@
   "fishers.html": "2026-12-06",
   "fishers/cooktop-repair-services.html": "2026-12-20",
   "fishers/dishwasher-repair-services.html": "2026-12-20",
-  "fishers/dryer-repair-services.html": "2026-12-20",
+  "fishers/dryer-repair-services.html": "2026-12-30",
   "fishers/freezer-repair-services.html": "2026-12-20",
   "fishers/microwave-repair-services.html": "2026-12-20",
   "fishers/refrigerator-repair-services.html": "2026-12-30",
@@ -66,7 +66,7 @@
   "brands/bertazzoni-appliance-repair.html": "2026-12-06",
   "brands/bosch-appliance-repair.html": "2026-12-06",
   "brands/dacor-appliance-repair.html": "2026-12-06",
-  "brands/electrolux-appliance-repair.html": "2026-12-06",
+  "brands/electrolux-appliance-repair.html": "2026-12-30",
   "brands/fisher-paykel-appliance-repair.html": "2026-12-06",
   "brands/frigidaire-appliance-repair.html": "2026-12-06",
   "brands/gaggenau-appliance-repair.html": "2026-12-06",
@@ -468,5 +468,6 @@
   "repair-cases/fishers-lg-lre3194st-oven-not-reaching-temperature-burnt-wires.html": "2026-12-23",
   "repair-cases/carmel-whirlpool-wsz57l18dm00-freezer-not-cooling-iced-evaporator.html": "2026-12-23",
   "repair-cases/carmel-ge-pdt715syn2fs-dishwasher-leaking-burned-spray-arm.html": "2026-12-24",
-  "repair-cases/fishers-lg-lf29s8330s-refrigerator-leaking-water-filter-housing.html": "2026-12-30"
+  "repair-cases/fishers-lg-lf29s8330s-refrigerator-leaking-water-filter-housing.html": "2026-12-30",
+  "repair-cases/fishers-electrolux-efme627utt1-dryer-not-heating-broken-blower-wheel.html": "2026-12-30"
 }

@@ -7,20 +7,23 @@
     "MEDX6STBW0",
     "DVE50R5200W",
     "MED5630HW2",
-    "DLE3400W"
+    "DLE3400W",
+    "EFME627UTT1"
   ],
-  "lead": "Fishers dryer repair for no heat, overheating, a drum that will not turn or a dryer that lights up but will not start. We have documented six Fishers dryer jobs on Samsung, Maytag and LG machines, two of them stacked over a washer.",
+  "lead": "Fishers dryer repair for no heat, overheating, a drum that will not turn or a dryer that lights up but will not start. We have documented seven Fishers dryer jobs on Samsung, Maytag, LG and Electrolux machines, two of them stacked over a washer.",
   "approach": {
     "eyebrow": "Model-specific diagnosis",
     "heading": "Three different no-start faults we found in Fishers",
     "paragraphs": [
       "&#8220;Won&#8217;t start&#8221; covers more than one problem. A Samsung DV400EWHDWR/AA in Fishers had a working control panel, yet pressing Start did nothing; inside we found a damaged idler pulley and heavy lint. A Samsung DVE45B6300P/A3 would not turn its drum because the drive belt had broken. On a Maytag MEDX6STBW0 the belt was torn and two rear rollers would not rotate.",
       "Each of those needed a different set of parts, which is why we diagnose before quoting. We read the model from the label, test the circuit involved and look at the whole drive and heating path while the drum is out.",
-      "Heat complaints get the same treatment. A Samsung DVE50R5200W/A3 here had a burned-out element but a belt still in good condition, so the belt stayed. You pay for the parts the diagnosis supports."
+      "Heat complaints get the same treatment. A Samsung DVE50R5200W/A3 here had a burned-out element but a belt still in good condition, so the belt stayed. You pay for the parts the diagnosis supports.",
+      "No heat can also be an airflow fault. An Electrolux EFME627UTT1 in Fishers was not heating because its blower wheel had cracked and come loose on the motor shaft. A new blower wheel put it right. See the <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/fishers-electrolux-efme627utt1-dryer-not-heating-broken-blower-wheel.html\">Electrolux dryer blower wheel repair</a>."
     ],
     "asideTitle": "Replaced on Fishers dryers",
     "asideItems": [
       "Heating elements",
+      "Blower wheel",
       "Blower thermostat",
       "Drive belts",
       "Idler pulleys",
@@ -51,7 +54,7 @@
       ],
       [
         "No hot air",
-        "We test the heating element and the thermal parts in its circuit, and look for wear on the drum drive while the cabinet is open."
+        "We test the heating element and the thermal parts in its circuit, and check the blower wheel. On an Electrolux here, a cracked wheel was the cause."
       ],
       [
         "Dryer runs too hot",
@@ -107,8 +110,18 @@
   "proof": {
     "eyebrow": "Original job photos",
     "heading": "Documented dryer repairs in Fishers",
-    "intro": "Six Fishers dryer visits with original photos and verified models. They show what we found on those dryers; yours will be diagnosed on its own.",
+    "intro": "Seven Fishers dryer visits with original photos and verified models. They show what we found on those dryers; yours will be diagnosed on its own.",
     "stories": [
+      {
+        "slug": "fishers-electrolux-efme627utt1-dryer-not-heating-broken-blower-wheel",
+        "image": "images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp",
+        "width": 1399,
+        "height": 1600,
+        "alt": "New and broken blower wheel from an Electrolux dryer in Fishers",
+        "title": "Electrolux EFME627UTT1 not heating",
+        "text": "The blower wheel had cracked at the hub and was loose on the motor shaft. A new wheel was installed and the dryer checked.",
+        "link": "See the Fishers repair"
+      },
       {
         "slug": "lg-dle3400w-dryer-thermostat-vent-repair-fishers-indiana",
         "image": "images/repair-cases/lg-dle3400w-dryer-thermostat-fishers/lg-dle3400w-stacked-after-repair.webp",
@@ -176,6 +189,10 @@
       [
         "Why does my dryer light up but not start in Fishers?",
         "Power to the control panel does not mean the drive can run. On a Samsung DV400EWHDWR/AA in Fishers the panel worked, but a damaged idler pulley and heavy lint kept the dryer from starting. Door switches and thermal fuses can cause the same symptom, so we test before quoting."
+      ],
+      [
+        "Why is my dryer running but not heating in Fishers?",
+        "The heating element, a thermal fuse, the power supply, a blocked vent or a broken blower wheel can all cause it. On an Electrolux EFME627UTT1 in Fishers the blower wheel had cracked, and the dryer worked again after it was replaced."
       ],
       [
         "Can you repair a dryer that is stacked on the washer?",
