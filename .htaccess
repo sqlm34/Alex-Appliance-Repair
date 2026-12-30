@@ -22,6 +22,9 @@ RewriteCond %{HTTP_HOST} ^alex-repair\.com$ [NC]
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://alex-repair.com%{REQUEST_URI} [R=301,L,NE]
 
+# Address of the booking connector for Claude (passes requests on to the CRM server).
+RewriteRule ^claude/?$ /claude-connector.php [L]
+
 # Keep this previously cached legacy URL on a single redirect hop. The
 # explicit rule also forces Hostinger CDN to refresh its older 301 response.
 RewriteRule ^zionsville/whirlpool-appliance-repair\.html$ https://alex-repair.com/brands.html [R=301,L,NE]
