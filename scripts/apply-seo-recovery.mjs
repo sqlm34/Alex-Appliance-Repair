@@ -8,9 +8,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const BASE = "https://alex-repair.com/";
 const TODAY = "2026-09-17";
 
-const indexedBrands = new Set(["bosch", "frigidaire", "ge", "kitchenaid", "lg", "samsung"]);
+const indexedBrands = new Set(["bosch", "electrolux", "frigidaire", "ge", "kitchenaid", "lg", "samsung"]);
 const retiredBrands = [
-  "amana", "bertazzoni", "dacor", "electrolux", "fisher-paykel", "gaggenau", "haier", "hisense",
+  "amana", "bertazzoni", "dacor", "fisher-paykel", "gaggenau", "haier", "hisense",
   "jenn-air", "kenmore", "liebherr", "maytag", "midea", "miele", "sharp", "smeg", "speed-queen",
   "sub-zero", "thermador", "viking", "whirlpool", "wolf"
 ];
