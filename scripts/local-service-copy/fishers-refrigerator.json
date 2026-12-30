@@ -4,20 +4,23 @@
   "modelNumbers": [
     "FFHS2311LBNA",
     "RFG237AAWP",
-    "WRS325SDHZ01"
+    "WRS325SDHZ01",
+    "LF29S8330S"
   ],
-  "lead": "Fishers refrigerator repair for no ice, no water from the door, warm temperatures and cooling that comes and goes. Three Fishers refrigerator jobs on Frigidaire, Samsung and Whirlpool models are documented on our site.",
+  "lead": "Fishers refrigerator repair for water leaks, no ice, no water from the door, warm temperatures and cooling that comes and goes. Four Fishers refrigerator jobs on Frigidaire, LG, Samsung and Whirlpool models are documented on our site.",
   "approach": {
     "eyebrow": "Model-specific diagnosis",
     "heading": "No ice in Fishers: two causes, two repairs",
     "paragraphs": [
       "Two Fishers refrigerators stopped making ice, and they needed different parts. A Frigidaire FFHS2311LBNA had no ice and no water at the door; the water inlet valve that feeds both had failed. After a new valve, both worked again.",
       "A Whirlpool WRS325SDHZ01 had water reaching the ice maker, but the ice maker itself had stopped. We replaced the ice maker assembly and watched the mold fill and the new unit make ice.",
-      "Cooling problems take patience. A Samsung RFG237AAWP/XAA held 37&#176;F one day and warmed up the next, because its fan motor ran only some of the time. We replaced the fan motor and a sensor."
+      "Cooling problems take patience. A Samsung RFG237AAWP/XAA held 37&#176;F one day and warmed up the next, because its fan motor ran only some of the time. We replaced the fan motor and a sensor.",
+      "An LG LF29S8330S leaked where the water filter connects in the door, and a new filter would not stay in. We replaced the filter housing, and the leak was gone. See the <a class=\"local-text-link\" href=\"https://alex-repair.com/repair-cases/fishers-lg-lf29s8330s-refrigerator-leaking-water-filter-housing.html\">LG refrigerator water filter leak repair</a>."
     ],
     "asideTitle": "Work on Fishers refrigerators",
     "asideItems": [
       "Water inlet valve",
+      "Water filter housing",
       "Ice maker assembly",
       "Fan motor",
       "Temperature sensor",
@@ -37,6 +40,10 @@
     "eyebrow": "Problems we diagnose",
     "intro": "Refrigerator problems reported in Fishers, and our first checks.",
     "items": [
+      [
+        "Water leaking at the filter",
+        "A filter that will not lock in or pops out can point to its housing. An LG in Fishers needed a new one."
+      ],
       [
         "No ice and no water",
         "Both usually share one water inlet valve. A Frigidaire here needed a new valve."
@@ -89,8 +96,18 @@
   "proof": {
     "eyebrow": "Original job photos",
     "heading": "Documented refrigerator repairs in Fishers",
-    "intro": "Three Fishers refrigerator visits with verified models and photos. They show those refrigerators; yours is diagnosed on its own.",
+    "intro": "Four Fishers refrigerator visits with verified models and photos. They show those refrigerators; yours is diagnosed on its own.",
     "stories": [
+      {
+        "slug": "fishers-lg-lf29s8330s-refrigerator-leaking-water-filter-housing",
+        "image": "images/repair-cases/lg-lf29s8330s-filter-housing-fishers/old-and-new-filter-housing.webp",
+        "width": 1600,
+        "height": 943,
+        "alt": "Old and new water filter housing for an LG refrigerator in Fishers",
+        "title": "LG LF29S8330S leaking at the water filter",
+        "text": "Water ran where the filter connects and a new filter came loose. The filter housing was replaced, and the leak was gone.",
+        "link": "See the Fishers repair"
+      },
       {
         "slug": "fishers-frigidaire-ffhs2311lbna-water-inlet-valve",
         "image": "images/repair-cases/frigidaire-ffhs2311lbna-fishers/service.webp",
@@ -125,6 +142,10 @@
   },
   "faq": {
     "items": [
+      [
+        "Why is my LG refrigerator leaking at the water filter in Fishers?",
+        "The filter may not be seated, an O-ring may be damaged, or the filter housing may be worn. On an LG LF29S8330S in Fishers a new filter would not stay in, and replacing the housing stopped the leak."
+      ],
       [
         "Why does my refrigerator have no ice and no water in Fishers?",
         "Both often depend on one water inlet valve. On a Frigidaire FFHS2311LBNA in Fishers that valve had failed; a new one restored ice and water."
