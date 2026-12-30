@@ -118,7 +118,7 @@ function updateBrandsDirectory() {
   for (const match of html.matchAll(/<article class="brand-directory-card" id="([^"]+)">[\s\S]*?<h3>([\s\S]*?)<\/h3>[\s\S]*?<div class="brand-city-links">[\s\S]*?<\/div>[\s\S]*?<\/article>/gi)) {
     const [card, slug, nameMarkup] = match;
     const replacement = indexedBrands.has(slug)
-      ? `<div class="brand-city-links"><a href="${BASE}brands/${slug}-appliance-repair.html">View documented ${nameMarkup} repairs</a></div>`
+      ? `<div class="brand-city-links"><a href="${BASE}brands/${slug}-appliance-repair.html">View ${nameMarkup.replace(/<[^>]+>/g, "").replace(/ Appliance Repair$/, "").trim()} repairs</a></div>`
       : '<div class="brand-city-links"><span>Model support confirmed during booking</span></div>';
     html = html.replace(card, card.replace(/<div class="brand-city-links">[\s\S]*?<\/div>/i, replacement));
   }
