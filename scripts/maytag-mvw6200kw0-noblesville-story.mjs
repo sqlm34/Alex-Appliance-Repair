@@ -94,7 +94,7 @@ export function maytagMidCycleArticle(story,image,escapeHtml) {
  </section>
  <section class="repair-story-section">
  <h2>Book Maytag Washer Repair in Noblesville</h2>
- <p>Alex Appliance Repair provides <a href="/noblesville/washer-repair-services.html">washer repair in Noblesville, Indiana</a>, including diagnosis of <a href="/noblesville/maytag-appliance-repair.html">Maytag appliances</a>. Describe the cycle interruption and share the model when you schedule a visit.</p>
+ <p>Alex Appliance Repair provides <a href="/noblesville/washer-repair-services.html">washer repair in Noblesville, Indiana</a>, including diagnosis of <a href="/brands/maytag-appliance-repair.html">Maytag appliances</a>. Describe the cycle interruption and share the model when you schedule a visit.</p>
  <p><a href="tel:+14632488429">Call (463) 248-8429</a> or book online.</p>
  <a class="local-button" href="https://aleksappliancerepair.com/booking">Book washer repair in Noblesville</a>
  </section>

@@ -10,7 +10,7 @@ const errors = [];
 const titles = new Map();
 const canonicals = new Map();
 const retired = [
-  /\/brands\/(amana|bertazzoni|dacor|fisher-paykel|gaggenau|haier|hisense|jenn-air|kenmore|liebherr|maytag|midea|miele|sharp|smeg|speed-queen|sub-zero|thermador|viking|whirlpool|wolf)-appliance-repair\.html$/,
+  /\/brands\/(amana|bertazzoni|dacor|fisher-paykel|gaggenau|haier|hisense|jenn-air|kenmore|liebherr|midea|miele|sharp|smeg|speed-queen|sub-zero|thermador|viking|whirlpool|wolf)-appliance-repair\.html$/,
   /\/carmel\/cooktop-repair-services\.html$/,
   /\/mccordsville\/(cooktop|dishwasher|freezer)-repair-services\.html$/,
   /\/westfield\/(cooktop|freezer|refrigerator|washer)-repair-services\.html$/,
@@ -79,7 +79,7 @@ for (const url of urls) if (retired.some((pattern) => pattern.test(new URL(url).
 
 const brandsHtml = fs.readFileSync(path.join(ROOT, "brands.html"), "utf8");
 const detailedBrandLinks = [...brandsHtml.matchAll(/href=["']https:\/\/alex-repair\.com\/brands\/([^"']+)-appliance-repair\.html["']/g)].map((match) => match[1]);
-const expectedBrands = ["bosch", "electrolux", "frigidaire", "ge", "kitchenaid", "lg", "samsung"];
+const expectedBrands = ["bosch", "electrolux", "frigidaire", "ge", "kitchenaid", "lg", "maytag", "samsung"];
 if (JSON.stringify([...new Set(detailedBrandLinks)].sort()) !== JSON.stringify(expectedBrands)) errors.push(`Unexpected detailed brand links: ${[...new Set(detailedBrandLinks)].sort().join(", ")}`);
 
 const proofPages = [

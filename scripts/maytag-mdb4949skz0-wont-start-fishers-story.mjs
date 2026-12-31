@@ -118,7 +118,7 @@ export function maytagWontStartArticle(story,image,escapeHtml) {
  </section>
  <section class="repair-story-section">
  <h2>Book Maytag Dishwasher Repair in Fishers</h2>
- <p>Alex Appliance Repair provides <a href="/fishers/dishwasher-repair-services.html">dishwasher repair in Fishers, Indiana</a>, and service for other <a href="/fishers/maytag-appliance-repair.html">Maytag appliances in Fishers</a>. When you schedule a visit, share the model from the label, the error on the display and what the dishwasher does when you press Start.</p>
+ <p>Alex Appliance Repair provides <a href="/fishers/dishwasher-repair-services.html">dishwasher repair in Fishers, Indiana</a>, and service for other <a href="/brands/maytag-appliance-repair.html">Maytag appliances in Fishers</a>. When you schedule a visit, share the model from the label, the error on the display and what the dishwasher does when you press Start.</p>
  <p><a href="tel:+14632488429">Call (463) 248-8429</a> or book online.</p>
  <a class="local-button" href="https://aleksappliancerepair.com/booking">Book dishwasher repair in Fishers</a>
  </section>

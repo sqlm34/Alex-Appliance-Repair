@@ -3895,7 +3895,8 @@ overflow:hidden;}
 	/* Partners 1120 END */
 }
 
-@media screen and (max-width: 992px){
+/* The slide-out menu covers every width below the 1200px desktop header. */
+@media screen and (max-width: 1199px){
 	/* HEADER 992 START */
 	.header-row{
 		background: var(--color-grd);
@@ -4139,6 +4140,16 @@ overflow:hidden;}
 		font-size: 20px;
 	}
 	/* HEADER 992 END */
+}
+
+/* Keep the 8:15 logo proportions on tablets. */
+@media screen and (min-width: 576px) and (max-width: 1199px){
+	.header-logo img{
+		width: 54px;
+	}
+}
+
+@media screen and (max-width: 992px){
 
 	/* Banner 992 START */
 	.banner-wrap{

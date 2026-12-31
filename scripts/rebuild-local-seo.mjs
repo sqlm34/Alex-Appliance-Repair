@@ -469,7 +469,7 @@ function write(relativePath, content) {
     )
     .replace(
       /css\/style\.css\?v=[^"']+/g,
-      "css/style.css?v=20260728-location-navigation"
+      "css/style.css?v=20261231-tablet-menu"
     );
   fs.writeFileSync(destination, improvePage(relativePath, normalized), "utf8");
 }
