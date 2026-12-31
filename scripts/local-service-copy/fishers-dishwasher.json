@@ -2,9 +2,10 @@
   "page": "fishers/dishwasher-repair-services.html",
   "cityLabel": "Fishers, Indiana",
   "modelNumbers": [
-    "GDT645SYN8FS"
+    "GDT645SYN8FS",
+    "MDB4949SKZ0"
   ],
-  "lead": "Fishers dishwasher repair for water under the dishwasher, dirty dishes, standing water and noise. Our Fishers dishwasher story covers a GE GDT645SYN8FS leak caused by a damaged circulation pump seal.",
+  "lead": "Fishers dishwasher repair for a dishwasher that won’t start, keeps draining, leaks, leaves standing water or dirty dishes. Our Fishers stories cover a Maytag MDB4949SKZ0 that would not start and a GE GDT645SYN8FS leak.",
   "approach": {
     "eyebrow": "Model-specific diagnosis",
     "heading": "A leak under a GE dishwasher in Fishers",
@@ -53,8 +54,8 @@
         "A failing pump or debris near the impeller is a common source of noise."
       ],
       [
-        "Error lights flashing",
-        "Codes help us choose what to test; they do not name a part by themselves."
+        "Won’t start or keeps draining",
+        "The float switch, control board, door latch and pumps are tested. A Maytag here needed a float switch, a board and a pump. Error codes help, but do not name a part by themselves."
       ],
       [
         "Will not dry",
@@ -101,9 +102,19 @@
   },
   "proof": {
     "eyebrow": "Original job photos",
-    "heading": "Documented dishwasher repair in Fishers",
-    "intro": "A real Fishers dishwasher visit with the verified model and photos. Your dishwasher gets its own diagnosis.",
+    "heading": "Documented dishwasher repairs in Fishers",
+    "intro": "Real Fishers dishwasher visits with the verified model and photos. Your dishwasher gets its own diagnosis.",
     "stories": [
+      {
+        "slug": "fishers-maytag-mdb4949skz0-dishwasher-wont-start-keeps-draining",
+        "image": "images/repair-cases/maytag-mdb4949skz0-fishers/maytag-dishwasher-new-pump.webp",
+        "width": 1398,
+        "height": 1600,
+        "alt": "Maytag dishwasher on its side in Fishers with the new circulation pump beside it",
+        "title": "Maytag MDB4949SKZ0 won’t start and keeps draining",
+        "text": "The float switch, the control board and a jammed circulation pump were replaced. All cycles were checked and work well.",
+        "link": "See the Maytag repair"
+      },
       {
         "slug": "ge-dishwasher-leak-repair-fishers-indiana",
         "image": "images/repair-cases/ge-dishwasher-leak-fishers/ge-dishwasher-underneath-repair.webp",
@@ -121,6 +132,10 @@
       [
         "Why is water under my dishwasher in Fishers?",
         "On a GE GDT645SYN8FS in Fishers, a worn circulation pump seal let water out under the tub. Door gaskets and hoses can cause the same symptom, so we find the source first."
+      ],
+      [
+        "Why won’t my dishwasher start and why does it keep draining?",
+        "On a Maytag MDB4949SKZ0 in Fishers, the float switch and the control board had failed and the circulation pump was jammed. A real leak into the drip tray can cause the same symptom, so we test first."
       ],
       [
         "How long does a pump seal repair take?",
