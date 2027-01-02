@@ -1,3 +1,4 @@
+import { lgDlg7051vBurntLintStory, lgDlg7051vBurntLintArticle } from './lg-dlg7051v-burnt-lint-story.mjs';
 import { samsungNoHeatFuseStory, samsungNoHeatFuseArticle } from './samsung-dv42h5200ef-no-heat-carmel-story.mjs';
 import { maytagWontStartStory, maytagWontStartArticle } from './maytag-mdb4949skz0-wont-start-fishers-story.mjs';
 import { whirlpoolShiftActuatorStory, whirlpoolShiftActuatorArticle } from './whirlpool-shift-actuator-fishers-story.mjs';
@@ -76,7 +77,7 @@ const BASE='https://alex-repair.com/';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const url=c=>BASE+'repair-cases/'+c.slug+'.html';
 const cityName=c=>c.city==='mccordsville'?'McCordsville':c.city.charAt(0).toUpperCase()+c.city.slice(1);
-const city=c=>c.city==='service-area'?'Central Indiana service area':cityName(c)+', Indiana';
+const city=c=>c.areaLabel?c.areaLabel:c.city==='service-area'?'Central Indiana service area':cityName(c)+', Indiana';
 const title=c=>c.headline||c.title+(c.city==='service-area'?'':' in '+cityName(c));
 const cardTitle=c=>c.cardTitle||title(c);
 const image=(p,lazy=true)=>`<img src="/${esc(p.src)}" width="${p.width}" height="${p.height}" alt="${esc(p.caption)}" ${lazy?'loading="lazy"':'fetchpriority="high"'} decoding="async">`;
@@ -103,7 +104,7 @@ function faqPage(pageUrl,articleHtml){
 }
 export function buildRepairCases(onlySlug){
  const storedCases=JSON.parse(fs.readFileSync(path.join(ROOT,'scripts/repair-cases.json'),'utf8'));
- const cases=[samsungNoHeatFuseStory,whirlpoolShiftActuatorStory,maytagWontStartStory,electroluxBlowerWheelStory,lgFilterHousingStory,geSprayArmStory,whirlpoolFreezerDefrostStory,lgDlg2241wIgniterStory,lgLre3194stWiringStory,lgWt8400cbDrainStory,lgDle4970wRollersStory,maytagMidCycleStory,samsungCarmelHeatPulleyStory,lgMcFanStory,electroluxE64Story,maytagLaundryFishersStory,estateDoorStory,samsungMcDrainStory,whirlpoolNoblesvilleStory,kitchenAidFloatStory,kitchenAidCarmelOvenStory,whirlpoolFishersIceStory,lg3400Story,boschPumpStory,samsungFishersBeltStory,lgDrumStory,lgMaintenanceStory,geProfileStory,ovenStory,geIceStory,cafeNoiseStory,whirlpoolMcStory,samsungMcStory,lgGasketStory,kitchenAidWashStory,lgActuatorStory,geSuspensionStory,maytagCarmelStory,maytagNoblesvilleStory,lgBeltStory,samsungCarmelStory,geBoardStory,maytagHeatStory,whirlpoolNoStartStory,lgIceStory,kenmoreGasketStory,samsungHeatStory,fishersWasherStory,fishersDryerStory,noblesvilleWasherStory,lgDrainStory,maytagDryerStory,whirlpoolDryerStory,lgNoiseStory,whirlpoolWaterStory,lgFanStory,lgSwitchStory,carmelFridgeStory,geDryerStory,drawerStory,fridgeStory,samsungStory,washerStory,lgRangeStory,...storedCases];
+ const cases=[lgDlg7051vBurntLintStory,samsungNoHeatFuseStory,whirlpoolShiftActuatorStory,maytagWontStartStory,electroluxBlowerWheelStory,lgFilterHousingStory,geSprayArmStory,whirlpoolFreezerDefrostStory,lgDlg2241wIgniterStory,lgLre3194stWiringStory,lgWt8400cbDrainStory,lgDle4970wRollersStory,maytagMidCycleStory,samsungCarmelHeatPulleyStory,lgMcFanStory,electroluxE64Story,maytagLaundryFishersStory,estateDoorStory,samsungMcDrainStory,whirlpoolNoblesvilleStory,kitchenAidFloatStory,kitchenAidCarmelOvenStory,whirlpoolFishersIceStory,lg3400Story,boschPumpStory,samsungFishersBeltStory,lgDrumStory,lgMaintenanceStory,geProfileStory,ovenStory,geIceStory,cafeNoiseStory,whirlpoolMcStory,samsungMcStory,lgGasketStory,kitchenAidWashStory,lgActuatorStory,geSuspensionStory,maytagCarmelStory,maytagNoblesvilleStory,lgBeltStory,samsungCarmelStory,geBoardStory,maytagHeatStory,whirlpoolNoStartStory,lgIceStory,kenmoreGasketStory,samsungHeatStory,fishersWasherStory,fishersDryerStory,noblesvilleWasherStory,lgDrainStory,maytagDryerStory,whirlpoolDryerStory,lgNoiseStory,whirlpoolWaterStory,lgFanStory,lgSwitchStory,carmelFridgeStory,geDryerStory,drawerStory,fridgeStory,samsungStory,washerStory,lgRangeStory,...storedCases];
  if(onlySlug&&!cases.some(c=>c.slug===onlySlug))throw Error('Unknown repair case: '+onlySlug);
  cases.sort((a,b)=>b.published.localeCompare(a.published));
  const editorialStories=new Map([[washerStory.slug,washerArticle],[fishersSlug,fishersArticle],[lgDryerSlug,lgDryerArticle],[lgRangeStory.slug,lgRangeArticle],[cafeSlug,cafeArticle]]);
@@ -153,6 +154,7 @@ export function buildRepairCases(onlySlug){
  editorialStories.set(lgDlg2241wIgniterStory.slug,lgDlg2241wIgniterArticle);
  editorialStories.set(whirlpoolShiftActuatorStory.slug,whirlpoolShiftActuatorArticle);
  editorialStories.set(electroluxBlowerWheelStory.slug,electroluxBlowerWheelArticle);
+ editorialStories.set(lgDlg7051vBurntLintStory.slug,lgDlg7051vBurntLintArticle);
  editorialStories.set(maytagWontStartStory.slug,maytagWontStartArticle);
  editorialStories.set(samsungNoHeatFuseStory.slug,samsungNoHeatFuseArticle);
  editorialStories.set(lgFilterHousingStory.slug,lgFilterHousingArticle);
@@ -215,7 +217,7 @@ export function buildRepairCases(onlySlug){
   if(editorialStories.has(c.slug)) {
    if(c.slug===boschPumpStory.slug||c.slug===geProfileStory.slug||c.slug===kenmoreGasketStory.slug||c.slug===whirlpoolWaterStory.slug||c.slug===whirlpoolDryerStory.slug) content=content.replace('<a href="/locations.html">View service coverage</a>','<a href="/westfield.html">View Westfield service coverage</a>');
    if(c.slug===maytagMidCycleStory.slug||c.slug===whirlpoolNoblesvilleStory.slug||c.slug===kitchenAidWashStory.slug||c.slug===maytagNoblesvilleStory.slug||c.slug===noblesvilleWasherStory.slug||c.slug===lgFanStory.slug||c.slug===lgNoiseStory.slug) content=content.replace('<a href="/locations.html">View service coverage</a>','<a href="/noblesville.html">View Noblesville service coverage</a>');
-   if(c.slug===lgDlg2241wIgniterStory.slug||c.slug===lgDle4970wRollersStory.slug||c.slug===samsungCarmelHeatPulleyStory.slug||c.slug===lgMcFanStory.slug||c.slug===estateDoorStory.slug||c.slug===samsungMcDrainStory.slug||c.slug===kitchenAidFloatStory.slug||c.slug===geIceStory.slug||c.slug===whirlpoolMcStory.slug||c.slug===samsungMcStory.slug||c.slug===lgBeltStory.slug||c.slug===lgIceStory.slug||c.slug===maytagDryerStory.slug||c.slug===samsungStory.slug||c.slug===lgSwitchStory.slug) content=content.replace('<a href="/locations.html">View service coverage</a>','<a href="/mccordsville.html">View McCordsville service coverage</a>');
+   if(c.slug===lgDlg7051vBurntLintStory.slug||c.slug===lgDlg2241wIgniterStory.slug||c.slug===lgDle4970wRollersStory.slug||c.slug===samsungCarmelHeatPulleyStory.slug||c.slug===lgMcFanStory.slug||c.slug===estateDoorStory.slug||c.slug===samsungMcDrainStory.slug||c.slug===kitchenAidFloatStory.slug||c.slug===geIceStory.slug||c.slug===whirlpoolMcStory.slug||c.slug===samsungMcStory.slug||c.slug===lgBeltStory.slug||c.slug===lgIceStory.slug||c.slug===maytagDryerStory.slug||c.slug===samsungStory.slug||c.slug===lgSwitchStory.slug) content=content.replace('<a href="/locations.html">View service coverage</a>','<a href="/mccordsville.html">View McCordsville service coverage</a>');
    if(c.slug===electroluxE64Story.slug) content=content.replace('<a href="/locations.html">View service coverage</a>','<a href="/carmel.html">View Carmel service coverage</a>');
    if(c.slug!==geDryerStory.slug) content=content.replace('<a href="/locations.html">View service coverage</a>', '<a href="/fishers.html">View Fishers service coverage</a>');
    const diagrams=overviewImages(c);

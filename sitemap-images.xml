@@ -45,12 +45,12 @@
   <url>
     <loc>https://alex-repair.com/blog.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/burnt-lint-gas-burner.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/samsung-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mdb4949skz0-fishers/maytag-dishwasher-new-pump.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lf29s8330s-filter-housing-fishers/old-and-new-filter-housing.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -285,6 +285,7 @@
   <url>
     <loc>https://alex-repair.com/fishers/washer-repair-services.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt8400cb-drain-pump-fishers/drain-pump-in-base.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wtw5057-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-suspension-fishers/washer.webp</image:loc></image:image>
@@ -680,6 +681,7 @@
     <image:image><image:loc>https://alex-repair.com/images/service-maintenance-worker-repairing.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/brands/lg.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lf29s8330s-filter-housing-fishers/old-and-new-filter-housing.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/burnt-lint-gas-burner.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle3400w-dryer-thermostat-fishers/lg-dle3400w-stacked-after-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lde4413st-terminal-block-carmel/lg-lde4413st-electric-range.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-washer-suspension-01.webp</image:loc></image:image>
@@ -694,6 +696,7 @@
   <url>
     <loc>https://alex-repair.com/recent-work.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/burnt-lint-gas-burner.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/samsung-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mdb4949skz0-fishers/maytag-dishwasher-new-pump.webp</image:loc></image:image>
@@ -2150,5 +2153,22 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve50-carmel/dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve45t3200w-carmel/dryer-open.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/lg-dlg7051v-gas-dryer-burning-smell-repair-mccordsville.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/thermostats-thermistor-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/model-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/lg-gas-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/dryer-opened-lint.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/burnt-lint-gas-burner.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/scorched-lint-close-up.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/lint-on-gas-valve.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/blower-cover-lint.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/heat-marks-drum-inlet.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/new-thermostats-thermistor.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg7051v-burnt-lint/dryer-cleaned-inside.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dryer-mccordsville/dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dle4970w-drum-rollers-mccordsville/worn-rear-roller.webp</image:loc></image:image>
   </url>
 </urlset>
