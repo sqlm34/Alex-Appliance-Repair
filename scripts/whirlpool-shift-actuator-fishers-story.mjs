@@ -6,12 +6,14 @@ const photo = (name,width,height,caption) => ({src:base+name+'.webp',width,heigh
 export const whirlpoolShiftActuatorStory = {
  slug:'whirlpool-washer-grinding-noise-shift-actuator-repair-fishers-indiana',
  title:'Whirlpool Washer Shift Actuator Replacement',
- headline:'Whirlpool Washer Grinding Noise in Fishers, Indiana: Shift Actuator Replaced',
- cardTitle:'Whirlpool Washer Making a Grinding Noise in Fishers',
+ headline:'Whirlpool Washer Grinding Noise Near Fishers, Indiana: Shift Actuator Replaced',
+ cardTitle:'Whirlpool Washer Making a Grinding Noise Near Fishers',
  seoTitle:'Whirlpool Washer Grinding Noise | Washer Repair Fishers, IN',
- description:'Whirlpool washer making a grinding noise? See how we found a broken shift actuator in a Fishers, IN home, replaced it and tested the washer on spin and wash.',
- summary:'A Fishers homeowner called because their Whirlpool top-load washer made a grinding noise when it was turned on. Alex Appliance Repair found that the shift actuator, the small motor that moves the clutch, had failed, so the clutch did not release far enough and its teeth were grinding. We replaced the actuator, put the washer back together, and tested it on spin and on a regular wash cycle. The noise is gone.',
+ description:'Whirlpool washer making a grinding noise? See how we found a broken shift actuator in a home near Fishers, IN, replaced it and tested the washer on spin and wash.',
+ summary:'A homeowner near Fishers, Indiana, called because their Whirlpool top-load washer made a grinding noise when it was turned on. Alex Appliance Repair found that the shift actuator, the small motor that moves the clutch, had failed, so the clutch did not release far enough and its teeth were grinding. We replaced the actuator, put the washer back together, and tested it on spin and on a regular wash cycle. The noise is gone.',
  city:'fishers',
+ // The job was next to Fishers, so the copy says "near Fishers", never "in Fishers".
+ areaLabel:'Near Fishers, Indiana',
  appliance:'washer',
  published:'2027-01-02',
  modified:'2027-01-02',
@@ -19,7 +21,7 @@ export const whirlpoolShiftActuatorStory = {
  relatedSlugs:['fishers-whirlpool-wtw5057lw0-washer-not-spinning-capacitor-replacement','noblesville-maytag-mvw6200kw0-washer-stops-mid-cycle','carmel-lg-wt7400cv-washer-spins-but-wont-agitate'],
  editorialStylesheet:'lg-fan-noblesville',
  overviewEntries:[
-  {label:'Location',value:'Fishers, Indiana'},
+  {label:'Location',value:'Near Fishers, Indiana'},
   {label:'Appliance',value:'Whirlpool high-efficiency top-load washer'},
   {label:'Closest model match',value:'WTW4816FW, by its control panel'},
   {label:'Reported symptom',value:'Grinding noise when the washer is turned on'},
@@ -31,12 +33,12 @@ export const whirlpoolShiftActuatorStory = {
  overviewZoomLabel:'Enlarge Whirlpool washer shift actuator parts diagram',
  overviewImage:photo('shift-actuator-diagram',2420,2210,'Whirlpool WTW4816FW gearcase, motor and pump diagram with the shift actuator circled and a photo of the actuator from this repair'),
  photos:[
-  photo('whirlpool-washer',1447,1600,'Whirlpool top-load washer with a grinding noise at the Fishers service visit'),
+  photo('whirlpool-washer',1447,1600,'Whirlpool top-load washer with a grinding noise at a service visit near Fishers, Indiana'),
   photo('control-panel',1600,547,'Whirlpool washer control panel with Soil Level, Wash Temp, Rinse Options and Water Level knobs'),
   photo('shift-actuator',1600,1159,'Shift actuator from this Whirlpool washer repair, in its box'),
   photo('actuator-motor-and-lever',800,1100,'The round motor of the shift actuator and the green lever that it moves'),
   photo('actuator-switch-and-spring',800,1100,'The other end of the shift actuator, with its switch block, wiring and spring'),
-  photo('rinse-and-locked-lights',680,500,'Whirlpool washer running at the Fishers visit, with the Rinse and Locked lights on')
+  photo('rinse-and-locked-lights',680,500,'Whirlpool washer running at the visit near Fishers, Indiana, with the Rinse and Locked lights on')
  ]
 };
 
@@ -54,7 +56,7 @@ export function whirlpoolShiftActuatorArticle(story,image,escapeHtml) {
 
  return `<article class="case-body editorial-story">
  ${row(0,'The Call: A Whirlpool Washer With a Grinding Noise',[
-  'A homeowner in <strong>Fishers, Indiana</strong>, told us that their Whirlpool washer made a <strong>grinding noise</strong> when it was turned on. It sounded like gears that do not mesh the way they should.',
+  'A homeowner near <strong>Fishers, Indiana</strong>, told us that their Whirlpool washer made a <strong>grinding noise</strong> when it was turned on. It sounded like gears that do not mesh the way they should.',
   'A noise like that can come from several places under the tub: the clutch, the gearcase, the belt or the motor. So we checked where it came from before we chose any part.'
  ])}
  ${row(1,'Which Whirlpool Washer Is This?',[
@@ -101,7 +103,7 @@ export function whirlpoolShiftActuatorArticle(story,image,escapeHtml) {
  <section class="repair-story-section">
  <h2>Questions About a Whirlpool Washer Grinding Noise</h2>
  <h3>Why is my Whirlpool washer making a grinding noise?</h3>
- <p>Common causes on a top loader are a failed shift actuator, worn clutch teeth, a worn gearcase, a loose pulley or something small stuck in the drain pump. On this washer in Fishers, the shift actuator had failed and the clutch did not release far enough.</p>
+ <p>Common causes on a top loader are a failed shift actuator, worn clutch teeth, a worn gearcase, a loose pulley or something small stuck in the drain pump. On this washer near Fishers, the shift actuator had failed and the clutch did not release far enough.</p>
  <h3>What is a shift actuator on a washing machine?</h3>
  <p>It is a small motor with a lever that moves the clutch between wash and spin. It sits under the tub, next to the clutch and the drive pulley. Some people call it the clutch motor.</p>
  <h3>What are the signs of a bad washer shift actuator?</h3>

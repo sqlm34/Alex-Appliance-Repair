@@ -270,8 +270,9 @@ def check_copy(name, c):
     city = name.split("-")[0]
     for story in c.get("proof", {}).get("stories", []):
         if story.get("cityLabel"):
-            # A story from another city must say so on its card.
-            if city in story["slug"] or c["cityLabel"] == story["cityLabel"]:
+            # A story from another city, or from just outside this one, must say so on its card.
+            near = story["cityLabel"] == f"Near {c['cityLabel']}"
+            if (city in story["slug"] and not near) or c["cityLabel"] == story["cityLabel"]:
                 problems.append(f"{name}: story {story['slug']} has a needless cityLabel")
         elif not story["slug"].startswith(city) and city not in story["slug"]:
             problems.append(f"{name}: story {story['slug']} is not from {city}")
