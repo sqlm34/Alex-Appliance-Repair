@@ -45,12 +45,12 @@
   <url>
     <loc>https://alex-repair.com/blog.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mdb4949skz0-fishers/maytag-dishwasher-new-pump.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lf29s8330s-filter-housing-fishers/old-and-new-filter-housing.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lre3194st-oven-wiring-fishers/burnt-wire-orange.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -692,6 +692,7 @@
   <url>
     <loc>https://alex-repair.com/recent-work.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mdb4949skz0-fishers/maytag-dishwasher-new-pump.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lf29s8330s-filter-housing-fishers/old-and-new-filter-housing.webp</image:loc></image:image>
@@ -2112,5 +2113,18 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-med5430-noblesville/dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-no-heat-fishers/stacked-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-dryer-mccordsville/maytag-tested.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/whirlpool-washer-grinding-noise-shift-actuator-repair-fishers-indiana.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/shift-actuator-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/control-panel.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/shift-actuator.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/actuator-motor-and-lever.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/actuator-switch-and-spring.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/rinse-and-locked-lights.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wtw5057-fishers/whirlpool-washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt7400cv-actuator-carmel/washer.webp</image:loc></image:image>
   </url>
 </urlset>

@@ -16,7 +16,8 @@
     "paragraphs": [
       "Some Fishers washer problems turn out to be small. An LG WT8400CB only three months old would not drain; inside the pump we found a piece of a utility knife blade jammed in the impeller. Removing it fixed the washer, and no part had to be replaced.",
       "Others need a part, but the right one. A Whirlpool WTW5057LW0 would neither spin nor agitate because its motor capacitor had lost capacitance. We replaced it and confirmed the repair with a Rinse and Spin and a full Wash Cycle.",
-      "Banging during spin was the complaint on two top loaders here, a GE WCSR4170G6WW and a Samsung WA45H7000AW/A2. On both, the tub was hitting the cabinet and the suspension rods were worn, so the rods were replaced."
+      "Banging during spin was the complaint on two top loaders here, a GE WCSR4170G6WW and a Samsung WA45H7000AW/A2. On both, the tub was hitting the cabinet and the suspension rods were worn, so the rods were replaced.",
+      "A grinding noise is a different story. On a recent Whirlpool top loader the small motor that shifts the clutch had failed, and the clutch teeth were grinding. A new shift actuator stopped the noise. Read how we repaired a <a href=\"https://alex-repair.com/repair-cases/whirlpool-washer-grinding-noise-shift-actuator-repair-fishers-indiana.html\">Whirlpool washer with a grinding noise</a>."
     ],
     "asideTitle": "Found in Fishers washers",
     "asideItems": [
@@ -184,6 +185,10 @@
       [
         "My washer will not spin or agitate. Is the motor gone?",
         "Not always. On a Whirlpool WTW5057LW0 in Fishers the motor capacitor had lost capacitance; a new capacitor got both spin and agitation working."
+      ],
+      [
+        "Why is my top-load washer making a grinding noise?",
+        "The clutch under the tub may not be releasing fully. On a recent Whirlpool top loader the shift actuator, the small motor that moves the clutch, had failed. A loose pulley, a worn gearcase or something stuck in the pump can sound similar, so we find the source first."
       ],
       [
         "Why does fabric softener stay in the dispenser?",
