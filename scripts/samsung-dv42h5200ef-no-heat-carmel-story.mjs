@@ -8,8 +8,8 @@ export const samsungNoHeatFuseStory = {
  headline:'Samsung Dryer Runs But No Heat in Carmel, Indiana: Broken Element and Thermal Fuse Replaced',
  cardTitle:'Samsung Dryer Runs But No Heat in Carmel: Element, Thermal Fuse and Idler Pulley',
  seoTitle:'Samsung Dryer Runs But No Heat | DV42H5200EF, Carmel IN',
- description:'Samsung dryer turns on but won’t heat or dry clothes? See a DV42H5200EF/A3 repair in Carmel, IN: broken heating element, thermal fuse and idler pulley.',
- summary:'A Samsung electric dryer in Carmel turned on and ran, but it did not heat and the clothes stayed wet. Alex Appliance Repair opened the dryer, found a broken heating element and replaced it together with the thermal fuse and the idler pulley. The inside of the dryer, full of lint and small debris, was cleaned before it went back together.',
+ description:'Samsung dryer turns on but won’t heat or dry clothes? This DV42H5200EF/A3 in Carmel, IN heats again with a new element, thermal fuse and idler pulley.',
+ summary:'A Samsung electric dryer in Carmel turned on and ran, but it did not heat and the clothes stayed wet. Alex Appliance Repair opened the dryer, found a broken heating element and replaced it together with the thermal fuse and the idler pulley. The inside of the dryer, full of lint and small debris, was cleaned before it went back together. After the repair the dryer heats again.',
  city:'carmel',
  appliance:'dryer',
  published:'2027-01-02',
@@ -24,7 +24,8 @@ export const samsungNoHeatFuseStory = {
   {label:'Reported symptom',value:'Dryer turns on but does not heat or dry clothes'},
   {label:'Finding',value:'Heating element coil broken, scorched lint in the heater housing'},
   {label:'Parts replaced',value:'Heating element, thermal fuse and idler pulley'},
-  {label:'Cleaning',value:'Lint and debris removed from inside the dryer'}
+  {label:'Cleaning',value:'Lint and debris removed from inside the dryer'},
+  {label:'Result',value:'The dryer heats again'}
  ],
  overviewImages:[
   photo('heater-diagram',2150,2002,'Samsung DV42H5200EF/A3 heater parts diagram with the heating element and the thermal fuse circled and photos from this repair'),
@@ -107,7 +108,7 @@ export function samsungNoHeatFuseArticle(story,image,escapeHtml) {
  <section class="repair-story-section"><h2>Putting the Samsung Dryer Back Together</h2>
  <p>With the new parts in and the inside clean, the drum went back onto its rollers and the belt was fitted around it. The front support, the front panel and the top close the cabinet.</p>
  ${pair(11,12)}
- <p>The repair came to three parts and a full internal cleaning: a new heating element, a new thermal fuse and a new idler pulley.</p></section>
+ <p>The repair came to three parts and a full internal cleaning: a new heating element, a new thermal fuse and a new idler pulley. After the repair the dryer <strong>heats again</strong>.</p></section>
  <section class="repair-story-section">
  <h2>Samsung Dryer Runs but No Heat: What You Can Check First</h2>
  <p>These checks are safe to do yourself and need no tools:</p>
@@ -123,7 +124,7 @@ export function samsungNoHeatFuseArticle(story,image,escapeHtml) {
  <section class="repair-story-section">
  <h2>Questions About a Samsung Dryer That Runs but Does Not Heat</h2>
  <h3>Why does my Samsung dryer turn on but not heat?</h3>
- <p>Common causes are a broken heating element, an open thermal fuse, a failed thermostat, a lost power leg at the breaker or blocked airflow. On this DV42H5200EF/A3 in Carmel the heating element coil was broken.</p>
+ <p>Common causes are a broken heating element, an open thermal fuse, a failed thermostat, a lost power leg at the breaker or blocked airflow. On this DV42H5200EF/A3 in Carmel the heating element coil was broken. With the element and the thermal fuse replaced, it heats again.</p>
  <h3>Where is the thermal fuse on a Samsung DV42H5200EF dryer?</h3>
  <p>It is on the side of the metal heater housing inside the cabinet, farther along than the high-limit thermostat. The front of the dryer has to come off to reach it.</p>
  <h3>Will a Samsung dryer still run with a blown thermal fuse?</h3>
