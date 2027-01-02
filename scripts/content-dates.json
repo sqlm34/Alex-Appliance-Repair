@@ -4,7 +4,7 @@
   "about.html": "2026-12-06",
   "carmel/cooktop-repair-services.html": "2026-12-06",
   "carmel/dishwasher-repair-services.html": "2026-12-24",
-  "carmel/dryer-repair-services.html": "2026-12-20",
+  "carmel/dryer-repair-services.html": "2027-01-02",
   "carmel/freezer-repair-services.html": "2026-12-23",
   "carmel/microwave-repair-services.html": "2026-12-20",
   "carmel/refrigerator-repair-services.html": "2026-12-20",
@@ -81,7 +81,7 @@
   "brands/maytag-appliance-repair.html": "2026-12-31",
   "brands/midea-appliance-repair.html": "2026-12-06",
   "brands/miele-appliance-repair.html": "2026-12-06",
-  "brands/samsung-appliance-repair.html": "2026-12-06",
+  "brands/samsung-appliance-repair.html": "2027-01-02",
   "brands/sharp-appliance-repair.html": "2026-12-06",
   "recent-work.html": "2027-01-02",
   "brands/smeg-appliance-repair.html": "2026-12-06",
@@ -471,5 +471,6 @@
   "repair-cases/fishers-lg-lf29s8330s-refrigerator-leaking-water-filter-housing.html": "2026-12-30",
   "repair-cases/fishers-electrolux-efme627utt1-dryer-not-heating-broken-blower-wheel.html": "2026-12-30",
   "repair-cases/fishers-maytag-mdb4949skz0-dishwasher-wont-start-keeps-draining.html": "2026-12-31",
-  "repair-cases/whirlpool-washer-grinding-noise-shift-actuator-repair-fishers-indiana.html": "2027-01-02"
+  "repair-cases/whirlpool-washer-grinding-noise-shift-actuator-repair-fishers-indiana.html": "2027-01-02",
+  "repair-cases/carmel-samsung-dv42h5200ef-dryer-runs-but-no-heat-thermal-fuse.html": "2027-01-02"
 }

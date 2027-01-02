@@ -45,12 +45,12 @@
   <url>
     <loc>https://alex-repair.com/blog.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/repair-room.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/samsung-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mdb4949skz0-fishers/maytag-dishwasher-new-pump.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-lf29s8330s-filter-housing-fishers/old-and-new-filter-housing.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/ge-pdt715syn2fs-spray-arm-carmel/lower-spray-arm-burned.webp</image:loc></image:image>
-    <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-dlg2241w-igniter-mccordsville/new-igniter.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/overworking-refrigerator.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/washer-repair.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/dryer-repair-carmel.webp</image:loc></image:image>
@@ -158,6 +158,7 @@
     <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-lint-cleaning-airflow-path.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-gas-valve-coils-closeup.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/carmel-dryer-blower-housing-lint-cleanup.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/new-heating-element.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-e64-carmel/dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve45t3200w-carmel/dryer-open.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve50-carmel/dryer.webp</image:loc></image:image>
@@ -687,11 +688,13 @@
     <loc>https://alex-repair.com/brands/samsung-appliance-repair.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/service-maintenance-worker-repairing.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/brands/samsung.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/new-heating-element.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/samsung-washer-valve-01.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://alex-repair.com/recent-work.html</loc>
     <image:image><image:loc>https://alex-repair.com/images/home-repairs/lg-dryer-rollers-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/samsung-dryer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-shift-actuator-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mdb4949skz0-fishers/maytag-dishwasher-new-pump.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp</image:loc></image:image>
@@ -2126,5 +2129,26 @@
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/whirlpool-wtw5057-fishers/whirlpool-washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/maytag-mvw6200kw0-noblesville/washer.webp</image:loc></image:image>
     <image:image><image:loc>https://alex-repair.com/images/repair-cases/lg-wt7400cv-actuator-carmel/washer.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://alex-repair.com/repair-cases/carmel-samsung-dv42h5200ef-dryer-runs-but-no-heat-thermal-fuse.html</loc>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/heater-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/idler-pulley-diagram.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/model-label.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/samsung-dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/old-heating-element.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/broken-heating-coil.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/dryer-inside-before.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/lint-and-debris.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/new-heating-element.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/dryer-drum-out.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/dryer-inside-after.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/clean-base-heater-outlet.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/clean-lint-duct.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/dryer-reassembly.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dv42h5200ef-carmel/drum-and-front-bulkhead.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve50-carmel/dryer.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/samsung-dve45t3200w-carmel/dryer-open.webp</image:loc></image:image>
+    <image:image><image:loc>https://alex-repair.com/images/repair-cases/electrolux-efme627-blower-wheel-fishers/old-and-new-blower-wheel.webp</image:loc></image:image>
   </url>
 </urlset>
